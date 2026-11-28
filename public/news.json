@@ -1,11 +1,22 @@
 {
-  "updated_at": "2026-11-28T20:15:36.306740+00:00",
+  "updated_at": "2026-11-28T21:13:16.778369+00:00",
   "articles": [
     {
+      "title": "On the ground at PGL Major Singapore Stage 2",
+      "title_ru": "На месте событий PGL Major Singapore, этап 2",
+      "summary": "Welcome to the home of our behind the scenes action for Stage 1.",
+      "summary_ru": "Добро пожаловать в раздел, посвященный закулисной работе на этапе 1.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/-wQ_YHghnBX0ge3ZMWok8T.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=0%2C1%2C6261%2C4174&w=800&s=34258d9f2a7657265d3af2a02109e1cd",
+      "source": "HLTV",
+      "category": "Турниры",
+      "link": "https://www.hltv.org/news/46080/on-the-ground-at-pgl-major-singapore-stage-2",
+      "published": "2026-11-28T20:31:00+00:00"
+    },
+    {
       "title": "NEO on finding a fifth for Singapore: \"Full chaos\"",
-      "title_ru": "",
+      "title_ru": "NEO о поиске пятого игрока для Сингапура: «Полный хаос»",
       "summary": "According to NEO, Astralis' team chemistry is great with Anlelele despite the hectic situation around his signing, and it's showing in the server.",
-      "summary_ru": "",
+      "summary_ru": "По словам NEO, в команде Astralis царит отличная атмосфера, несмотря на напряженную ситуацию, связанную с подписанием контракта с Anlelele, и это заметно на сервере.",
       "image": "https://img-cdn.hltv.org/gallerypicture/Ze03qSCzyQW7HMq7Kdbfpd.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&w=800&s=f5e2cb26977add1fc7dd4235789cefb2",
       "source": "HLTV",
       "category": "Команды",
@@ -132,17 +143,6 @@
       "category": "Команды",
       "link": "https://www.hltv.org/news/46029/short-news-week-46",
       "published": "2026-11-28T07:30:00+00:00"
-    },
-    {
-      "title": "On the ground at PGL Major Singapore Stage 2",
-      "title_ru": "На месте событий PGL Major Singapore, этап 2",
-      "summary": "Welcome to the home of our behind the scenes action for Stage 1.",
-      "summary_ru": "Добро пожаловать в раздел, посвященный закулисной работе на этапе 1.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/-wQ_YHghnBX0ge3ZMWok8T.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=0%2C1%2C6261%2C4174&w=800&s=34258d9f2a7657265d3af2a02109e1cd",
-      "source": "HLTV",
-      "category": "Турниры",
-      "link": "https://www.hltv.org/news/46080/on-the-ground-at-pgl-major-singapore-stage-2",
-      "published": "2026-11-28T04:08:00+00:00"
     },
     {
       "title": "Visualized: Every team at PGL Major Singapore Stage 2",
