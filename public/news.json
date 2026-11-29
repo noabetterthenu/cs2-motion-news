@@ -1,6 +1,50 @@
 {
-  "updated_at": "2026-11-29T12:12:28.466190+00:00",
+  "updated_at": "2026-11-29T14:35:15.496783+00:00",
   "articles": [
+    {
+      "title": "PGL Major Singapore Stage 2 round 4 matchups set",
+      "title_ru": "",
+      "summary": "Three teams will advance to the next stage, and three will go home in the next round of the Major.",
+      "summary_ru": "",
+      "image": "https://img-cdn.hltv.org/gallerypicture/CwtPQwYPexSb2gvyGl9Za_.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=0%2C1%2C8192%2C5461&w=800&s=af8966202dc48799e29ea57f489572bd",
+      "source": "HLTV",
+      "category": "Турниры",
+      "link": "https://www.hltv.org/news/46099/pgl-major-singapore-stage-2-round-4-matchups-set",
+      "published": "2026-11-29T13:56:00+00:00"
+    },
+    {
+      "title": "PARIVISION survive Imperial scare to live on in Singapore",
+      "title_ru": "",
+      "summary": "The Brazilians bow out of Singapore with a 0-3 record in Stage 2.",
+      "summary_ru": "",
+      "image": "https://img-cdn.hltv.org/gallerypicture/_grERTEwwg0kREM-BGZmsK.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=472&q=75&rect=857%2C273%2C6419%2C4271&w=800&s=a2b304842ca3c83680d56081b7551fb7",
+      "source": "HLTV",
+      "category": "Команды",
+      "link": "https://www.hltv.org/news/46102/parivision-survive-imperial-scare-to-live-on-in-singapore",
+      "published": "2026-11-29T13:43:00+00:00"
+    },
+    {
+      "title": "Best highlights from PGL Major Singapore Stage 2",
+      "title_ru": "Лучшие моменты второго этапа PGL Major в Сингапуре",
+      "summary": "Catch the best clips from the next stage of the Major.",
+      "summary_ru": "Смотрите лучшие клипы следующего этапа мейджора.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/5Vkn53ZE_kgwshNc-nTAOv.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=0%2C0%2C5115%2C3410&w=800&s=2498f35b2a27a30a2e5490cb8fe554a3",
+      "source": "HLTV",
+      "category": "Турниры",
+      "link": "https://www.hltv.org/news/46079/best-highlights-from-pgl-major-singapore-stage-2",
+      "published": "2026-11-29T13:05:00+00:00"
+    },
+    {
+      "title": "FUT defeat Astralis 2-0 to reach Stage 3",
+      "title_ru": "",
+      "summary": "FUT are through to the top 16 without dropping a map in their first two days at the Major.",
+      "summary_ru": "",
+      "image": "https://img-cdn.hltv.org/gallerypicture/fQGWAA1_G8evY-J9GjcFIO.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=0%2C1%2C7211%2C4807&w=800&s=d69c15f0d65dbd5ca09abb85aa4c4423",
+      "source": "HLTV",
+      "category": "Команды",
+      "link": "https://www.hltv.org/news/46098/fut-defeat-astralis-2-0-to-reach-stage-3",
+      "published": "2026-11-29T12:42:00+00:00"
+    },
     {
       "title": "Revitalized G2 march past 1win into Stage 3",
       "title_ru": "G2, набравшая новые силы, обошла 1win и вышла в 3-й этап",
@@ -143,17 +187,6 @@
       "category": "Команды",
       "link": "https://www.hltv.org/news/46089/flyquest-send-parivision-to-the-elimination-zone-in-singapore",
       "published": "2026-11-28T14:59:00+00:00"
-    },
-    {
-      "title": "Best highlights from PGL Major Singapore Stage 2",
-      "title_ru": "Лучшие моменты второго этапа PGL Major в Сингапуре",
-      "summary": "Catch the best clips from the next stage of the Major.",
-      "summary_ru": "Смотрите лучшие клипы следующего этапа мейджора.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/5Vkn53ZE_kgwshNc-nTAOv.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=0%2C0%2C5115%2C3410&w=800&s=2498f35b2a27a30a2e5490cb8fe554a3",
-      "source": "HLTV",
-      "category": "Турниры",
-      "link": "https://www.hltv.org/news/46079/best-highlights-from-pgl-major-singapore-stage-2",
-      "published": "2026-11-28T14:50:00+00:00"
     },
     {
       "title": "Astralis defeat NAVI to enter 2-0 pool",
@@ -627,39 +660,6 @@
       "category": "Турниры",
       "link": "https://www.hltv.org/news/46032/pgl-major-singapore-stage-1-day-1-highlights",
       "published": "2026-11-24T12:34:00+00:00"
-    },
-    {
-      "title": "M80 extend 9z's woes to move into 1-1 pool",
-      "title_ru": "M80 усугубляет проблемы 9z и выходит в группу 1–1",
-      "summary": "The South American team is facing elimination after a disappointing day at the office.",
-      "summary_ru": "Южноамериканская команда оказалась под угрозой вылета после неудачного дня.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/cwaFgVM6hVImU7SnDKBf3S.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=0%2C1%2C6977%2C4651&w=800&s=4e95ba3dd1262787ca5510ee346f8978",
-      "source": "HLTV",
-      "category": "Команды",
-      "link": "https://www.hltv.org/news/46041/m80-extend-9zs-woes-to-move-into-1-1-pool",
-      "published": "2026-11-24T10:36:00+00:00"
-    },
-    {
-      "title": "Chr1zN: \"It's the first time we have the pieces to push for a little more than just being at events\"",
-      "title_ru": "Chr1zN: «Впервые у нас есть все необходимое, чтобы добиться большего, чем просто участие в турнирах»",
-      "summary": "HEROIC bounced back from a loss to Imperial by getting back on track against Chinggis Warriors.",
-      "summary_ru": "HEROIC оправилась от поражения от Imperial, одержав победу над Chinggis Warriors.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/y0U8423XnNmO_lzEo5fxdw.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=0%2C1%2C7358%2C4905&w=800&s=6a8704c4cce17fad0e2efa900477a024",
-      "source": "HLTV",
-      "category": "Команды",
-      "link": "https://www.hltv.org/news/46040/chr1zn-its-the-first-time-we-have-the-pieces-to-push-for-a-little-more-than-just-being-at-events",
-      "published": "2026-11-24T10:24:00+00:00"
-    },
-    {
-      "title": "FaZe to play BC.Game as round 1 ends",
-      "title_ru": "FaZe сыграет с BC.Game по окончании 1-го раунда",
-      "summary": "One of the two fan favorites will enter the elimination zone by the end of day 1 in Singapore.",
-      "summary_ru": "Один из двух фаворитов болельщиков попадет в зону вылета к концу первого дня в Сингапуре.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/BSOR1nXx-o6VcJXCNFnHf1.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=472&q=75&rect=126%2C0%2C4993%2C3321&w=800&s=63d0035334503f4105e2e571469f4f3f",
-      "source": "HLTV",
-      "category": "Команды",
-      "link": "https://www.hltv.org/news/46039/faze-to-play-bcgame-as-round-1-ends",
-      "published": "2026-11-24T08:15:00+00:00"
     }
   ]
 }
