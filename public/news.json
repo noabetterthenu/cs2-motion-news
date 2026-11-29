@@ -1,6 +1,39 @@
 {
-  "updated_at": "2026-11-29T16:33:45.002662+00:00",
+  "updated_at": "2026-11-29T17:32:15.676549+00:00",
   "articles": [
+    {
+      "title": "stavn: \"adamb doesn't need a lot of resources, and you can always rely on him\"",
+      "title_ru": "stavn: «Адаму не нужно много ресурсов, и на него всегда можно положиться»",
+      "summary": "NIP are 5-1 so far at the Major and are flying up the rankings since signing adamb and Krimbo.",
+      "summary_ru": "На данный момент NIP имеют счет 5–1 на мейджоре и стремительно поднимаются в рейтинге после подписания adamb и Krimbo.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/172GSda4kQyDOyoxulyLEn.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=1605%2C411%2C4648%2C3094&w=800&s=645449a3f546c78979ed18521f2224f9",
+      "source": "HLTV",
+      "category": "Команды",
+      "link": "https://www.hltv.org/news/46092/stavn-adamb-doesnt-need-a-lot-of-resources-and-you-can-always-rely-on-him",
+      "published": "2026-11-29T17:15:00+00:00"
+    },
+    {
+      "title": "On the ground at PGL Major Singapore Stage 2",
+      "title_ru": "На месте событий PGL Major Singapore, этап 2",
+      "summary": "Welcome to the home of our behind the scenes action for Stage 1.",
+      "summary_ru": "Добро пожаловать в раздел, посвященный закулисной работе на этапе 1.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/-wQ_YHghnBX0ge3ZMWok8T.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=0%2C1%2C6261%2C4174&w=800&s=34258d9f2a7657265d3af2a02109e1cd",
+      "source": "HLTV",
+      "category": "Турниры",
+      "link": "https://www.hltv.org/news/46080/on-the-ground-at-pgl-major-singapore-stage-2",
+      "published": "2026-11-29T16:58:00+00:00"
+    },
+    {
+      "title": "Short news: Week 46",
+      "title_ru": "Короткие новости: неделя 46",
+      "summary": "Catch up with more Counter-Strike news in bite-sized pieces.",
+      "summary_ru": "Узнавайте больше новостей о Counter-Strike в коротких сводках.",
+      "image": "",
+      "source": "HLTV",
+      "category": "Команды",
+      "link": "https://www.hltv.org/news/46029/short-news-week-46",
+      "published": "2026-11-29T16:52:00+00:00"
+    },
     {
       "title": "Lynn Vision CEO on pulling support for the team: \"They haven't fulfilled their potential\"",
       "title_ru": "Генеральный директор Lynn Vision о прекращении поддержки команды: «Они не реализовали свой потенциал»",
@@ -134,17 +167,6 @@
       "published": "2026-11-29T07:08:00+00:00"
     },
     {
-      "title": "On the ground at PGL Major Singapore Stage 2",
-      "title_ru": "На месте событий PGL Major Singapore, этап 2",
-      "summary": "Welcome to the home of our behind the scenes action for Stage 1.",
-      "summary_ru": "Добро пожаловать в раздел, посвященный закулисной работе на этапе 1.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/-wQ_YHghnBX0ge3ZMWok8T.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=0%2C1%2C6261%2C4174&w=800&s=34258d9f2a7657265d3af2a02109e1cd",
-      "source": "HLTV",
-      "category": "Турниры",
-      "link": "https://www.hltv.org/news/46080/on-the-ground-at-pgl-major-singapore-stage-2",
-      "published": "2026-11-28T20:31:00+00:00"
-    },
-    {
       "title": "NEO on finding a fifth for Singapore: \"Full chaos\"",
       "title_ru": "NEO о поиске пятого игрока для Сингапура: «Полный хаос»",
       "summary": "According to NEO, Astralis' team chemistry is great with Anlelele despite the hectic situation around his signing, and it's showing in the server.",
@@ -253,17 +275,6 @@
       "category": "Команды",
       "link": "https://www.hltv.org/news/46082/round-1-ends-with-100t-taking-down-mibr-g2-to-play-nip-in-round-2",
       "published": "2026-11-28T08:35:00+00:00"
-    },
-    {
-      "title": "Short news: Week 46",
-      "title_ru": "Короткие новости: неделя 46",
-      "summary": "Catch up with more Counter-Strike news in bite-sized pieces.",
-      "summary_ru": "Узнавайте больше новостей о Counter-Strike в коротких сводках.",
-      "image": "",
-      "source": "HLTV",
-      "category": "Команды",
-      "link": "https://www.hltv.org/news/46029/short-news-week-46",
-      "published": "2026-11-28T07:30:00+00:00"
     },
     {
       "title": "Visualized: Every team at PGL Major Singapore Stage 2",
@@ -649,17 +660,6 @@
       "category": "Команды",
       "link": "https://www.hltv.org/news/46045/jba-comes-up-clutch-in-m80-win-over-heroic",
       "published": "2026-11-25T07:05:00+00:00"
-    },
-    {
-      "title": "soulfly full of praise for Fabre: \"As you can see, he arrived and we qualified for the Major\"",
-      "title_ru": "soulfly с похвалой о Fabre: «Как видите, он пришел, и мы прошли квалификацию на мейджор»",
-      "summary": "Fabre's ability to take care of players outside the game and come up with tactical ideas inside the server makes him a special coach, according to soulfly.",
-      "summary_ru": "По словам soulfly, способность Фабре заботиться об игроках вне игры и придумывать тактические идеи внутри сервера делает его особенным тренером.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/Aj3eLDL12MYD32osW0QSo_.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=0%2C1%2C8192%2C5461&w=800&s=6fa375c64edc4463f3f9d1744fc5f04c",
-      "source": "HLTV",
-      "category": "Турниры",
-      "link": "https://www.hltv.org/news/46042/soulfly-full-of-praise-for-fabre-as-you-can-see-he-arrived-and-we-qualified-for-the-major",
-      "published": "2026-11-24T20:00:00+00:00"
     }
   ]
 }
