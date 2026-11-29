@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-11-29T17:32:15.676549+00:00",
+  "updated_at": "2026-11-29T19:42:42.996547+00:00",
   "articles": [
+    {
+      "title": "VINI on inexperience: \"When the time started ticking down, they got really nervous\"",
+      "title_ru": "ВИНИ о неопытности: «Когда время пошло на убыль, они сильно разнервничались»",
+      "summary": "Imperial were left rueing their mistakes after wasting a brilliant saadzin performance in Stage 2.",
+      "summary_ru": "Игроки Imperial пожалели о своих ошибках после того, как упустили блестящую игру Saadzin на 2-м этапе.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/plG-HiaItHycKjrj1bW5H2.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=0%2C1%2C6510%2C4340&w=800&s=1406d31c16ca05dcb04b37efe92f14f9",
+      "source": "HLTV",
+      "category": "Команды",
+      "link": "https://www.hltv.org/news/46101/vini-on-inexperience-when-the-time-started-ticking-down-they-got-really-nervous",
+      "published": "2026-11-29T18:30:00+00:00"
+    },
     {
       "title": "stavn: \"adamb doesn't need a lot of resources, and you can always rely on him\"",
       "title_ru": "stavn: «Адаму не нужно много ресурсов, и на него всегда можно положиться»",
@@ -649,17 +660,6 @@
       "category": "Команды",
       "link": "https://www.hltv.org/news/46046/lake-we-play-best-when-were-most-energetic",
       "published": "2026-11-25T07:28:00+00:00"
-    },
-    {
-      "title": "JBa comes up clutch in M80 win over HEROIC",
-      "title_ru": "JBa сыграл решающую роль в победе M80 над HEROIC",
-      "summary": "Despite being down 1-13 in openers at one point and losing both pistols, M80 move up within a win from Stage 2.",
-      "summary_ru": "Несмотря на то, что в какой-то момент счет был 1:13, а команда проиграла оба пистолетных раунда, M80 приблизилась к победе во втором этапе.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/KbeolWO5Aqvaf9Bldvcxou.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=472&q=75&rect=2950%2C480%2C3430%2C2280&w=800&s=b3fd31463be0faa6fd1dc1df921e20ff",
-      "source": "HLTV",
-      "category": "Команды",
-      "link": "https://www.hltv.org/news/46045/jba-comes-up-clutch-in-m80-win-over-heroic",
-      "published": "2026-11-25T07:05:00+00:00"
     }
   ]
 }
