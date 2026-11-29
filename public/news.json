@@ -1,6 +1,28 @@
 {
-  "updated_at": "2026-11-29T06:47:28.681643+00:00",
+  "updated_at": "2026-11-29T08:03:57.097961+00:00",
   "articles": [
+    {
+      "title": "NAVI go 2-1 as BO1s conclude in Singapore",
+      "title_ru": "NAVI выигрывают со счетом 2:1 по итогам матчей BO1 в Сингапуре",
+      "summary": "Only series play from here on out at the Major in Singapore.",
+      "summary_ru": "С этого момента на мейджоре в Сингапуре будут проводиться только серии матчей.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/CwtPQwYPexSb2gvyGl9Za_.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=474&q=75&w=800&s=c1505b1ddaae71dcb041032b31505939",
+      "source": "HLTV",
+      "category": "Команды",
+      "link": "https://www.hltv.org/news/46093/navi-go-2-1-as-bo1s-conclude-in-singapore",
+      "published": "2026-11-29T08:03:00+00:00"
+    },
+    {
+      "title": "Nemiga inch past 100 Thieves into 2-1 pool despite device masterclass",
+      "title_ru": "Nemiga с трудом обошла 100 Thieves, выиграв со счетом 2–1, несмотря на мастер-класс device",
+      "summary": "A couple of vital throws right at the end of the map cost 100 Thieves.",
+      "summary_ru": "Пара решающих бросков в самом конце карты стоила 100 Thieves победы.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/bxG_YiO8Y7EJCcO9Veswo0.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&w=800&s=ff06f24d4c176621ad41a6c04fba103b",
+      "source": "HLTV",
+      "category": "Команды",
+      "link": "https://www.hltv.org/news/46091/nemiga-inch-past-100-thieves-into-2-1-pool-despite-device-masterclass",
+      "published": "2026-11-29T07:08:00+00:00"
+    },
     {
       "title": "On the ground at PGL Major Singapore Stage 2",
       "title_ru": "На месте событий PGL Major Singapore, этап 2",
@@ -638,28 +660,6 @@
       "category": "Команды",
       "link": "https://www.hltv.org/news/46035/saadzin-against-eu-teams-its-a-chess-game",
       "published": "2026-11-24T05:31:00+00:00"
-    },
-    {
-      "title": "Lynn Vision prevail as 9z losing streak continues",
-      "title_ru": "Lynn Vision одержали победу, а серия поражений 9z продолжается",
-      "summary": "The South American side is now 0-8 after a narrow loss to Lynn Vision in the opening round of PGL Major Singapore Stage 1.",
-      "summary_ru": "Теперь счет южноамериканской команды — 0:8 после минимального поражения от Lynn Vision в первом раунде первого этапа PGL Major Singapore.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/7hgd6VU_UIAr3bdeNYy5v6.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=2196%2C822%2C4995%2C3326&w=800&s=cb03491bcd45c8923b27c16ac23bf9a7",
-      "source": "HLTV",
-      "category": "Команды",
-      "link": "https://www.hltv.org/news/46036/lynn-vision-prevail-as-9z-losing-streak-continues",
-      "published": "2026-11-24T05:22:00+00:00"
-    },
-    {
-      "title": "Imperial upset HEROIC in Singapore Major opener",
-      "title_ru": "Imperial огорчила HEROIC в первом матче на Singapore Major",
-      "summary": "HEROIC lost 12 rounds in a row to fall to the 0-1 pool in Singapore.",
-      "summary_ru": "HEROIC проиграли 12 раундов подряд и оказались в группе 0–1 в Сингапуре.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/1qMpQ6OJlRgUN6rOphaqOA.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=0%2C0%2C5136%2C3424&w=800&s=210dabf5e140313e28446028ad7395aa",
-      "source": "HLTV",
-      "category": "Турниры",
-      "link": "https://www.hltv.org/news/46034/imperial-upset-heroic-in-singapore-major-opener",
-      "published": "2026-11-24T05:01:00+00:00"
     }
   ]
 }
