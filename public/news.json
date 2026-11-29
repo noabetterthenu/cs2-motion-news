@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-11-29T08:03:57.097961+00:00",
+  "updated_at": "2026-11-29T09:16:22.458945+00:00",
   "articles": [
+    {
+      "title": "cobrazera on his second chance in MongolZ: \"I think I'm kind of lucky\"",
+      "title_ru": "cobrazera о своем втором шансе в MongolZ: «Думаю, мне повезло»",
+      "summary": "The young rifler was happy he earned another go in The MongolZ' lineup.",
+      "summary_ru": "Молодой райфлер был рад получить еще один шанс в составе The MongolZ.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/OgUuGnTBwk0-o_uo2qxknt.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&w=800&s=cc90c4ada4ca52a8967de960cb111522",
+      "source": "HLTV",
+      "category": "Команды",
+      "link": "https://www.hltv.org/news/46094/cobrazera-on-his-second-chance-in-mongolz-i-think-im-kind-of-lucky",
+      "published": "2026-11-29T08:27:00+00:00"
+    },
     {
       "title": "NAVI go 2-1 as BO1s conclude in Singapore",
       "title_ru": "NAVI выигрывают со счетом 2:1 по итогам матчей BO1 в Сингапуре",
@@ -649,17 +660,6 @@
       "category": "Команды",
       "link": "https://www.hltv.org/news/46037/liquid-annihilate-bcgame-13-1-in-singapore",
       "published": "2026-11-24T06:47:00+00:00"
-    },
-    {
-      "title": "saadzin: \"Against EU teams it's a chess game\"",
-      "title_ru": "saadzin: «Против команд из ЕС — это шахматная партия»",
-      "summary": "Their AWPer thinks the playstyle of Europeans suits Imperial, given the wealth of experience available to VINI and company.",
-      "summary_ru": "Их AWPer считает, что стиль игры европейцев подходит Imperial, учитывая богатый опыт VINI и компании.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/MZV8zLmCiR4f5-DDhULXe7.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=0%2C0%2C4771%2C3180&w=800&s=60ac25afc9683c2a998d24cd98ed2c4c",
-      "source": "HLTV",
-      "category": "Команды",
-      "link": "https://www.hltv.org/news/46035/saadzin-against-eu-teams-its-a-chess-game",
-      "published": "2026-11-24T05:31:00+00:00"
     }
   ]
 }
