@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-11-29T14:35:15.496783+00:00",
+  "updated_at": "2026-11-29T15:31:28.919537+00:00",
   "articles": [
+    {
+      "title": "GUM: \"The pressure is from the expectation for better results, not from the org disbanding\"",
+      "title_ru": "Глобальный менеджер по персоналу: «Давление связано с ожиданием лучших результатов, а не с роспуском организации»",
+      "summary": "LVG were told they needed to make Stage 3 before the event, but their coach doesn't think this was the reason for their early exit.",
+      "summary_ru": "Команде LVG сказали, что им нужно пройти 3-й этап до начала мероприятия, но их тренер не считает, что это стало причиной их раннего вылета.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/BZxxm0gybk-xetotRLDLO_.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=0%2C1%2C7302%2C4868&w=800&s=472c1fb0a446f7ddf4b3fb6561a53e55",
+      "source": "HLTV",
+      "category": "Команды",
+      "link": "https://www.hltv.org/news/46096/gum-the-pressure-is-from-the-expectation-for-better-results-not-from-the-org-disbanding",
+      "published": "2026-11-29T14:59:00+00:00"
+    },
     {
       "title": "PGL Major Singapore Stage 2 round 4 matchups set",
       "title_ru": "",
@@ -13,10 +24,21 @@
       "published": "2026-11-29T13:56:00+00:00"
     },
     {
+      "title": "PGL Major Stage 2 round 4 matchups set",
+      "title_ru": "Определены пары 4-го раунда 2-го этапа мейджора PGL",
+      "summary": "Three teams will advance to the next stage, and three will go home in the next round of the Major.",
+      "summary_ru": "Три команды пройдут в следующий этап, а три отправятся домой в следующем раунде мейджора.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/CwtPQwYPexSb2gvyGl9Za_.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=0%2C1%2C8192%2C5461&w=800&s=af8966202dc48799e29ea57f489572bd",
+      "source": "HLTV",
+      "category": "Турниры",
+      "link": "https://www.hltv.org/news/46099/pgl-major-stage-2-round-4-matchups-set",
+      "published": "2026-11-29T13:56:00+00:00"
+    },
+    {
       "title": "PARIVISION survive Imperial scare to live on in Singapore",
-      "title_ru": "",
+      "title_ru": "PARIVISION выдержали натиск Imperial и продолжают борьбу в Сингапуре",
       "summary": "The Brazilians bow out of Singapore with a 0-3 record in Stage 2.",
-      "summary_ru": "",
+      "summary_ru": "Бразильцы покидают Сингапур с результатом 0–3 на Этапе 2.",
       "image": "https://img-cdn.hltv.org/gallerypicture/_grERTEwwg0kREM-BGZmsK.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=472&q=75&rect=857%2C273%2C6419%2C4271&w=800&s=a2b304842ca3c83680d56081b7551fb7",
       "source": "HLTV",
       "category": "Команды",
@@ -36,9 +58,9 @@
     },
     {
       "title": "FUT defeat Astralis 2-0 to reach Stage 3",
-      "title_ru": "",
+      "title_ru": "FUT побеждают Astralis со счетом 2:0 и выходят в 3-й этап",
       "summary": "FUT are through to the top 16 without dropping a map in their first two days at the Major.",
-      "summary_ru": "",
+      "summary_ru": "FUT вышли в топ-16, не проиграв ни одной карты за первые два дня на мейджоре.",
       "image": "https://img-cdn.hltv.org/gallerypicture/fQGWAA1_G8evY-J9GjcFIO.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=0%2C1%2C7211%2C4807&w=800&s=d69c15f0d65dbd5ca09abb85aa4c4423",
       "source": "HLTV",
       "category": "Команды",
@@ -638,28 +660,6 @@
       "category": "Турниры",
       "link": "https://www.hltv.org/news/46043/singapore-major-stage-1-day-2-matchups-set",
       "published": "2026-11-24T12:55:00+00:00"
-    },
-    {
-      "title": "Twistzz leads the way in FaZe's drubbing of BCG",
-      "title_ru": "Twistzz ведет FaZe к разгрому BCG",
-      "summary": "BCG were kept to three rounds in their second match of the day for a total of four in two best-of-ones.",
-      "summary_ru": "Во втором матче дня BCG удалось выиграть всего три раунда, а всего за два матча до одной победы — четыре.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/vovORXtWTUJAf2gfmDpJ_V.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=474&q=75&w=800&s=2dff0598a92a23808bea968a5f38154a",
-      "source": "HLTV",
-      "category": "Команды",
-      "link": "https://www.hltv.org/news/46044/twistzz-leads-the-way-in-fazes-drubbing-of-bcg",
-      "published": "2026-11-24T12:53:00+00:00"
-    },
-    {
-      "title": "PGL Major Singapore Stage 1 Day 1 highlights",
-      "title_ru": "PGL Major Singapore: Этап 1, День 1 — обзор",
-      "summary": "Check out the best plays and broadcast highlights from the opening stage of the Major, all in one place.",
-      "summary_ru": "Посмотрите лучшие моменты и трансляции с начального этапа мейджора — всё в одном месте.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/Bi5G7VzhL9kiitQKlyZvFh.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=17%2C502%2C4014%2C2673&w=800&s=dcbfe0f16f6f06843ced273c88eeb749",
-      "source": "HLTV",
-      "category": "Турниры",
-      "link": "https://www.hltv.org/news/46032/pgl-major-singapore-stage-1-day-1-highlights",
-      "published": "2026-11-24T12:34:00+00:00"
     }
   ]
 }
