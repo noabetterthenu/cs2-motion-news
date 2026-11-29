@@ -1,6 +1,28 @@
 {
-  "updated_at": "2026-11-29T09:16:22.458945+00:00",
+  "updated_at": "2026-11-29T10:17:33.891601+00:00",
   "articles": [
+    {
+      "title": "Revitalized G2 march past 1win into Stage 3",
+      "title_ru": "G2, набравшая новые силы, обошла 1win и вышла в 3-й этап",
+      "summary": "Despite poor form heading into the Major, G2 have breezed into Stage 3 in Singapore.",
+      "summary_ru": "Несмотря на плохую форму перед началом мейджора, G2 легко прошли в 3-й этап в Сингапуре.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/IYxb8a3Ld1xED144t3S-Hz.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=474&q=75&w=800&s=8cc4872cca0fecb6557079860194d3d4",
+      "source": "HLTV",
+      "category": "Команды",
+      "link": "https://www.hltv.org/news/46097/revitalized-g2-march-past-1win-into-stage-3",
+      "published": "2026-11-29T10:12:00+00:00"
+    },
+    {
+      "title": "Eternal Fire eliminate Lynn Vision from PGL Major Singapore",
+      "title_ru": "Eternal Fire выбивает Lynn Vision с PGL Major Singapore",
+      "summary": "Lynn Vision bow out 0-3 in Stage 2 after winning just five rounds in their elimination series.",
+      "summary_ru": "Lynn Vision выбывает из Этапа 2 со счетом 0–3, выиграв всего пять раундов в серии на выбывание.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/60Lq7CHe6W5GH5n59KV4j6.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=474&q=75&w=800&s=072af92e12967f1f839145361d4c8f42",
+      "source": "HLTV",
+      "category": "Турниры",
+      "link": "https://www.hltv.org/news/46095/eternal-fire-eliminate-lynn-vision-from-pgl-major-singapore",
+      "published": "2026-11-29T09:59:00+00:00"
+    },
     {
       "title": "cobrazera on his second chance in MongolZ: \"I think I'm kind of lucky\"",
       "title_ru": "cobrazera о своем втором шансе в MongolZ: «Думаю, мне повезло»",
@@ -638,28 +660,6 @@
       "category": "Команды",
       "link": "https://www.hltv.org/news/46039/faze-to-play-bcgame-as-round-1-ends",
       "published": "2026-11-24T08:15:00+00:00"
-    },
-    {
-      "title": "Wildcard send FaZe to 0-1 pool",
-      "title_ru": "Wildcard отправляет FaZe в группу 0–1",
-      "summary": "FaZe won both pistols but failed to convert against Wildcard's force-buys.",
-      "summary_ru": "FaZe выиграли оба пистолетных раунда, но не смогли воспользоваться этим преимуществом против форс-баев Wildcard.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/oYYDujeQfr2UwNv8-Zb8UU.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=1320%2C12%2C6068%2C4041&w=800&s=9bfc53c23fbb432c18602d61d0a23dc2",
-      "source": "HLTV",
-      "category": "Команды",
-      "link": "https://www.hltv.org/news/46038/wildcard-send-faze-to-0-1-pool",
-      "published": "2026-11-24T08:01:00+00:00"
-    },
-    {
-      "title": "Liquid annihilate BC.Game 13-1 in Singapore",
-      "title_ru": "Liquid разгромили BC.Game со счетом 13:1 в Сингапуре",
-      "summary": "NAF didn't record a death until he was left in a 1v3 clutch in round 12.",
-      "summary_ru": "NAF не погибал, пока не оказался в ситуации 1 на 3 в 12-м раунде.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/MBk8lqggnyxIC7vtVxU2ps.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=0%2C142%2C4512%2C3005&w=800&s=61d4e205770d20f5eba0dbdeb60b96c9",
-      "source": "HLTV",
-      "category": "Команды",
-      "link": "https://www.hltv.org/news/46037/liquid-annihilate-bcgame-13-1-in-singapore",
-      "published": "2026-11-24T06:47:00+00:00"
     }
   ]
 }
