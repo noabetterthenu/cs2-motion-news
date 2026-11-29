@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-11-29T15:31:28.919537+00:00",
+  "updated_at": "2026-11-29T16:33:45.002662+00:00",
   "articles": [
+    {
+      "title": "Lynn Vision CEO on pulling support for the team: \"They haven't fulfilled their potential\"",
+      "title_ru": "Генеральный директор Lynn Vision о прекращении поддержки команды: «Они не реализовали свой потенциал»",
+      "summary": "Lynn Vision CEO SoulJeff has explained why he plans to stop running the project, citing the team's inconsistent results and repeated mistakes.",
+      "summary_ru": "Генеральный директор Lynn Vision СоулДжефф объяснил, почему он планирует прекратить руководство проектом, сославшись на непоследовательные результаты команды и повторяющиеся ошибки.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/FTPMnpLBfBRf9IlhBUjGMu.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=474&q=75&w=800&s=87c770148cd6265bf1613be7d1dd9970",
+      "source": "HLTV",
+      "category": "Команды",
+      "link": "https://www.hltv.org/news/46100/lynn-vision-ceo-on-pulling-support-for-the-team-they-havent-fulfilled-their-potential",
+      "published": "2026-11-29T16:02:00+00:00"
+    },
     {
       "title": "GUM: \"The pressure is from the expectation for better results, not from the org disbanding\"",
       "title_ru": "Глобальный менеджер по персоналу: «Давление связано с ожиданием лучших результатов, а не с роспуском организации»",
@@ -649,17 +660,6 @@
       "category": "Турниры",
       "link": "https://www.hltv.org/news/46042/soulfly-full-of-praise-for-fabre-as-you-can-see-he-arrived-and-we-qualified-for-the-major",
       "published": "2026-11-24T20:00:00+00:00"
-    },
-    {
-      "title": "Singapore Major Stage 1 day 2 matchups set",
-      "title_ru": "Определены пары второго дня первого этапа Singapore Major",
-      "summary": "NIP vs Liquid and BC.Game vs Chinggis Warriors are two of Wednesday's headline-grabbing clashes.",
-      "summary_ru": "NIP против Liquid и BC.Game против Chinggis Warriors — два самых громких матча среды.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/DjNwrB-ysf6YEgPCtvPtuL.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=0%2C1%2C7073%2C4715&w=800&s=d68587320da307284846d2e6406261ee",
-      "source": "HLTV",
-      "category": "Турниры",
-      "link": "https://www.hltv.org/news/46043/singapore-major-stage-1-day-2-matchups-set",
-      "published": "2026-11-24T12:55:00+00:00"
     }
   ]
 }
