@@ -1,6 +1,39 @@
 {
-  "updated_at": "2026-11-30T16:50:18.890340+00:00",
+  "updated_at": "2026-11-30T18:51:32.526269+00:00",
   "articles": [
+    {
+      "title": "FalleN to continue playing after 2026",
+      "title_ru": "FalleN продолжит играть после 2026 года",
+      "summary": "The storied Brazilian IGL has cancelled his plans to retire at the end of the year.",
+      "summary_ru": "Легендарный бразильский IGL отменил свои планы уйти из киберспорта в конце года.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/tcrpj4frNW4xEUlCvl_p0n.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=474&q=75&w=800&s=38628afe6e88ea7d08df1fab7e1148ab",
+      "source": "HLTV",
+      "category": "Команды",
+      "link": "https://www.hltv.org/news/46118/fallen-to-continue-playing-after-2026",
+      "published": "2026-11-30T18:04:00+00:00"
+    },
+    {
+      "title": "JT: \"We have higher aspirations\"",
+      "title_ru": "Дж. Т.: «У нас более высокие устремления»",
+      "summary": "Liquid are out in Stage 2 despite some promising Big Events under JT in the lead-up to the Major.",
+      "summary_ru": "Liquid выбыли на втором этапе, несмотря на некоторые многообещающие крупные турниры под руководством JT в преддверии мейджора.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/rof_aXCRGgStG1vUkhxT8k.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=2460%2C544%2C2253%2C1502&w=800&s=f36d912d52e4f29a5cbf3801b876cecb",
+      "source": "HLTV",
+      "category": "Команды",
+      "link": "https://www.hltv.org/news/46104/jt-we-have-higher-aspirations",
+      "published": "2026-11-30T17:26:00+00:00"
+    },
+    {
+      "title": "Short news: Week 47",
+      "title_ru": "Короткие новости: неделя 47",
+      "summary": "Catch up with more Counter-Strike news in bite-sized pieces.",
+      "summary_ru": "Узнавайте больше новостей о Counter-Strike в коротких сводках.",
+      "image": "",
+      "source": "HLTV",
+      "category": "Команды",
+      "link": "https://www.hltv.org/news/46117/short-news-week-47",
+      "published": "2026-11-30T16:50:00+00:00"
+    },
     {
       "title": "PGL Major Stage 2 round 5 matchups set",
       "title_ru": "Определены пары 5-го раунда 2-го этапа мейджора PGL",
@@ -627,39 +660,6 @@
       "category": "Турниры",
       "link": "https://www.hltv.org/news/46057/eternal-fire-beat-m80-to-qualify-for-stage-2",
       "published": "2026-11-26T08:43:00+00:00"
-    },
-    {
-      "title": "Media: NiKo to take over as Falcons' in-game leader and karrigan set to be benched after Singapore",
-      "title_ru": "СМИ: NiKo станет внутриигровым лидером Falcons, а karrigan сядет на скамейку запасных после Сингапура",
-      "summary": "The Bosnian will try his hand at captaincy again in the new year.",
-      "summary_ru": "В новом году босниец снова попробует себя в роли капитана.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/KXxOVerd7PT9qjAciX-mJ_.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=472&q=75&rect=1279%2C0%2C4721%2C3141&w=800&s=81200afc5e73492eb849468f2fdc21ab",
-      "source": "HLTV",
-      "category": "Трансферы",
-      "link": "https://www.hltv.org/news/46056/media-niko-to-take-over-as-falcons-in-game-leader-and-karrigan-set-to-be-benched-after-singapore",
-      "published": "2026-11-25T20:23:00+00:00"
-    },
-    {
-      "title": "Media: oSee joins Without a Roof",
-      "title_ru": "СМИ: oSee присоединяется к Without a Roof",
-      "summary": "The orgless squad has found their CeRq replacement.",
-      "summary_ru": "Команда без организации нашла замену CeRq.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/G_F2RFkacFwN5yCo8JumK8.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=903%2C254%2C4335%2C2887&w=800&s=9bf02bd87b6aab44401a45959487e0a3",
-      "source": "HLTV",
-      "category": "Трансферы",
-      "link": "https://www.hltv.org/news/46055/media-osee-joins-without-a-roof",
-      "published": "2026-11-25T15:30:00+00:00"
-    },
-    {
-      "title": "Singapore Major Stage 1 day 3 matchups set",
-      "title_ru": "Определены пары 3-го дня 1-го этапа Singapore Major",
-      "summary": "FaZe vs HEROIC headlines tomorrow's three elimination matches at the Singapore Major.",
-      "summary_ru": "Матч FaZe — HEROIC возглавит завтрашнюю программу из трех матчей на выбывание на турнире Singapore Major.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/CtN8nktpZZOOvKw9LMyrpL.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=474&q=75&w=800&s=396cf68e7631e26435ed67c87cb1225f",
-      "source": "HLTV",
-      "category": "Турниры",
-      "link": "https://www.hltv.org/news/46054/singapore-major-stage-1-day-3-matchups-set",
-      "published": "2026-11-25T13:53:00+00:00"
     }
   ]
 }
