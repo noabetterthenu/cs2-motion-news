@@ -1,6 +1,28 @@
 {
-  "updated_at": "2026-11-30T20:37:31.312301+00:00",
+  "updated_at": "2026-11-30T21:43:35.240766+00:00",
   "articles": [
+    {
+      "title": "Jame: \"We still haven't fully formed our vision of how we should play\"",
+      "title_ru": "Jame: «Мы до сих пор не полностью сформировали свое видение того, как нам следует играть»",
+      "summary": "PARIVISION's system with FL1T and HObbit still hasn't been fully formed after their mid-season roster changes.",
+      "summary_ru": "Состав PARIVISION с FL1T и HObbit до сих пор не полностью сформирован после изменений в середине сезона.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/hzTm1RCR5K7iOyPq1PE78W.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=0%2C0%2C5274%2C3516&w=800&s=cfe53468cea3089bcd91e2a57c26a851",
+      "source": "HLTV",
+      "category": "Команды",
+      "link": "https://www.hltv.org/news/46113/jame-we-still-havent-fully-formed-our-vision-of-how-we-should-play",
+      "published": "2026-11-30T21:31:00+00:00"
+    },
+    {
+      "title": "siuhy: \"Now I'm able to lead the team in a way where I know that I can be very effective\"",
+      "title_ru": "siuhy: «Теперь я могу руководить командой так, как считаю наиболее эффективным»",
+      "summary": "The Pole has more control in Astralis than he had last year in Liquid.",
+      "summary_ru": "Поляк имеет больше контроля в Astralis, чем в прошлом году в Liquid.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/BKst3TdXY6FYJ93CX6nqMa.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=474&q=75&w=800&s=1df6260769a6f08b93b955c50ea1437b",
+      "source": "HLTV",
+      "category": "Команды",
+      "link": "https://www.hltv.org/news/46112/siuhy-now-im-able-to-lead-the-team-in-a-way-where-i-know-that-i-can-be-very-effective",
+      "published": "2026-11-30T20:55:00+00:00"
+    },
     {
       "title": "On the ground at PGL Major Singapore Stage 2",
       "title_ru": "На месте событий PGL Major Singapore, этап 2",
@@ -638,28 +660,6 @@
       "category": "Команды",
       "link": "https://www.hltv.org/news/46063/liquid-battle-past-imperial-into-stage-2",
       "published": "2026-11-26T13:48:00+00:00"
-    },
-    {
-      "title": "100T eliminate 9z from PGL Major",
-      "title_ru": "100T выбивают 9z с PGL Major",
-      "summary": "Breaking the losing streak was just a flash in the pan for 9z, after all.",
-      "summary_ru": "В конце концов, прервать серию поражений для 9z было лишь временным успехом.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/o9RxnWYvk8MoYPj71OIDqG.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=0%2C1%2C7630%2C5086&w=800&s=3dc9c0a72438034e16abd904d370f7ec",
-      "source": "HLTV",
-      "category": "Турниры",
-      "link": "https://www.hltv.org/news/46060/100t-eliminate-9z-from-pgl-major",
-      "published": "2026-11-26T11:55:00+00:00"
-    },
-    {
-      "title": "PARIVISION dispatch Lynn Vision to make Stage 2",
-      "title_ru": "PARIVISION отправляет Lynn Vision на Этап 2",
-      "summary": "The Russian squad met expectations to comfortably progress through the opening stage.",
-      "summary_ru": "Российская сборная оправдала ожидания, без труда пройдя первый этап.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/2Z9DCE_Ms7QYiYrAEuPin8.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=474&q=75&w=800&s=17a428063fdfeb7250de67e50d56e326",
-      "source": "HLTV",
-      "category": "Обновления",
-      "link": "https://www.hltv.org/news/46059/parivision-dispatch-lynn-vision-to-make-stage-2",
-      "published": "2026-11-26T11:06:00+00:00"
     }
   ]
 }
