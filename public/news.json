@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-11-30T18:51:32.526269+00:00",
+  "updated_at": "2026-11-30T19:56:26.613646+00:00",
   "articles": [
+    {
+      "title": "syph0: \"We don't have pressure at the Major like we didn't have pressure at PGL Masters\"",
+      "title_ru": "",
+      "summary": "Nemiga are the youngest team in Singapore but their star insists they aren't feeling the pressure.",
+      "summary_ru": "",
+      "image": "https://img-cdn.hltv.org/gallerypicture/vYB3eEpUNIO67uP9AdrpDp.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=472&q=75&rect=2260%2C205%2C4520%2C3005&w=800&s=0c19ac9660cee115d6c6a3b5c258c118",
+      "source": "HLTV",
+      "category": "Турниры",
+      "link": "https://www.hltv.org/news/46105/syph0-we-dont-have-pressure-at-the-major-like-we-didnt-have-pressure-at-pgl-masters",
+      "published": "2026-11-30T19:10:00+00:00"
+    },
     {
       "title": "FalleN to continue playing after 2026",
       "title_ru": "FalleN продолжит играть после 2026 года",
@@ -649,17 +660,6 @@
       "category": "Команды",
       "link": "https://www.hltv.org/news/46058/heroic-dump-faze-out-of-singapore",
       "published": "2026-11-26T09:08:00+00:00"
-    },
-    {
-      "title": "Eternal Fire beat M80 to qualify for Stage 2",
-      "title_ru": "Eternal Fire обыграли M80 и прошли в Этап 2",
-      "summary": "The international squad's fairytale Major run is set to continue.",
-      "summary_ru": "Сказочный путь международной команды на мейджоре продолжается.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/GkEi2Hw90eFtyWGk8h8WeG.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=474&q=75&w=800&s=5e5e6a1068b81e763f024f3bd0432ba7",
-      "source": "HLTV",
-      "category": "Турниры",
-      "link": "https://www.hltv.org/news/46057/eternal-fire-beat-m80-to-qualify-for-stage-2",
-      "published": "2026-11-26T08:43:00+00:00"
     }
   ]
 }
