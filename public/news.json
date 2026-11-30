@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-11-30T09:01:42.750900+00:00",
+  "updated_at": "2026-11-30T10:44:30.213290+00:00",
   "articles": [
+    {
+      "title": "1win through to Stage 3 over Nemiga",
+      "title_ru": "1win проходит в 3-й этап, обыграв Nemiga",
+      "summary": "Flawless finishes on Cache and Dust2 sent nafany's team through to the next stage.",
+      "summary_ru": "Безупречная игра на картах Cache и Dust2 позволила команде nafany пройти в следующий этап.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/7UT-LjgpZTYXuamDASyqxB.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=472&q=75&rect=1438%2C398%2C5367%2C3570&w=800&s=32cff7e4ffd02e6e8ae9d7a3ca762cd8",
+      "source": "HLTV",
+      "category": "Команды",
+      "link": "https://www.hltv.org/news/46106/1win-through-to-stage-3-over-nemiga",
+      "published": "2026-11-30T09:05:00+00:00"
+    },
     {
       "title": "MIBR defeat Liquid to stay alive in Singapore",
       "title_ru": "MIBR побеждают Liquid и остаются в игре в Сингапуре",
@@ -649,17 +660,6 @@
       "category": "Команды",
       "link": "https://www.hltv.org/news/46048/9z-snap-losing-streak-to-send-dendele-packing-in-singapore",
       "published": "2026-11-25T09:56:00+00:00"
-    },
-    {
-      "title": "TYLOO bench Moseyuh",
-      "title_ru": "Запасной игрок TYLOO Moseyuh",
-      "summary": "The Chinese team is pulling the trigger on changes after missing out on a Singapore spot.",
-      "summary_ru": "Китайская команда приступает к изменениям после того, как не смогла попасть в Сингапур.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/HqOTgSHpdPtN4KQzKn-jQ7.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=474&q=75&w=800&s=51f24a0ff3f94131bceb949dd665b341",
-      "source": "HLTV",
-      "category": "Трансферы",
-      "link": "https://www.hltv.org/news/46047/tyloo-bench-moseyuh",
-      "published": "2026-11-25T09:36:00+00:00"
     }
   ]
 }
