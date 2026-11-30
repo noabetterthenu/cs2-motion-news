@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-11-30T07:19:48.887027+00:00",
+  "updated_at": "2026-11-30T09:01:42.750900+00:00",
   "articles": [
+    {
+      "title": "MIBR defeat Liquid to stay alive in Singapore",
+      "title_ru": "MIBR побеждают Liquid и остаются в игре в Сингапуре",
+      "summary": "JT's troops have been sent packing in Stage 2 in 12th-14th place.",
+      "summary_ru": "Команды JT были отправлены домой на втором этапе, заняв 12–14-е места.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/XT9b4SG07MeH101LI0eDc9.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=474&q=75&w=800&s=8f1778bc74031390b409f7e6fc57698f",
+      "source": "HLTV",
+      "category": "Команды",
+      "link": "https://www.hltv.org/news/46103/mibr-defeat-liquid-to-stay-alive-in-singapore",
+      "published": "2026-11-30T08:09:00+00:00"
+    },
     {
       "title": "VINI on inexperience: \"When the time started ticking down, they got really nervous\"",
       "title_ru": "ВИНИ о неопытности: «Когда время пошло на убыль, они сильно разнервничались»",
@@ -649,17 +660,6 @@
       "category": "Трансферы",
       "link": "https://www.hltv.org/news/46047/tyloo-bench-moseyuh",
       "published": "2026-11-25T09:36:00+00:00"
-    },
-    {
-      "title": "Lake: \"We play best when we're most energetic\"",
-      "title_ru": "Лейк: «Мы играем лучше всего, когда у нас больше всего энергии»",
-      "summary": "M80 kept the vibes high as they toppled HEROIC.",
-      "summary_ru": "Команда M80 поддерживала высокий уровень энергии, победив HEROIC.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/W4yK7Z3ve3hHC3dab3g6bx.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=472&q=75&rect=777%2C0%2C4472%2C2974&w=800&s=77fdf6ad466a75d169cdd3f84ffc4e41",
-      "source": "HLTV",
-      "category": "Команды",
-      "link": "https://www.hltv.org/news/46046/lake-we-play-best-when-were-most-energetic",
-      "published": "2026-11-25T07:28:00+00:00"
     }
   ]
 }
