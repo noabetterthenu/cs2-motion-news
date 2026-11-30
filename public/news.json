@@ -1,11 +1,33 @@
 {
-  "updated_at": "2026-11-30T19:56:26.613646+00:00",
+  "updated_at": "2026-11-30T20:37:31.312301+00:00",
   "articles": [
     {
+      "title": "On the ground at PGL Major Singapore Stage 2",
+      "title_ru": "На месте событий PGL Major Singapore, этап 2",
+      "summary": "Welcome to the home of our behind the scenes action for Stage 1.",
+      "summary_ru": "Добро пожаловать в раздел, посвященный закулисной работе на этапе 1.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/-wQ_YHghnBX0ge3ZMWok8T.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=0%2C1%2C6261%2C4174&w=800&s=34258d9f2a7657265d3af2a02109e1cd",
+      "source": "HLTV",
+      "category": "Турниры",
+      "link": "https://www.hltv.org/news/46080/on-the-ground-at-pgl-major-singapore-stage-2",
+      "published": "2026-11-30T20:30:00+00:00"
+    },
+    {
+      "title": "MisteM: \"We know we can play with the top dogs\"",
+      "title_ru": "MisteM: «Мы знаем, что можем играть на одном уровне с лучшими»",
+      "summary": "Eternal Fire made it to Stage 2 of the Major, and their captain thinks they could have gone further.",
+      "summary_ru": "Eternal Fire прошли во второй этап мейджора, и их капитан считает, что они могли бы продвинуться еще дальше.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/Ci4nI7AgNHkv-cexU9_wiv.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=474&q=75&w=800&s=3e77c43506e99a1dcf9084c32446dae6",
+      "source": "HLTV",
+      "category": "Команды",
+      "link": "https://www.hltv.org/news/46108/mistem-we-know-we-can-play-with-the-top-dogs",
+      "published": "2026-11-30T20:12:00+00:00"
+    },
+    {
       "title": "syph0: \"We don't have pressure at the Major like we didn't have pressure at PGL Masters\"",
-      "title_ru": "",
+      "title_ru": "syph0: «На нас нет давления на мейджоре, как не было давления на PGL Masters»",
       "summary": "Nemiga are the youngest team in Singapore but their star insists they aren't feeling the pressure.",
-      "summary_ru": "",
+      "summary_ru": "Nemiga — самая молодая команда в Сингапуре, но ее звезда утверждает, что они не чувствуют давления.",
       "image": "https://img-cdn.hltv.org/gallerypicture/vYB3eEpUNIO67uP9AdrpDp.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=472&q=75&rect=2260%2C205%2C4520%2C3005&w=800&s=0c19ac9660cee115d6c6a3b5c258c118",
       "source": "HLTV",
       "category": "Турниры",
@@ -143,17 +165,6 @@
       "category": "Команды",
       "link": "https://www.hltv.org/news/46092/stavn-adamb-doesnt-need-a-lot-of-resources-and-you-can-always-rely-on-him",
       "published": "2026-11-29T17:15:00+00:00"
-    },
-    {
-      "title": "On the ground at PGL Major Singapore Stage 2",
-      "title_ru": "На месте событий PGL Major Singapore, этап 2",
-      "summary": "Welcome to the home of our behind the scenes action for Stage 1.",
-      "summary_ru": "Добро пожаловать в раздел, посвященный закулисной работе на этапе 1.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/-wQ_YHghnBX0ge3ZMWok8T.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=0%2C1%2C6261%2C4174&w=800&s=34258d9f2a7657265d3af2a02109e1cd",
-      "source": "HLTV",
-      "category": "Турниры",
-      "link": "https://www.hltv.org/news/46080/on-the-ground-at-pgl-major-singapore-stage-2",
-      "published": "2026-11-29T16:58:00+00:00"
     },
     {
       "title": "Short news: Week 46",
@@ -649,17 +660,6 @@
       "category": "Обновления",
       "link": "https://www.hltv.org/news/46059/parivision-dispatch-lynn-vision-to-make-stage-2",
       "published": "2026-11-26T11:06:00+00:00"
-    },
-    {
-      "title": "HEROIC dump FaZe out of Singapore",
-      "title_ru": "HEROIC выбивает FaZe из Сингапура",
-      "summary": "FaZe's disappointing season ends on a whimper as they exit the Major in 28th-30th place.",
-      "summary_ru": "Разочаровывающий сезон FaZe завершился на печальной ноте: команда покинула мейджор, заняв 28–30-е место.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/GhFvtHcCqQGffOSf0E3fka.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=472&q=75&rect=1142%2C0%2C3574%2C2377&w=800&s=9b0b4b1d3c992610bcdaf07be988703e",
-      "source": "HLTV",
-      "category": "Команды",
-      "link": "https://www.hltv.org/news/46058/heroic-dump-faze-out-of-singapore",
-      "published": "2026-11-26T09:08:00+00:00"
     }
   ]
 }
