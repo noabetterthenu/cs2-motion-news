@@ -1,6 +1,50 @@
 {
-  "updated_at": "2026-12-01T17:40:24.895406+00:00",
+  "updated_at": "2026-12-01T19:40:54.402647+00:00",
   "articles": [
+    {
+      "title": "On the ground at PGL Major Singapore Stage 2",
+      "title_ru": "На месте событий PGL Major Singapore, этап 2",
+      "summary": "Welcome to the home of our behind the scenes action for Stage 1.",
+      "summary_ru": "Добро пожаловать в раздел, посвященный закулисной работе на этапе 1.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/-wQ_YHghnBX0ge3ZMWok8T.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=0%2C1%2C6261%2C4174&w=800&s=34258d9f2a7657265d3af2a02109e1cd",
+      "source": "HLTV",
+      "category": "Турниры",
+      "link": "https://www.hltv.org/news/46080/on-the-ground-at-pgl-major-singapore-stage-2",
+      "published": "2026-12-01T19:14:00+00:00"
+    },
+    {
+      "title": "CCT announce expanded circuit for 2027",
+      "title_ru": "CCT объявляет о расширении календаря на 2027 год",
+      "summary": "The organizer will hold 74 events across Europe and South America.",
+      "summary_ru": "Организатор проведет 74 мероприятия в Европе и Южной Америке.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/uMPVLkSKwMs6PPBsDS5xPL.png?auto=compress&ixlib=java-2.1.0&q=75&s=b13e45d9ceddcdcf44663119c3136af3",
+      "source": "HLTV",
+      "category": "Команды",
+      "link": "https://www.hltv.org/news/46127/cct-announce-expanded-circuit-for-2027",
+      "published": "2026-12-01T19:05:00+00:00"
+    },
+    {
+      "title": "poiii on facing top teams: \"We did damage in the beginning with one week of practice, so hopefully we can do even more this time\"",
+      "title_ru": "poiii о встречах с топ-командами: «В начале мы нанесли урон, потренировавшись всего неделю, так что, надеюсь, на этот раз мы сможем сделать еще больше».",
+      "summary": "poiii is looking forward to 100 Thieves testing their mettle against the top dogs.",
+      "summary_ru": "poiii с нетерпением ждет, когда 100 Thieves проверят свои силы в схватке с лучшими из лучших.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/rbJrM7U9wrFdoRNaLpyGWw.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&w=800&s=a10c4cd609bca89c477a1a7dc076bb5c",
+      "source": "HLTV",
+      "category": "Команды",
+      "link": "https://www.hltv.org/news/46126/poiii-on-facing-top-teams-we-did-damage-in-the-beginning-with-one-week-of-practice-so-hopefully-we-can-do-even-more-this-time",
+      "published": "2026-12-01T18:29:00+00:00"
+    },
+    {
+      "title": "nqz: \"We truly hope that we can stick together because we have such a special group here\"",
+      "title_ru": "nqz: «Мы очень надеемся, что сможем остаться вместе, потому что у нас здесь такая особенная команда»",
+      "summary": "Rumors around insani's future continue to plague MIBR but nqz hopes the team can continue growing together.",
+      "summary_ru": "Слухи о будущем insani продолжают преследовать MIBR, но nqz надеется, что команда сможет и дальше расти вместе.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/n_igXd2YcbrcKKWG6EMte5.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=0%2C1%2C7118%2C4745&w=800&s=957a69b72a0fce0866768c91c34d2f24",
+      "source": "HLTV",
+      "category": "Команды",
+      "link": "https://www.hltv.org/news/46121/nqz-we-truly-hope-that-we-can-stick-together-because-we-have-such-a-special-group-here",
+      "published": "2026-12-01T18:00:00+00:00"
+    },
     {
       "title": "Singapore Stage 3 Fantasy to deliver 50% more season points",
       "title_ru": "Этап 3 в Сингапуре: фэнтези-команда принесет на 50% больше очков за сезон",
@@ -143,17 +187,6 @@
       "category": "Команды",
       "link": "https://www.hltv.org/news/46112/siuhy-now-im-able-to-lead-the-team-in-a-way-where-i-know-that-i-can-be-very-effective",
       "published": "2026-11-30T20:55:00+00:00"
-    },
-    {
-      "title": "On the ground at PGL Major Singapore Stage 2",
-      "title_ru": "На месте событий PGL Major Singapore, этап 2",
-      "summary": "Welcome to the home of our behind the scenes action for Stage 1.",
-      "summary_ru": "Добро пожаловать в раздел, посвященный закулисной работе на этапе 1.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/-wQ_YHghnBX0ge3ZMWok8T.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=0%2C1%2C6261%2C4174&w=800&s=34258d9f2a7657265d3af2a02109e1cd",
-      "source": "HLTV",
-      "category": "Турниры",
-      "link": "https://www.hltv.org/news/46080/on-the-ground-at-pgl-major-singapore-stage-2",
-      "published": "2026-11-30T20:30:00+00:00"
     },
     {
       "title": "MisteM: \"We know we can play with the top dogs\"",
@@ -627,39 +660,6 @@
       "category": "Команды",
       "link": "https://www.hltv.org/news/46074/100-thieves-eliminate-m80-to-make-it-to-stage-2",
       "published": "2026-11-27T15:16:00+00:00"
-    },
-    {
-      "title": "HexT: \"In tier two, salaries are going to be lower until they change, if they change, Major revenue\"",
-      "title_ru": "HexT: «На втором уровне зарплаты будут ниже, пока они не изменятся, если изменятся, основной доход»",
-      "summary": "Wildcard's lurker spoke about the impact of the new sticker system in relation to organizations being able to make a profit.",
-      "summary_ru": "Lurker из Wildcard рассказал о влиянии новой системы стикеров на способность организаций получать прибыль.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/mLgZB5FLnY68Dtyn86984W.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=0%2C1%2C6034%2C4022&w=800&s=f792e7f2925bb6f8354c034dd264d23c",
-      "source": "HLTV",
-      "category": "Турниры",
-      "link": "https://www.hltv.org/news/46073/hext-in-tier-two-salaries-are-going-to-be-lower-until-they-change-if-they-change-major-revenue",
-      "published": "2026-11-27T13:07:00+00:00"
-    },
-    {
-      "title": "Imperial outlast Wildcard to progress to Stage 2",
-      "title_ru": "Imperial обыграла Wildcard и прошла в Этап 2",
-      "summary": "Just one more spot remains up for grabs.",
-      "summary_ru": "Осталось всего одно свободное место.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/Ey3r3PFj-Ch125dp1uiz9B.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=1425%2C297%2C4760%2C3170&w=800&s=3d7b2eeb84a71bb8c783047449cfdd05",
-      "source": "HLTV",
-      "category": "Команды",
-      "link": "https://www.hltv.org/news/46072/imperial-outlast-wildcard-to-progress-to-stage-2",
-      "published": "2026-11-27T11:48:00+00:00"
-    },
-    {
-      "title": "Snappi: \"Major pressure maybe hit us\"",
-      "title_ru": "Snappi: «На нас может обрушиться серьезное давление»",
-      "summary": "An inexperienced HEROIC did not show their true potential in Singapore, according to their coach.",
-      "summary_ru": "По словам тренера, неопытная команда HEROIC не смогла раскрыть свой истинный потенциал в Сингапуре.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/HauWkN57bVBkVJf39dJ4X3.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=472&q=75&rect=2933%2C584%2C4102%2C2727&w=800&s=6d30014e81c8f6b2153e942808e07fa6",
-      "source": "HLTV",
-      "category": "Турниры",
-      "link": "https://www.hltv.org/news/46071/snappi-major-pressure-maybe-hit-us",
-      "published": "2026-11-27T09:26:00+00:00"
     }
   ]
 }
