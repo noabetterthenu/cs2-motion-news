@@ -1,6 +1,39 @@
 {
-  "updated_at": "2026-12-01T08:02:22.247698+00:00",
+  "updated_at": "2026-12-01T10:57:26.292329+00:00",
   "articles": [
+    {
+      "title": "Short news: Week 47",
+      "title_ru": "Короткие новости: неделя 47",
+      "summary": "Catch up with more Counter-Strike news in bite-sized pieces.",
+      "summary_ru": "Узнавайте больше новостей о Counter-Strike в коротких сводках.",
+      "image": "",
+      "source": "HLTV",
+      "category": "Команды",
+      "link": "https://www.hltv.org/news/46117/short-news-week-47",
+      "published": "2026-12-01T10:20:00+00:00"
+    },
+    {
+      "title": "Sources: OG set to release team",
+      "title_ru": "Источники: команда OG готовится к релизу",
+      "summary": "The European organization is understood to be pausing its CS operations.",
+      "summary_ru": "Как стало известно, европейская организация приостанавливает свою деятельность в сфере CS.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/ULR7Enl-eUT8URUt_iT6Sq.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=474&q=75&w=800&s=7cfa3c8475a8c8e3d8ad925439e3b0cf",
+      "source": "HLTV",
+      "category": "Команды",
+      "link": "https://www.hltv.org/news/46122/sources-og-set-to-release-team",
+      "published": "2026-12-01T09:55:00+00:00"
+    },
+    {
+      "title": "Nemiga come back from 0-7 to secure Stage 3 spot over MIBR",
+      "title_ru": "Nemiga отыгралась со счета 0–7 и обеспечила себе место в 3-м этапе, обыграв MIBR",
+      "summary": "MIBR head home after a fruitless Stage 2, ruing missed opportunities in three close losses.",
+      "summary_ru": "MIBR возвращаются домой после неудачного 2-го этапа, сожалея об упущенных возможностях в трех поражениях с минимальным отрывом.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/E2iKkoVhaQ1VViAaEqexY1.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=576%2C439%2C4276%2C2848&w=800&s=ab745ef9ae55e70e131ff9f9c6be6ab6",
+      "source": "HLTV",
+      "category": "Команды",
+      "link": "https://www.hltv.org/news/46120/nemiga-come-back-from-0-7-to-secure-stage-3-spot-over-mibr",
+      "published": "2026-12-01T08:15:00+00:00"
+    },
     {
       "title": "sjuush: \"We always felt like we had the level of the tier-one teams\"",
       "title_ru": "sjuush: «Мы всегда чувствовали, что у нас уровень команд первого эшелона»",
@@ -88,17 +121,6 @@
       "category": "Команды",
       "link": "https://www.hltv.org/news/46104/jt-we-have-higher-aspirations",
       "published": "2026-11-30T17:26:00+00:00"
-    },
-    {
-      "title": "Short news: Week 47",
-      "title_ru": "Короткие новости: неделя 47",
-      "summary": "Catch up with more Counter-Strike news in bite-sized pieces.",
-      "summary_ru": "Узнавайте больше новостей о Counter-Strike в коротких сводках.",
-      "image": "",
-      "source": "HLTV",
-      "category": "Команды",
-      "link": "https://www.hltv.org/news/46117/short-news-week-47",
-      "published": "2026-11-30T16:50:00+00:00"
     },
     {
       "title": "PGL Major Stage 2 round 5 matchups set",
@@ -638,28 +660,6 @@
       "category": "Команды",
       "link": "https://www.hltv.org/news/46065/wildcard-outlast-chinggis-warriors-to-stay-alive-in-singapore",
       "published": "2026-11-26T15:50:00+00:00"
-    },
-    {
-      "title": "BLAST announces invited teams for Bounty 2027",
-      "title_ru": "BLAST объявляет приглашенные команды на Bounty 2027",
-      "summary": "Few top teams will appear at BLAST's event due to the clash with PGL Bucharest.",
-      "summary_ru": "На турнире BLAST примут участие лишь несколько лучших команд из-за совпадения дат с PGL Bucharest.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/h7lwmiSZ3gp_3V9JlloPFa.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=474&q=75&w=800&s=c69a3a4f6bcfb257526ae453b4ee3a55",
-      "source": "HLTV",
-      "category": "Команды",
-      "link": "https://www.hltv.org/news/46067/blast-announces-invited-teams-for-bounty-2027",
-      "published": "2026-11-26T14:19:00+00:00"
-    },
-    {
-      "title": "HObbit: \"If dastan was on level five when I played with him, now he is level 10\"",
-      "title_ru": "HObbit: «Если раньше, когда я играл с Дастаном, он был на пятом уровне, то сейчас он на десятом»",
-      "summary": "dastan has come a long way since he was HObbit's in-game leader in 2016.",
-      "summary_ru": "Дастан прошел долгий путь с тех пор, как в 2016 году он был игровым лидером команды HObbit.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/0nqyW4Lasnlt_A1Op3Na5y.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=474&q=75&w=800&s=5c24869ee06c9369a6a43a5256165e21",
-      "source": "HLTV",
-      "category": "Команды",
-      "link": "https://www.hltv.org/news/46061/hobbit-if-dastan-was-on-level-five-when-i-played-with-him-now-he-is-level-10",
-      "published": "2026-11-26T14:04:00+00:00"
     }
   ]
 }
