@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-02T21:24:16.150771+00:00",
+  "updated_at": "2026-12-02T23:14:44.082159+00:00",
   "articles": [
+    {
+      "title": "paiN bench Tatu",
+      "title_ru": "Tatu в запасе paiN",
+      "summary": "paiN have opted to bench the former academy player after only 79 days on the team.",
+      "summary_ru": "paiN решили перевести бывшего игрока академии в запас после всего 79 дней в команде.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/j6rKk_HnGJzv8zevFASda5.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&w=800&s=e7ddb739fbfca5fde3957c01244a4425",
+      "source": "HLTV",
+      "category": "Трансферы",
+      "link": "https://www.hltv.org/news/46151/pain-bench-tatu",
+      "published": "2026-12-02T21:48:00+00:00"
+    },
     {
       "title": "FalleN on not retiring: \"It doesn't change much, because everything we [were doing] was pretending that I wouldn't retire\"",
       "title_ru": "FalleN о том, что не уходит на пенсию: «Это мало что меняет, потому что всё, что мы [делали], было основано на том, что я не уйду на пенсию».",
@@ -649,17 +660,6 @@
       "category": "Команды",
       "link": "https://www.hltv.org/news/46098/fut-defeat-astralis-2-0-to-reach-stage-3",
       "published": "2026-11-29T12:42:00+00:00"
-    },
-    {
-      "title": "Revitalized G2 march past 1win into Stage 3",
-      "title_ru": "G2, набравшая новые силы, обошла 1win и вышла в 3-й этап",
-      "summary": "Despite poor form heading into the Major, G2 have breezed into Stage 3 in Singapore.",
-      "summary_ru": "Несмотря на плохую форму перед началом мейджора, G2 легко прошли в 3-й этап в Сингапуре.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/IYxb8a3Ld1xED144t3S-Hz.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=474&q=75&w=800&s=8cc4872cca0fecb6557079860194d3d4",
-      "source": "HLTV",
-      "category": "Команды",
-      "link": "https://www.hltv.org/news/46097/revitalized-g2-march-past-1win-into-stage-3",
-      "published": "2026-11-29T10:12:00+00:00"
     }
   ]
 }
