@@ -1,6 +1,28 @@
 {
-  "updated_at": "2026-12-02T17:23:50.120599+00:00",
+  "updated_at": "2026-12-02T19:19:49.249334+00:00",
   "articles": [
+    {
+      "title": "On the ground at PGL Major Singapore Stage 3",
+      "title_ru": "На месте событий PGL Major Singapore, этап 3",
+      "summary": "Welcome to the home of our behind the scenes action for Stage 3.",
+      "summary_ru": "Добро пожаловать в раздел, посвященный нашей закулисной деятельности на 3-м этапе.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/plzeKII_Iyy7_8XW3ulTWc.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=0%2C1%2C8192%2C5461&w=800&s=894cafb0d669a4affc7f40de161e291b",
+      "source": "HLTV",
+      "category": "Турниры",
+      "link": "https://www.hltv.org/news/46135/on-the-ground-at-pgl-major-singapore-stage-3",
+      "published": "2026-12-02T19:07:00+00:00"
+    },
+    {
+      "title": "NiKo: \"The season was a complete waste, so we just want to give it our all for this Major\"",
+      "title_ru": "NiKo: «Сезон был совершенно бесполезным, поэтому мы просто хотим выложиться на этом мейджоре»",
+      "summary": "NiKo wants to end the year on a high amidst reports of karrigan's impending benching.",
+      "summary_ru": "NiKo хочет завершить год на высокой ноте на фоне сообщений о предстоящем переводе karrigan'а в запас.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/77kBN4rx4DNcaxnOZ8UCZx.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=472&q=75&rect=841%2C0%2C4129%2C2747&w=800&s=75e47c68649e902923d4207f4ff573cf",
+      "source": "HLTV",
+      "category": "Турниры",
+      "link": "https://www.hltv.org/news/46139/niko-the-season-was-a-complete-waste-so-we-just-want-to-give-it-our-all-for-this-major",
+      "published": "2026-12-02T18:01:00+00:00"
+    },
     {
       "title": "ENCE brand sold to Swedish ownership",
       "title_ru": "Бренд ENCE продан шведским владельцам",
@@ -143,17 +165,6 @@
       "category": "Турниры",
       "link": "https://www.hltv.org/news/46136/falcons-begin-major-title-defense-with-victory-over-100-thieves",
       "published": "2026-12-02T07:04:00+00:00"
-    },
-    {
-      "title": "On the ground at PGL Major Singapore Stage 3",
-      "title_ru": "На месте событий PGL Major Singapore, этап 3",
-      "summary": "Welcome to the home of our behind the scenes action for Stage 3.",
-      "summary_ru": "Добро пожаловать в раздел, посвященный нашей закулисной деятельности на 3-м этапе.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/plzeKII_Iyy7_8XW3ulTWc.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=0%2C1%2C8192%2C5461&w=800&s=894cafb0d669a4affc7f40de161e291b",
-      "source": "HLTV",
-      "category": "Турниры",
-      "link": "https://www.hltv.org/news/46135/on-the-ground-at-pgl-major-singapore-stage-3",
-      "published": "2026-12-02T04:47:00+00:00"
     },
     {
       "title": "Best highlights from PGL Major Singapore Stage 3",
@@ -649,17 +660,6 @@
       "category": "Команды",
       "link": "https://www.hltv.org/news/46094/cobrazera-on-his-second-chance-in-mongolz-i-think-im-kind-of-lucky",
       "published": "2026-11-29T08:27:00+00:00"
-    },
-    {
-      "title": "NAVI go 2-1 as BO1s conclude in Singapore",
-      "title_ru": "NAVI выигрывают со счетом 2:1 по итогам матчей BO1 в Сингапуре",
-      "summary": "Only series play from here on out at the Major in Singapore.",
-      "summary_ru": "С этого момента на мейджоре в Сингапуре будут проводиться только серии матчей.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/CwtPQwYPexSb2gvyGl9Za_.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=474&q=75&w=800&s=c1505b1ddaae71dcb041032b31505939",
-      "source": "HLTV",
-      "category": "Команды",
-      "link": "https://www.hltv.org/news/46093/navi-go-2-1-as-bo1s-conclude-in-singapore",
-      "published": "2026-11-29T08:03:00+00:00"
     }
   ]
 }
