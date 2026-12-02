@@ -1,6 +1,39 @@
 {
-  "updated_at": "2026-12-02T05:56:03.106570+00:00",
+  "updated_at": "2026-12-02T08:02:23.434661+00:00",
   "articles": [
+    {
+      "title": "karrigan: \"I have no intention of retiring\"",
+      "title_ru": "karrigan: «Я не собираюсь уходить на пенсию»",
+      "summary": "\"I'm still hungry to compete and motivated to win,\" the Danish captain added.",
+      "summary_ru": "«Я по-прежнему жажду соревноваться и мотивирован на победу», — добавил датский капитан.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/_cRS53PLOH2h2cdpJeV_Dh.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=474&q=75&w=800&s=2d2d1f4a4af66ec2fd3f68b367febb2f",
+      "source": "HLTV",
+      "category": "Команды",
+      "link": "https://www.hltv.org/news/46138/karrigan-i-have-no-intention-of-retiring",
+      "published": "2026-12-02T07:41:00+00:00"
+    },
+    {
+      "title": "Nemiga fight back to defeat BETBOOM in Stage 3 opener",
+      "title_ru": "Nemiga отыгралась и победила BETBOOM в первом матче 3-го этапа",
+      "summary": "syph0 and Xant3r led the way as Nemiga recovered from a map down.",
+      "summary_ru": "syph0 и Xant3r вели команду вперед, и Nemiga отыгралась после проигрыша на первой карте.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/ts2Pd7B42sa-MIhjovnPDe.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=474&q=75&w=800&s=2958b0b6c062efcadb6ae39f64ae2b45",
+      "source": "HLTV",
+      "category": "Команды",
+      "link": "https://www.hltv.org/news/46137/nemiga-fight-back-to-defeat-betboom-in-stage-3-opener",
+      "published": "2026-12-02T07:12:00+00:00"
+    },
+    {
+      "title": "Falcons begin Major title defense with victory over 100 Thieves",
+      "title_ru": "Falcons начинают защиту титула мейджора с победы над 100 Thieves",
+      "summary": "The IEM Cologne Major champions won their first-ever Cache game.",
+      "summary_ru": "Чемпионы IEM Cologne Major выиграли свой первый матч на карте Cache.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/pASPKDatuaAG2aBumdiE1G.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=474&q=75&w=800&s=7bfa5cb79918812286310851aedff7f4",
+      "source": "HLTV",
+      "category": "Турниры",
+      "link": "https://www.hltv.org/news/46136/falcons-begin-major-title-defense-with-victory-over-100-thieves",
+      "published": "2026-12-02T07:04:00+00:00"
+    },
     {
       "title": "On the ground at PGL Major Singapore Stage 3",
       "title_ru": "На месте событий PGL Major Singapore, этап 3",
@@ -627,39 +660,6 @@
       "category": "Команды",
       "link": "https://www.hltv.org/news/46087/astralis-defeat-navi-to-enter-2-0-pool",
       "published": "2026-11-28T13:43:00+00:00"
-    },
-    {
-      "title": "HeavyGod and r1nkle power G2 into 2-0 pool",
-      "title_ru": "Благодаря HeavyGod и r1nkle команда G2 выходит из группы со счетом 2–0",
-      "summary": "The duo's firepower kept G2 flawless on day one.",
-      "summary_ru": "Благодаря огневой мощи этого дуэта G2 не потерпела ни одного поражения в первый день.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/gCFSnAN9Mur2hCXgYf65d9.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=0%2C0%2C4951%2C3300&w=800&s=708931080a80e88e5e77f0c962577c3f",
-      "source": "HLTV",
-      "category": "Команды",
-      "link": "https://www.hltv.org/news/46083/heavygod-and-r1nkle-power-g2-into-2-0-pool",
-      "published": "2026-11-28T10:33:00+00:00"
-    },
-    {
-      "title": "Round 1 ends with 100T taking down MIBR; G2 to play NIP in round 2",
-      "title_ru": "1-й раунд завершается победой 100T над MIBR; во 2-м раунде G2 сыграет с NIP",
-      "summary": "An upset-free first round opened Stage 2 of the Singapore Major.",
-      "summary_ru": "Второй этап мейджора в Сингапуре начался с первого раунда, в котором не было неожиданностей.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/uxc7Javve-yGqBWpc9EacG.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=474&q=75&w=800&s=557e7c464b51c99f06a1e76a0e82386c",
-      "source": "HLTV",
-      "category": "Команды",
-      "link": "https://www.hltv.org/news/46082/round-1-ends-with-100t-taking-down-mibr-g2-to-play-nip-in-round-2",
-      "published": "2026-11-28T08:35:00+00:00"
-    },
-    {
-      "title": "Visualized: Every team at PGL Major Singapore Stage 2",
-      "title_ru": "Визуализация: все команды на втором этапе PGL Major Singapore",
-      "summary": "Eight more teams go under the microscope.",
-      "summary_ru": "Еще восемь команд попадают под пристальное внимание.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/Frldk9B1ORJGFbQvYc7ezt.png?auto=compress&ixlib=java-2.1.0&q=75&w=800&s=5653ca929e248820d55b81274c7ceb11",
-      "source": "HLTV",
-      "category": "Турниры",
-      "link": "https://www.hltv.org/news/46069/visualized-every-team-at-pgl-major-singapore-stage-2",
-      "published": "2026-11-27T20:00:00+00:00"
     }
   ]
 }
