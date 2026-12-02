@@ -1,6 +1,39 @@
 {
-  "updated_at": "2026-12-02T08:02:23.434661+00:00",
+  "updated_at": "2026-12-02T10:52:27.213030+00:00",
   "articles": [
+    {
+      "title": "Short news: Week 47",
+      "title_ru": "Короткие новости: неделя 47",
+      "summary": "Catch up with more Counter-Strike news in bite-sized pieces.",
+      "summary_ru": "Узнавайте больше новостей о Counter-Strike в коротких сводках.",
+      "image": "",
+      "source": "HLTV",
+      "category": "Команды",
+      "link": "https://www.hltv.org/news/46117/short-news-week-47",
+      "published": "2026-12-02T09:37:00+00:00"
+    },
+    {
+      "title": "FUT stun MOUZ to stay unbeaten in Singapore",
+      "title_ru": "FUT ошеломляют MOUZ и остаются непобежденными в Сингапуре",
+      "summary": "Krabeni led the way with 36 kills and a 1.59 rating as FUT beat the IEM Beijing champions.",
+      "summary_ru": "Krabeni стал лидером с 36 фрагами и рейтингом 1,59, а FUT обыграли чемпионов IEM Beijing.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/k2mKm9_KV9eaJDdIoCck7d.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=474&q=75&w=800&s=7e453be943afcce4c9dcecee36542db0",
+      "source": "HLTV",
+      "category": "Команды",
+      "link": "https://www.hltv.org/news/46140/fut-stun-mouz-to-stay-unbeaten-in-singapore",
+      "published": "2026-12-02T09:22:00+00:00"
+    },
+    {
+      "title": "Spirit move past Astralis in Singapore",
+      "title_ru": "Spirit обошла Astralis в Сингапуре",
+      "summary": "The Russian side got their Major campaign off on the right foot.",
+      "summary_ru": "Российская команда начала свою кампанию на мейджоре с правильной ноги.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/TjPGrtg8jdQBlnMk4CCIq2.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=474&q=75&w=800&s=e45fea969095e0e66d9b6e388aa6b4f3",
+      "source": "HLTV",
+      "category": "Команды",
+      "link": "https://www.hltv.org/news/46141/spirit-move-past-astralis-in-singapore",
+      "published": "2026-12-02T09:18:00+00:00"
+    },
     {
       "title": "karrigan: \"I have no intention of retiring\"",
       "title_ru": "karrigan: «Я не собираюсь уходить на пенсию»",
@@ -220,17 +253,6 @@
       "category": "Команды",
       "link": "https://www.hltv.org/news/46123/100-thieves-record-winning-streak-on-dust2-comes-to-an-end",
       "published": "2026-12-01T11:05:00+00:00"
-    },
-    {
-      "title": "Short news: Week 47",
-      "title_ru": "Короткие новости: неделя 47",
-      "summary": "Catch up with more Counter-Strike news in bite-sized pieces.",
-      "summary_ru": "Узнавайте больше новостей о Counter-Strike в коротких сводках.",
-      "image": "",
-      "source": "HLTV",
-      "category": "Команды",
-      "link": "https://www.hltv.org/news/46117/short-news-week-47",
-      "published": "2026-12-01T10:20:00+00:00"
     },
     {
       "title": "Sources: OG set to release team",
@@ -638,28 +660,6 @@
       "category": "Турниры",
       "link": "https://www.hltv.org/news/46090/pgl-major-stage-2-round-3-matchups-set",
       "published": "2026-11-28T15:12:00+00:00"
-    },
-    {
-      "title": "FlyQuest send PARIVISION to the elimination zone in Singapore",
-      "title_ru": "FlyQuest отправляет PARIVISION в зону вылета в Сингапуре",
-      "summary": "Jame and company have a mountain to climb to continue their run at the PGL Major.",
-      "summary_ru": "Jame и компании предстоит преодолеть немало трудностей, чтобы продолжить выступление на PGL Major.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/8WYfOy7YIKPZymSycFj8gO.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=180%2C248%2C2980%2C1987&w=800&s=9e6c9e521d3c2c2739eec4b3343b740e",
-      "source": "HLTV",
-      "category": "Команды",
-      "link": "https://www.hltv.org/news/46089/flyquest-send-parivision-to-the-elimination-zone-in-singapore",
-      "published": "2026-11-28T14:59:00+00:00"
-    },
-    {
-      "title": "Astralis defeat NAVI to enter 2-0 pool",
-      "title_ru": "Astralis обыграли NAVI и вышли в группу 2–0",
-      "summary": "NAVI came agonizingly close to completing a comeback from 2-10 down.",
-      "summary_ru": "NAVI были мучительно близки к тому, чтобы совершить камбэк со счета 2:10.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/iCqh_I5Ipf6IDKbw_g6vWZ.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=1358%2C351%2C4174%2C2780&w=800&s=53f5465a9210bf527e634a2aea608411",
-      "source": "HLTV",
-      "category": "Команды",
-      "link": "https://www.hltv.org/news/46087/astralis-defeat-navi-to-enter-2-0-pool",
-      "published": "2026-11-28T13:43:00+00:00"
     }
   ]
 }
