@@ -1,6 +1,28 @@
 {
-  "updated_at": "2026-12-02T03:47:05.854848+00:00",
+  "updated_at": "2026-12-02T05:56:03.106570+00:00",
   "articles": [
+    {
+      "title": "On the ground at PGL Major Singapore Stage 3",
+      "title_ru": "На месте событий PGL Major Singapore, этап 3",
+      "summary": "Welcome to the home of our behind the scenes action for Stage 3.",
+      "summary_ru": "Добро пожаловать в раздел, посвященный нашей закулисной деятельности на 3-м этапе.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/plzeKII_Iyy7_8XW3ulTWc.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=0%2C1%2C8192%2C5461&w=800&s=894cafb0d669a4affc7f40de161e291b",
+      "source": "HLTV",
+      "category": "Турниры",
+      "link": "https://www.hltv.org/news/46135/on-the-ground-at-pgl-major-singapore-stage-3",
+      "published": "2026-12-02T04:47:00+00:00"
+    },
+    {
+      "title": "Best highlights from PGL Major Singapore Stage 3",
+      "title_ru": "Лучшие моменты 3-го этапа PGL Major Singapore",
+      "summary": "Catch the best clips from the next stage of the Major.",
+      "summary_ru": "Смотрите лучшие клипы следующего этапа мейджора.",
+      "image": "",
+      "source": "HLTV",
+      "category": "Турниры",
+      "link": "https://www.hltv.org/news/46134/best-highlights-from-pgl-major-singapore-stage-3",
+      "published": "2026-12-02T04:22:00+00:00"
+    },
     {
       "title": "AZR: \"The talent is obviously there and the mentality can be there sometimes\"",
       "title_ru": "АЗР: «Талант, очевидно, есть, а вот характер иногда проявляется»",
@@ -638,28 +660,6 @@
       "category": "Турниры",
       "link": "https://www.hltv.org/news/46069/visualized-every-team-at-pgl-major-singapore-stage-2",
       "published": "2026-11-27T20:00:00+00:00"
-    },
-    {
-      "title": "rain: \"I'm happy we've managed to get past [the tier 2 grind] now hopefully\"",
-      "title_ru": "rain: «Я рад, что нам удалось преодолеть [тяготы второго уровня], и теперь, надеюсь...»",
-      "summary": "The Norwegian rifler is looking forward to playing in more tier-one LANs in the new year.",
-      "summary_ru": "Норвежский райфлер с нетерпением ждет возможности сыграть на большем количестве LAN-турниров высшего уровня в новом году.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/oIjoAO1-kVquYtw2zRjPrf.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=2396%2C101%2C4782%2C3184&w=800&s=406e37e3b6a1ece5bf07983df8bc747f",
-      "source": "HLTV",
-      "category": "Команды",
-      "link": "https://www.hltv.org/news/46078/rain-im-happy-weve-managed-to-get-past-the-tier-2-grind-now-hopefully",
-      "published": "2026-11-27T19:00:00+00:00"
-    },
-    {
-      "title": "On the ground at PGL Major Singapore Stage 1",
-      "title_ru": "На месте событий PGL Major Singapore, этап 1",
-      "summary": "Welcome to the home of our behind the scenes action for Stage 1.",
-      "summary_ru": "Добро пожаловать в раздел, посвященный закулисной работе на этапе 1.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/Bi5G7VzhL9kiitQKlyZvFh.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=0%2C0%2C5518%2C3678&w=800&s=808ea066f06222f47d5543f7ee405123",
-      "source": "HLTV",
-      "category": "Турниры",
-      "link": "https://www.hltv.org/news/46033/on-the-ground-at-pgl-major-singapore-stage-1",
-      "published": "2026-11-27T18:17:00+00:00"
     }
   ]
 }
