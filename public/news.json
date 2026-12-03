@@ -1,6 +1,28 @@
 {
-  "updated_at": "2026-12-03T11:49:08.873658+00:00",
+  "updated_at": "2026-12-03T13:48:49.079757+00:00",
   "articles": [
+    {
+      "title": "Vitality win OT twice in 2-0 victory over Astralis to reach 1-1 pool",
+      "title_ru": "Vitality дважды побеждают в овертайме, одержав победу со счетом 2–0 над Astralis и сравняв счет в группе до 1–1",
+      "summary": "The apEX-led squad needed just two maps to secure the win, but had to go to extra rounds on both.",
+      "summary_ru": "Команде под руководством apEX понадобилось всего две карты, чтобы одержать победу, но на обеих картах пришлось играть дополнительные раунды.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/ZZ6OXrqbdUVq6IICi9ELUC.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=474&q=75&w=800&s=08402a0a7c36e7d99c0d5d52b43d5dff",
+      "source": "HLTV",
+      "category": "Команды",
+      "link": "https://www.hltv.org/news/46160/vitality-win-ot-twice-in-2-0-victory-over-astralis-to-reach-1-1-pool",
+      "published": "2026-12-03T13:31:00+00:00"
+    },
+    {
+      "title": "Short news: Week 47",
+      "title_ru": "Короткие новости: неделя 47",
+      "summary": "Catch up with more Counter-Strike news in bite-sized pieces.",
+      "summary_ru": "Узнавайте больше новостей о Counter-Strike в коротких сводках.",
+      "image": "",
+      "source": "HLTV",
+      "category": "Команды",
+      "link": "https://www.hltv.org/news/46117/short-news-week-47",
+      "published": "2026-12-03T12:38:00+00:00"
+    },
     {
       "title": "m0NESY show not enough as 1win upset Falcons to move into 2-0 pool",
       "title_ru": "m0NESY не смог помочь команде, и 1win обыграла Falcons, выйдя в группу с результатом 2–0",
@@ -88,17 +110,6 @@
       "category": "Команды",
       "link": "https://www.hltv.org/news/46142/xfl0ud-on-sunpayus-the-team-is-young-hes-an-unc-but-we-are-finding-the-middle-way",
       "published": "2026-12-02T19:51:00+00:00"
-    },
-    {
-      "title": "Short news: Week 47",
-      "title_ru": "Короткие новости: неделя 47",
-      "summary": "Catch up with more Counter-Strike news in bite-sized pieces.",
-      "summary_ru": "Узнавайте больше новостей о Counter-Strike в коротких сводках.",
-      "image": "",
-      "source": "HLTV",
-      "category": "Команды",
-      "link": "https://www.hltv.org/news/46117/short-news-week-47",
-      "published": "2026-12-02T19:24:00+00:00"
     },
     {
       "title": "On the ground at PGL Major Singapore Stage 3",
@@ -649,17 +660,6 @@
       "category": "Команды",
       "link": "https://www.hltv.org/news/46100/lynn-vision-ceo-on-pulling-support-for-the-team-they-havent-fulfilled-their-potential",
       "published": "2026-11-29T16:02:00+00:00"
-    },
-    {
-      "title": "GUM: \"The pressure is from the expectation for better results, not from the org disbanding\"",
-      "title_ru": "Глобальный менеджер по персоналу: «Давление связано с ожиданием лучших результатов, а не с роспуском организации»",
-      "summary": "LVG were told they needed to make Stage 3 before the event, but their coach doesn't think this was the reason for their early exit.",
-      "summary_ru": "Команде LVG сказали, что им нужно пройти 3-й этап до начала мероприятия, но их тренер не считает, что это стало причиной их раннего вылета.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/BZxxm0gybk-xetotRLDLO_.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=0%2C1%2C7302%2C4868&w=800&s=472c1fb0a446f7ddf4b3fb6561a53e55",
-      "source": "HLTV",
-      "category": "Команды",
-      "link": "https://www.hltv.org/news/46096/gum-the-pressure-is-from-the-expectation-for-better-results-not-from-the-org-disbanding",
-      "published": "2026-11-29T14:59:00+00:00"
     }
   ]
 }
