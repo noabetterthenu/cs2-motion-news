@@ -1,6 +1,28 @@
 {
-  "updated_at": "2026-12-03T20:30:20.060501+00:00",
+  "updated_at": "2026-12-03T22:29:56.301660+00:00",
   "articles": [
+    {
+      "title": "paiN complete roster with KSCERATO's Bold Prediction gtw",
+      "title_ru": "Полный состав paiN и смелый прогноз KSCERATO gtw",
+      "summary": "The 16-year-old is making his debut against his former team, RED Canids Academy.",
+      "summary_ru": "16-летний игрок дебютирует в матче против своей бывшей команды RED Canids Academy.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/Pr4XOz6t_AHU-ZunbG8Uf8.png?auto=compress&ixlib=java-2.1.0&q=75&rect=0%2C0%2C1279%2C852&w=800&s=371ece2a51c73491af1b933bf4cad2c9",
+      "source": "HLTV",
+      "category": "Трансферы",
+      "link": "https://www.hltv.org/news/46166/pain-complete-roster-with-ksceratos-bold-prediction-gtw",
+      "published": "2026-12-03T22:03:00+00:00"
+    },
+    {
+      "title": "nafany: \"When it was 2021 or 2022, making the Major was like a Happy New Year, but now it's like regular holidays\"",
+      "title_ru": "nafany: «Когда это было в 2021 или 2022 году, попадание на мейджор было похоже на Новый год, но теперь это как обычные праздники»",
+      "summary": "\"It feels different because I grew up, I'm watching the game with different eyes,\" the Russian IGL adds.",
+      "summary_ru": "«Ощущения другие, потому что я повзрослел и смотрю на игру другими глазами», — добавляет российский IGL.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/Wn5l4o4TLu-07OnMdCfi0S.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=472&q=75&rect=1163%2C194%2C4813%2C3202&w=800&s=09391d5dc786afc827b513bc611aa10a",
+      "source": "HLTV",
+      "category": "Турниры",
+      "link": "https://www.hltv.org/news/46159/nafany-when-it-was-2021-or-2022-making-the-major-was-like-a-happy-new-year-but-now-its-like-regular-holidays",
+      "published": "2026-12-03T20:55:00+00:00"
+    },
     {
       "title": "On the ground at PGL Major Singapore Stage 3",
       "title_ru": "На месте событий PGL Major Singapore, этап 3",
@@ -638,28 +660,6 @@
       "category": "Команды",
       "link": "https://www.hltv.org/news/46116/nip-beat-navi-to-reach-stage-3",
       "published": "2026-11-30T15:52:00+00:00"
-    },
-    {
-      "title": "100 Thieves advance to final day of Stage 2 at expense of PV",
-      "title_ru": "100 Thieves выходят в заключительный день Этапа 2, обыграв PV",
-      "summary": "100T secured the 2-0 victory in a Dust2 overtime thriller after going the distance on Inferno.",
-      "summary_ru": "Команда 100T одержала победу со счетом 2:0 в напряженном дополнительном раунде на карте Dust2 после того, как дошла до конца на карте Inferno.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/rbJrM7U9wrFdoRNaLpyGWw.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&w=800&s=a10c4cd609bca89c477a1a7dc076bb5c",
-      "source": "HLTV",
-      "category": "Турниры",
-      "link": "https://www.hltv.org/news/46111/100-thieves-advance-to-final-day-of-stage-2-at-expense-of-pv",
-      "published": "2026-11-30T14:47:00+00:00"
-    },
-    {
-      "title": "Astralis beat The MongolZ for Stage 3 spot",
-      "title_ru": "Astralis обыграли The MongolZ и прошли в 3-й этап",
-      "summary": "ryu's step up in performances sees Astralis go 3-1 in Stage 2 despite coming in with a stand-in.",
-      "summary_ru": "Благодаря улучшению игры ryu команда Astralis вышла на счет 3–1 во втором этапе, несмотря на то, что играла с заменой.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/CTFS-taJT5yEH9WRWWZ1A-.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=472&q=75&rect=2375%2C449%2C5406%2C3595&w=800&s=769585cef188585710f37cccc41a87d7",
-      "source": "HLTV",
-      "category": "Команды",
-      "link": "https://www.hltv.org/news/46109/astralis-beat-the-mongolz-for-stage-3-spot",
-      "published": "2026-11-30T12:36:00+00:00"
     }
   ]
 }
