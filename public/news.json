@@ -1,6 +1,39 @@
 {
-  "updated_at": "2026-12-03T18:24:32.608869+00:00",
+  "updated_at": "2026-12-03T20:30:20.060501+00:00",
   "articles": [
+    {
+      "title": "On the ground at PGL Major Singapore Stage 3",
+      "title_ru": "На месте событий PGL Major Singapore, этап 3",
+      "summary": "Welcome to the home of our behind the scenes action for Stage 3.",
+      "summary_ru": "Добро пожаловать в раздел, посвященный нашей закулисной деятельности на 3-м этапе.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/plzeKII_Iyy7_8XW3ulTWc.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=0%2C1%2C8192%2C5461&w=800&s=894cafb0d669a4affc7f40de161e291b",
+      "source": "HLTV",
+      "category": "Турниры",
+      "link": "https://www.hltv.org/news/46135/on-the-ground-at-pgl-major-singapore-stage-3",
+      "published": "2026-12-03T20:03:00+00:00"
+    },
+    {
+      "title": "ropz: \"To close out the season with a Major win would make everything else kind of meaningless, even if we had these bad results now\"",
+      "title_ru": "ropz: «Завершить сезон победой на мейджоре — это перекрыло бы все остальное, даже если бы сейчас у нас были плохие результаты»",
+      "summary": "\"We're not playing as usual at the peak we were at, but we won two trophies this season,\" ropz added. \"That's insane for most of the teams, maybe for all teams even.\"",
+      "summary_ru": "«Мы играем не так, как обычно, не на пике формы, но в этом сезоне мы выиграли два трофея, — добавил ropz. — «Для большинства команд это просто невероятно, а может быть, и для всех команд».",
+      "image": "https://img-cdn.hltv.org/gallerypicture/jpxJpfPZMw-3to7kEO4MSg.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=489%2C0%2C6800%2C4529&w=800&s=ce54d0b97eeb8cef57635dfcc4750747",
+      "source": "HLTV",
+      "category": "Турниры",
+      "link": "https://www.hltv.org/news/46161/ropz-to-close-out-the-season-with-a-major-win-would-make-everything-else-kind-of-meaningless-even-if-we-had-these-bad-results-now",
+      "published": "2026-12-03T20:00:00+00:00"
+    },
+    {
+      "title": "latto on ksloks: \"We are trying to put him in more fights so he gets more confidence in his style\"",
+      "title_ru": "Латто о Кслоксе: «Мы стараемся организовывать для него больше боев, чтобы он больше уверенности в своем стиле»",
+      "summary": "The Brazilian rifler is happy with the impact of Legacy's newest addition so far.",
+      "summary_ru": "Бразильский райфлер доволен тем, как пока проявляет себя новичок в составе Legacy.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/tMft-9exFU4ap6p6RyqhqX.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=472&q=75&rect=1031%2C99%2C3867%2C2572&w=800&s=cb628f6f9d11d46ba54e39b472ea3ac5",
+      "source": "HLTV",
+      "category": "Команды",
+      "link": "https://www.hltv.org/news/46158/latto-on-ksloks-we-are-trying-to-put-him-in-more-fights-so-he-gets-more-confidence-in-his-style",
+      "published": "2026-12-03T18:54:00+00:00"
+    },
     {
       "title": "xertioN: \"Yesterday wasn't a good showcase of how we want to play, today was a step forward\"",
       "title_ru": "xertioN: «Вчера мы не показали себя с лучшей стороны, а сегодня сделали шаг вперед»",
@@ -11,17 +44,6 @@
       "category": "Команды",
       "link": "https://www.hltv.org/news/46154/xertion-yesterday-wasnt-a-good-showcase-of-how-we-want-to-play-today-was-a-step-forward",
       "published": "2026-12-03T17:48:00+00:00"
-    },
-    {
-      "title": "On the ground at PGL Major Singapore Stage 3",
-      "title_ru": "На месте событий PGL Major Singapore, этап 3",
-      "summary": "Welcome to the home of our behind the scenes action for Stage 3.",
-      "summary_ru": "Добро пожаловать в раздел, посвященный нашей закулисной деятельности на 3-м этапе.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/plzeKII_Iyy7_8XW3ulTWc.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=0%2C1%2C8192%2C5461&w=800&s=894cafb0d669a4affc7f40de161e291b",
-      "source": "HLTV",
-      "category": "Турниры",
-      "link": "https://www.hltv.org/news/46135/on-the-ground-at-pgl-major-singapore-stage-3",
-      "published": "2026-12-03T17:43:00+00:00"
     },
     {
       "title": "NIP send Aurora to 0-2 pool",
@@ -638,28 +660,6 @@
       "category": "Команды",
       "link": "https://www.hltv.org/news/46109/astralis-beat-the-mongolz-for-stage-3-spot",
       "published": "2026-11-30T12:36:00+00:00"
-    },
-    {
-      "title": "FlyQuest squeeze past Eternal Fire into 2-2 pool",
-      "title_ru": "FlyQuest с трудом обошла Eternal Fire и вышла в группу 2–2",
-      "summary": "The Australian team lives to fight another day in Singapore.",
-      "summary_ru": "Австралийская команда продолжит борьбу в Сингапуре.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/N3EUTmEprK0DA8IYm66fAU.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&w=800&s=b1d3ef2608915e0766b658b69aec3433",
-      "source": "HLTV",
-      "category": "Команды",
-      "link": "https://www.hltv.org/news/46107/flyquest-squeeze-past-eternal-fire-into-2-2-pool",
-      "published": "2026-11-30T11:43:00+00:00"
-    },
-    {
-      "title": "1win through to Stage 3 over Nemiga",
-      "title_ru": "1win проходит в 3-й этап, обыграв Nemiga",
-      "summary": "Flawless finishes on Cache and Dust2 sent nafany's team through to the next stage.",
-      "summary_ru": "Безупречная игра на картах Cache и Dust2 позволила команде nafany пройти в следующий этап.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/7UT-LjgpZTYXuamDASyqxB.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=472&q=75&rect=1438%2C398%2C5367%2C3570&w=800&s=32cff7e4ffd02e6e8ae9d7a3ca762cd8",
-      "source": "HLTV",
-      "category": "Команды",
-      "link": "https://www.hltv.org/news/46106/1win-through-to-stage-3-over-nemiga",
-      "published": "2026-11-30T09:05:00+00:00"
     }
   ]
 }
