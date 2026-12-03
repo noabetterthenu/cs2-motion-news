@@ -1,6 +1,61 @@
 {
-  "updated_at": "2026-12-03T06:13:10.290583+00:00",
+  "updated_at": "2026-12-03T11:49:08.873658+00:00",
   "articles": [
+    {
+      "title": "m0NESY show not enough as 1win upset Falcons to move into 2-0 pool",
+      "title_ru": "m0NESY не смог помочь команде, и 1win обыграла Falcons, выйдя в группу с результатом 2–0",
+      "summary": "The Russian team is now one win away from the playoffs.",
+      "summary_ru": "Теперь российской команде осталось одержать всего одну победу, чтобы попасть в плей-офф.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/p3Eg2zhG-cD21iSntcSIDQ.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=0%2C0%2C6000%2C4000&w=800&s=74c9b1e5fd1d4c85c41b158734a99c86",
+      "source": "HLTV",
+      "category": "Команды",
+      "link": "https://www.hltv.org/news/46157/m0nesy-show-not-enough-as-1win-upset-falcons-to-move-into-2-0-pool",
+      "published": "2026-12-03T11:17:00+00:00"
+    },
+    {
+      "title": "Legacy beat BB to move into 1-1 pool",
+      "title_ru": "Legacy победили BB и вышли в группу 1–1",
+      "summary": "BB face elimination after two defeats at the Singapore Major.",
+      "summary_ru": "BB грозит вылет после двух поражений на Singapore Major.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/2Ti3zWFP8Ofp5ORcQvN37A.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=474&q=75&w=800&s=f487c58d8ead80b86de2f014b7cf8d2a",
+      "source": "HLTV",
+      "category": "Команды",
+      "link": "https://www.hltv.org/news/46156/legacy-beat-bb-to-move-into-1-1-pool",
+      "published": "2026-12-03T10:51:00+00:00"
+    },
+    {
+      "title": "FUT march into 2-0 pool over G2",
+      "title_ru": "FUT выходят в группу 2–0, победив G2",
+      "summary": "SunPayus won his first match against his former teammates.",
+      "summary_ru": "SunPayus выиграл свой первый матч против бывших товарищей по команде.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/aKMjU_EKUv2msryR2Npty_.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=1760%2C394%2C3827%2C2548&w=800&s=738fc794ef29b351ebd89d3a1ecebee3",
+      "source": "HLTV",
+      "category": "Команды",
+      "link": "https://www.hltv.org/news/46155/fut-march-into-2-0-pool-over-g2",
+      "published": "2026-12-03T08:19:00+00:00"
+    },
+    {
+      "title": "MOUZ beat 100 Thieves to send them to 0-2 pool",
+      "title_ru": "MOUZ обыграли 100 Thieves и отправили их в группу 0–2",
+      "summary": "100 Thieves now need three consecutive wins to keep their playoff hopes alive.",
+      "summary_ru": "Теперь 100 Thieves должны одержать три победы подряд, чтобы сохранить шансы на выход в плей-офф.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/a0wgf6BHIryfj_cjuv2Sjt.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=474&q=75&w=800&s=48a30b67086a016f328acbce563124ad",
+      "source": "HLTV",
+      "category": "Команды",
+      "link": "https://www.hltv.org/news/46153/mouz-beat-100-thieves-to-send-them-to-0-2-pool",
+      "published": "2026-12-03T07:02:00+00:00"
+    },
+    {
+      "title": "Spirit survive Nemiga scare in Singapore",
+      "title_ru": "Spirit выжили после опасного матча с Nemiga в Сингапуре",
+      "summary": "Strong second halves on both maps got the Russian squad over the line.",
+      "summary_ru": "Уверенная игра во вторых таймах на обеих картах позволила российской команде одержать победу.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/psDmY9BHncFMTTD3x1FcXS.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=474&q=75&w=800&s=2122f4f94507a131940db4bc94ebc04f",
+      "source": "HLTV",
+      "category": "Команды",
+      "link": "https://www.hltv.org/news/46152/spirit-survive-nemiga-scare-in-singapore",
+      "published": "2026-12-03T06:20:00+00:00"
+    },
     {
       "title": "paiN bench Tatu",
       "title_ru": "Tatu в запасе paiN",
@@ -605,61 +660,6 @@
       "category": "Команды",
       "link": "https://www.hltv.org/news/46096/gum-the-pressure-is-from-the-expectation-for-better-results-not-from-the-org-disbanding",
       "published": "2026-11-29T14:59:00+00:00"
-    },
-    {
-      "title": "PGL Major Singapore Stage 2 round 4 matchups set",
-      "title_ru": "",
-      "summary": "Three teams will advance to the next stage, and three will go home in the next round of the Major.",
-      "summary_ru": "",
-      "image": "https://img-cdn.hltv.org/gallerypicture/CwtPQwYPexSb2gvyGl9Za_.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=0%2C1%2C8192%2C5461&w=800&s=af8966202dc48799e29ea57f489572bd",
-      "source": "HLTV",
-      "category": "Турниры",
-      "link": "https://www.hltv.org/news/46099/pgl-major-singapore-stage-2-round-4-matchups-set",
-      "published": "2026-11-29T13:56:00+00:00"
-    },
-    {
-      "title": "PGL Major Stage 2 round 4 matchups set",
-      "title_ru": "Определены пары 4-го раунда 2-го этапа мейджора PGL",
-      "summary": "Three teams will advance to the next stage, and three will go home in the next round of the Major.",
-      "summary_ru": "Три команды пройдут в следующий этап, а три отправятся домой в следующем раунде мейджора.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/CwtPQwYPexSb2gvyGl9Za_.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=0%2C1%2C8192%2C5461&w=800&s=af8966202dc48799e29ea57f489572bd",
-      "source": "HLTV",
-      "category": "Турниры",
-      "link": "https://www.hltv.org/news/46099/pgl-major-stage-2-round-4-matchups-set",
-      "published": "2026-11-29T13:56:00+00:00"
-    },
-    {
-      "title": "PARIVISION survive Imperial scare to live on in Singapore",
-      "title_ru": "PARIVISION выдержали натиск Imperial и продолжают борьбу в Сингапуре",
-      "summary": "The Brazilians bow out of Singapore with a 0-3 record in Stage 2.",
-      "summary_ru": "Бразильцы покидают Сингапур с результатом 0–3 на Этапе 2.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/_grERTEwwg0kREM-BGZmsK.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=472&q=75&rect=857%2C273%2C6419%2C4271&w=800&s=a2b304842ca3c83680d56081b7551fb7",
-      "source": "HLTV",
-      "category": "Команды",
-      "link": "https://www.hltv.org/news/46102/parivision-survive-imperial-scare-to-live-on-in-singapore",
-      "published": "2026-11-29T13:43:00+00:00"
-    },
-    {
-      "title": "Best highlights from PGL Major Singapore Stage 2",
-      "title_ru": "Лучшие моменты второго этапа PGL Major в Сингапуре",
-      "summary": "Catch the best clips from the next stage of the Major.",
-      "summary_ru": "Смотрите лучшие клипы следующего этапа мейджора.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/5Vkn53ZE_kgwshNc-nTAOv.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=0%2C0%2C5115%2C3410&w=800&s=2498f35b2a27a30a2e5490cb8fe554a3",
-      "source": "HLTV",
-      "category": "Турниры",
-      "link": "https://www.hltv.org/news/46079/best-highlights-from-pgl-major-singapore-stage-2",
-      "published": "2026-11-29T13:05:00+00:00"
-    },
-    {
-      "title": "FUT defeat Astralis 2-0 to reach Stage 3",
-      "title_ru": "FUT побеждают Astralis со счетом 2:0 и выходят в 3-й этап",
-      "summary": "FUT are through to the top 16 without dropping a map in their first two days at the Major.",
-      "summary_ru": "FUT вышли в топ-16, не проиграв ни одной карты за первые два дня на мейджоре.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/fQGWAA1_G8evY-J9GjcFIO.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=0%2C1%2C7211%2C4807&w=800&s=d69c15f0d65dbd5ca09abb85aa4c4423",
-      "source": "HLTV",
-      "category": "Команды",
-      "link": "https://www.hltv.org/news/46098/fut-defeat-astralis-2-0-to-reach-stage-3",
-      "published": "2026-11-29T12:42:00+00:00"
     }
   ]
 }
