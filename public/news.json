@@ -1,6 +1,28 @@
 {
-  "updated_at": "2026-12-04T18:50:17.485559+00:00",
+  "updated_at": "2026-12-04T19:57:39.038350+00:00",
   "articles": [
+    {
+      "title": "dem0n: \"Last [Major] we were missing the balls in important games; now we could show our balls\"",
+      "title_ru": "dem0n: «На последнем [Major] нам не хватало смелости в важных матчах; теперь мы можем показать свою смелость»",
+      "summary": "dem0n is proud of how his team has improved in the short time since Cologne.",
+      "summary_ru": "dem0n гордится тем, как его команда улучшила свои результаты за короткое время, прошедшее после Кёльна.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/I2aknssUaL6A8Ap8UfT-k6.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=663%2C514%2C4528%2C3016&w=800&s=bdff825efc0978426b8a5e39eefc68d3",
+      "source": "HLTV",
+      "category": "Турниры",
+      "link": "https://www.hltv.org/news/46175/dem0n-last-major-we-were-missing-the-balls-in-important-games-now-we-could-show-our-balls",
+      "published": "2026-12-04T19:45:00+00:00"
+    },
+    {
+      "title": "Krimbo: \"There's definitely some exhaustion, but this tournament is the dream of every CS player\"",
+      "title_ru": "Krimbo: «Конечно, мы устали, но этот турнир — мечта каждого игрока в CS»",
+      "summary": "While NIP are tired after a Major that began in Stage 1, Krimbo says adrenaline is keeping them going.",
+      "summary_ru": "Хотя игроки NIP устали после мейджора, который начался на первом этапе, Кримбо говорит, что их поддерживает адреналин.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/qB5cv_2QBnV2cgDyVTS-6s.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=474&q=75&w=800&s=121236d75783de86a4ed9cbe04d4161f",
+      "source": "HLTV",
+      "category": "Турниры",
+      "link": "https://www.hltv.org/news/46170/krimbo-theres-definitely-some-exhaustion-but-this-tournament-is-the-dream-of-every-cs-player",
+      "published": "2026-12-04T19:03:00+00:00"
+    },
     {
       "title": "gla1ve: \"There's no doubt that everyone on this team wants more than Stage 3\"",
       "title_ru": "gla1ve: «Нет никаких сомнений в том, что каждый в этой команде хочет большего, чем 3-й этап»",
@@ -638,28 +660,6 @@
       "category": "Команды",
       "link": "https://www.hltv.org/news/46129/navi-rally-from-map-pick-loss-to-win-stage-2-decider-against-the-mongolz",
       "published": "2026-12-01T15:08:00+00:00"
-    },
-    {
-      "title": "100T move on to Stage 3 at FlyQuest's expense",
-      "title_ru": "100T переходят на 3-й этап за счет FlyQuest",
-      "summary": "Getting their Dust2 streak broken did not shake 100 Thieves as they dominated Australians on the decider.",
-      "summary_ru": "Прервавшаяся серия побед на Dust2 не выбила 100 Thieves из колеи, и они одержали верх над австралийцами в решающем матче.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/CHx61PFXBb8Y7xigl5ypOu.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=474&q=75&w=800&s=63621794b4b25134d5880ecef3a4ba9b",
-      "source": "HLTV",
-      "category": "Команды",
-      "link": "https://www.hltv.org/news/46124/100t-move-on-to-stage-3-at-flyquests-expense",
-      "published": "2026-12-01T11:10:00+00:00"
-    },
-    {
-      "title": "100 Thieves' record winning streak on Dust2 comes to an end",
-      "title_ru": "Рекордная победная серия 100 Thieves на Dust2 подошла к концу",
-      "summary": "FlyQuest are working on a streak of their own with 16 consecutive wins on the map.",
-      "summary_ru": "Команда FlyQuest тоже на пути к рекорду: у нее 16 побед подряд на одной карте.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/XzEQryVMLNAxhO0uMu2Cme.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=474&q=75&w=800&s=279e341a47b9d8c119574d52c6bd38c7",
-      "source": "HLTV",
-      "category": "Команды",
-      "link": "https://www.hltv.org/news/46123/100-thieves-record-winning-streak-on-dust2-comes-to-an-end",
-      "published": "2026-12-01T11:05:00+00:00"
     }
   ]
 }
