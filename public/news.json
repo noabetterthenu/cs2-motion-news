@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-04T19:57:39.038350+00:00",
+  "updated_at": "2026-12-04T20:43:42.505506+00:00",
   "articles": [
+    {
+      "title": "On the ground at PGL Major Singapore Stage 3",
+      "title_ru": "На месте событий PGL Major Singapore, этап 3",
+      "summary": "Welcome to the home of our behind the scenes action for Stage 3.",
+      "summary_ru": "Добро пожаловать в раздел, посвященный нашей закулисной деятельности на 3-м этапе.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/plzeKII_Iyy7_8XW3ulTWc.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=0%2C1%2C8192%2C5461&w=800&s=894cafb0d669a4affc7f40de161e291b",
+      "source": "HLTV",
+      "category": "Турниры",
+      "link": "https://www.hltv.org/news/46135/on-the-ground-at-pgl-major-singapore-stage-3",
+      "published": "2026-12-04T20:05:00+00:00"
+    },
     {
       "title": "dem0n: \"Last [Major] we were missing the balls in important games; now we could show our balls\"",
       "title_ru": "dem0n: «На последнем [Major] нам не хватало смелости в важных матчах; теперь мы можем показать свою смелость»",
@@ -55,17 +66,6 @@
       "category": "Турниры",
       "link": "https://www.hltv.org/news/46179/falcons-vs-aurora-headlines-major-stage-3-day-4",
       "published": "2026-12-04T16:32:00+00:00"
-    },
-    {
-      "title": "On the ground at PGL Major Singapore Stage 3",
-      "title_ru": "На месте событий PGL Major Singapore, этап 3",
-      "summary": "Welcome to the home of our behind the scenes action for Stage 3.",
-      "summary_ru": "Добро пожаловать в раздел, посвященный нашей закулисной деятельности на 3-м этапе.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/plzeKII_Iyy7_8XW3ulTWc.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=0%2C1%2C8192%2C5461&w=800&s=894cafb0d669a4affc7f40de161e291b",
-      "source": "HLTV",
-      "category": "Турниры",
-      "link": "https://www.hltv.org/news/46135/on-the-ground-at-pgl-major-singapore-stage-3",
-      "published": "2026-12-04T16:31:00+00:00"
     },
     {
       "title": "FURIA cruise past 1win into Singapore playoffs",
