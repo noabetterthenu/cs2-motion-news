@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-04T20:43:42.505506+00:00",
+  "updated_at": "2026-12-04T22:44:11.012080+00:00",
   "articles": [
+    {
+      "title": "molodoy on FalleN's U-turn: \"He told us on the first day of the Major; everybody was shocked\"",
+      "title_ru": "molodoy о развороте FalleN: «Он сказал нам об этом в первый день мейджора; все были шокированы»",
+      "summary": "The Kazakhstani AWPer said \"nobody knew\" that 'The Professor' would postpone retirement.",
+      "summary_ru": "Казахстанский AWP-игрок сказал, что «никто не знал», что «Профессор» отложит уход на пенсию.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/RUtKesacLkezbzdxRgEh_h.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&w=800&s=851dd68e87ad4496d6423c8d97ebb7b0",
+      "source": "HLTV",
+      "category": "Турниры",
+      "link": "https://www.hltv.org/news/46180/molodoy-on-fallens-u-turn-he-told-us-on-the-first-day-of-the-major-everybody-was-shocked",
+      "published": "2026-12-04T21:08:00+00:00"
+    },
     {
       "title": "On the ground at PGL Major Singapore Stage 3",
       "title_ru": "На месте событий PGL Major Singapore, этап 3",
@@ -649,17 +660,6 @@
       "category": "Турниры",
       "link": "https://www.hltv.org/news/46128/pgl-major-singapore-stage-3-opening-round-matchups-set",
       "published": "2026-12-01T15:30:00+00:00"
-    },
-    {
-      "title": "NAVI rally from map pick loss to win Stage 2 decider against The MongolZ",
-      "title_ru": "NAVI отыгрались после проигрыша на выбранной карте и выиграли решающий матч второго этапа против The MongolZ",
-      "summary": "The European squad secured the final spot in Stage 3 and will play again tomorrow.",
-      "summary_ru": "Европейская команда обеспечила себе место в финале 3-го этапа и завтра сыграет снова.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/SoZJY_OZUALhHxIGrdkclw.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&w=800&s=42a050dfcd2f46b423e9ccca579c2364",
-      "source": "HLTV",
-      "category": "Команды",
-      "link": "https://www.hltv.org/news/46129/navi-rally-from-map-pick-loss-to-win-stage-2-decider-against-the-mongolz",
-      "published": "2026-12-01T15:08:00+00:00"
     }
   ]
 }
