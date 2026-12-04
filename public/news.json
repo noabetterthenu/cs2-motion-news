@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-04T11:50:55.798538+00:00",
+  "updated_at": "2026-12-04T12:59:33.875275+00:00",
   "articles": [
+    {
+      "title": "BETBOOM come back from 1-9 on decider against Astralis to stay alive in Singapore",
+      "title_ru": "BETBOOM отыгрались со счета 1–9 в решающей игре против Astralis, чтобы остаться в борьбе в Сингапуре",
+      "summary": "Astralis' run with a stand-in ends with a winless Stage 3 record.",
+      "summary_ru": "Выступление Astralis с заменой заканчивается серией поражений на этапе 3.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/5i-JKKrZliAOh50LLkNPkB.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=778%2C322%2C4801%2C3201&w=800&s=a3fe723c9271e88fca8ed0097c7fe405",
+      "source": "HLTV",
+      "category": "Команды",
+      "link": "https://www.hltv.org/news/46172/betboom-come-back-from-1-9-on-decider-against-astralis-to-stay-alive-in-singapore",
+      "published": "2026-12-04T12:58:00+00:00"
+    },
     {
       "title": "Vitality clinch barnburner against NAVI to make it to 2-1 pool",
       "title_ru": "Vitality одержала яркую победу над NAVI и вышла в группу 2–1",
@@ -649,17 +660,6 @@
       "category": "Команды",
       "link": "https://www.hltv.org/news/46108/mistem-we-know-we-can-play-with-the-top-dogs",
       "published": "2026-11-30T20:12:00+00:00"
-    },
-    {
-      "title": "syph0: \"We don't have pressure at the Major like we didn't have pressure at PGL Masters\"",
-      "title_ru": "syph0: «На нас нет давления на мейджоре, как не было давления на PGL Masters»",
-      "summary": "Nemiga are the youngest team in Singapore but their star insists they aren't feeling the pressure.",
-      "summary_ru": "Nemiga — самая молодая команда в Сингапуре, но ее звезда утверждает, что они не чувствуют давления.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/vYB3eEpUNIO67uP9AdrpDp.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=472&q=75&rect=2260%2C205%2C4520%2C3005&w=800&s=0c19ac9660cee115d6c6a3b5c258c118",
-      "source": "HLTV",
-      "category": "Турниры",
-      "link": "https://www.hltv.org/news/46105/syph0-we-dont-have-pressure-at-the-major-like-we-didnt-have-pressure-at-pgl-masters",
-      "published": "2026-11-30T19:10:00+00:00"
     }
   ]
 }
