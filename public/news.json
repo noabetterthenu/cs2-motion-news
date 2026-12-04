@@ -1,6 +1,28 @@
 {
-  "updated_at": "2026-12-04T16:48:10.216034+00:00",
+  "updated_at": "2026-12-04T17:49:19.495171+00:00",
   "articles": [
+    {
+      "title": "gla1ve: \"There's no doubt that everyone on this team wants more than Stage 3\"",
+      "title_ru": "gla1ve: «Нет никаких сомнений в том, что каждый в этой команде хочет большего, чем 3-й этап»",
+      "summary": "The Danish coach is satisfied with 100T's showing in Singapore but insists the team wants more in 2027.",
+      "summary_ru": "Датский тренер доволен выступлением 100T в Сингапуре, но настаивает на том, что команда хочет большего в 2027 году.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/sFUA-8F3-W6ac6lhVPhFeW.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=417%2C16%2C3220%2C2147&w=800&s=44e643ac2f0a2388e7912a3dc17f1334",
+      "source": "HLTV",
+      "category": "Команды",
+      "link": "https://www.hltv.org/news/46177/gla1ve-theres-no-doubt-that-everyone-on-this-team-wants-more-than-stage-3",
+      "published": "2026-12-04T17:30:00+00:00"
+    },
+    {
+      "title": "Staehr on his future: \"I have made a decision; people have to wait and see\"",
+      "title_ru": "Стаэр о своем будущем: «Я принял решение; людям придется подождать и посмотреть»",
+      "summary": "The Danish rifler remained tight-lipped on his future.",
+      "summary_ru": "Датский райфлер хранил молчание о своем будущем.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/R1qRRF4UvIbwB0slXW3jab.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=472&q=75&rect=2088%2C56%2C3564%2C2370&w=800&s=d496d57c2a73a9dfbee0e379f4ff8205",
+      "source": "HLTV",
+      "category": "Команды",
+      "link": "https://www.hltv.org/news/46173/staehr-on-his-future-i-have-made-a-decision-people-have-to-wait-and-see",
+      "published": "2026-12-04T16:51:00+00:00"
+    },
     {
       "title": "Falcons vs Aurora headlines Major Stage 3 day 4",
       "title_ru": "Falcons против Aurora — главные события 4-го дня 3-го этапа Major",
@@ -11,6 +33,17 @@
       "category": "Турниры",
       "link": "https://www.hltv.org/news/46179/falcons-vs-aurora-headlines-major-stage-3-day-4",
       "published": "2026-12-04T16:32:00+00:00"
+    },
+    {
+      "title": "On the ground at PGL Major Singapore Stage 3",
+      "title_ru": "На месте событий PGL Major Singapore, этап 3",
+      "summary": "Welcome to the home of our behind the scenes action for Stage 3.",
+      "summary_ru": "Добро пожаловать в раздел, посвященный нашей закулисной деятельности на 3-м этапе.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/plzeKII_Iyy7_8XW3ulTWc.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=0%2C1%2C8192%2C5461&w=800&s=894cafb0d669a4affc7f40de161e291b",
+      "source": "HLTV",
+      "category": "Турниры",
+      "link": "https://www.hltv.org/news/46135/on-the-ground-at-pgl-major-singapore-stage-3",
+      "published": "2026-12-04T16:31:00+00:00"
     },
     {
       "title": "FURIA cruise past 1win into Singapore playoffs",
@@ -132,17 +165,6 @@
       "category": "Турниры",
       "link": "https://www.hltv.org/news/46159/nafany-when-it-was-2021-or-2022-making-the-major-was-like-a-happy-new-year-but-now-its-like-regular-holidays",
       "published": "2026-12-03T20:55:00+00:00"
-    },
-    {
-      "title": "On the ground at PGL Major Singapore Stage 3",
-      "title_ru": "На месте событий PGL Major Singapore, этап 3",
-      "summary": "Welcome to the home of our behind the scenes action for Stage 3.",
-      "summary_ru": "Добро пожаловать в раздел, посвященный нашей закулисной деятельности на 3-м этапе.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/plzeKII_Iyy7_8XW3ulTWc.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=0%2C1%2C8192%2C5461&w=800&s=894cafb0d669a4affc7f40de161e291b",
-      "source": "HLTV",
-      "category": "Турниры",
-      "link": "https://www.hltv.org/news/46135/on-the-ground-at-pgl-major-singapore-stage-3",
-      "published": "2026-12-03T20:03:00+00:00"
     },
     {
       "title": "ropz: \"To close out the season with a Major win would make everything else kind of meaningless, even if we had these bad results now\"",
@@ -638,28 +660,6 @@
       "category": "Команды",
       "link": "https://www.hltv.org/news/46123/100-thieves-record-winning-streak-on-dust2-comes-to-an-end",
       "published": "2026-12-01T11:05:00+00:00"
-    },
-    {
-      "title": "Sources: OG set to release team",
-      "title_ru": "Источники: команда OG готовится к релизу",
-      "summary": "The European organization is understood to be pausing its CS operations.",
-      "summary_ru": "Как стало известно, европейская организация приостанавливает свою деятельность в сфере CS.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/ULR7Enl-eUT8URUt_iT6Sq.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=474&q=75&w=800&s=7cfa3c8475a8c8e3d8ad925439e3b0cf",
-      "source": "HLTV",
-      "category": "Команды",
-      "link": "https://www.hltv.org/news/46122/sources-og-set-to-release-team",
-      "published": "2026-12-01T09:55:00+00:00"
-    },
-    {
-      "title": "Nemiga come back from 0-7 to secure Stage 3 spot over MIBR",
-      "title_ru": "Nemiga отыгралась со счета 0–7 и обеспечила себе место в 3-м этапе, обыграв MIBR",
-      "summary": "MIBR head home after a fruitless Stage 2, ruing missed opportunities in three close losses.",
-      "summary_ru": "MIBR возвращаются домой после неудачного 2-го этапа, сожалея об упущенных возможностях в трех поражениях с минимальным отрывом.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/E2iKkoVhaQ1VViAaEqexY1.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=576%2C439%2C4276%2C2848&w=800&s=ab745ef9ae55e70e131ff9f9c6be6ab6",
-      "source": "HLTV",
-      "category": "Команды",
-      "link": "https://www.hltv.org/news/46120/nemiga-come-back-from-0-7-to-secure-stage-3-spot-over-mibr",
-      "published": "2026-12-01T08:15:00+00:00"
     }
   ]
 }
