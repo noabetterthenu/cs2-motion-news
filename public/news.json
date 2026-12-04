@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-04T10:46:54.771340+00:00",
+  "updated_at": "2026-12-04T11:50:55.798538+00:00",
   "articles": [
+    {
+      "title": "Vitality clinch barnburner against NAVI to make it to 2-1 pool",
+      "title_ru": "Vitality одержала яркую победу над NAVI и вышла в группу 2–1",
+      "summary": "NAVI are facing elimination after falling at the final hurdle against Vitality.",
+      "summary_ru": "NAVI грозит вылет после поражения на последнем этапе от Vitality.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/eNDIhDghthu8BtC-28KSvB.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&w=800&s=71165873e56e8da084c5ae251ad07d50",
+      "source": "HLTV",
+      "category": "Команды",
+      "link": "https://www.hltv.org/news/46171/vitality-clinch-barnburner-against-navi-to-make-it-to-2-1-pool",
+      "published": "2026-12-04T10:57:00+00:00"
+    },
     {
       "title": "NIP annihilate Falcons for second win in Stage 3",
       "title_ru": "NIP разгромили Falcons и одержали вторую победу в 3-м этапе",
@@ -649,17 +660,6 @@
       "category": "Турниры",
       "link": "https://www.hltv.org/news/46105/syph0-we-dont-have-pressure-at-the-major-like-we-didnt-have-pressure-at-pgl-masters",
       "published": "2026-11-30T19:10:00+00:00"
-    },
-    {
-      "title": "FalleN to continue playing after 2026",
-      "title_ru": "FalleN продолжит играть после 2026 года",
-      "summary": "The storied Brazilian IGL has cancelled his plans to retire at the end of the year.",
-      "summary_ru": "Легендарный бразильский IGL отменил свои планы уйти из киберспорта в конце года.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/tcrpj4frNW4xEUlCvl_p0n.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=474&q=75&w=800&s=38628afe6e88ea7d08df1fab7e1148ab",
-      "source": "HLTV",
-      "category": "Команды",
-      "link": "https://www.hltv.org/news/46118/fallen-to-continue-playing-after-2026",
-      "published": "2026-11-30T18:04:00+00:00"
     }
   ]
 }
