@@ -1,6 +1,28 @@
 {
-  "updated_at": "2026-12-04T06:55:40.383737+00:00",
+  "updated_at": "2026-12-04T08:24:30.446124+00:00",
   "articles": [
+    {
+      "title": "G2 outlast Legacy to go within a win from playoffs",
+      "title_ru": "G2 обыграли Legacy и теперь им нужна всего одна победа, чтобы попасть в плей-офф",
+      "summary": "G2 made up for a missing NertZ to move up within one win of the playoffs.",
+      "summary_ru": "G2 компенсировали отсутствие NertZ и оказались в одном шаге от плей-офф.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/xuPOWD-vnlapsKGcb9MxH4.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=474&q=75&w=800&s=8413a1da8b93b685545aea8cda03ec25",
+      "source": "HLTV",
+      "category": "Турниры",
+      "link": "https://www.hltv.org/news/46167/g2-outlast-legacy-to-go-within-a-win-from-playoffs",
+      "published": "2026-12-04T07:39:00+00:00"
+    },
+    {
+      "title": "MOUZ edge past Nemiga to reach 2-1 pool",
+      "title_ru": "MOUZ обошла Nemiga и вышла в группу 2–1",
+      "summary": "Nemiga will play for their tournament lives on Saturday.",
+      "summary_ru": "В субботу Nemiga будет бороться за то, чтобы остаться в турнире.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/XjyL6wgGB-rCIsqaomNoLW.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=0%2C0%2C6046%2C4027&w=800&s=452870ad76e9c4b3126dcbc5d83e43b1",
+      "source": "HLTV",
+      "category": "Команды",
+      "link": "https://www.hltv.org/news/46168/mouz-edge-past-nemiga-to-reach-2-1-pool",
+      "published": "2026-12-04T07:05:00+00:00"
+    },
     {
       "title": "paiN complete roster with KSCERATO's Bold Prediction gtw",
       "title_ru": "Полный состав paiN и смелый прогноз KSCERATO gtw",
@@ -638,28 +660,6 @@
       "category": "Команды",
       "link": "https://www.hltv.org/news/46104/jt-we-have-higher-aspirations",
       "published": "2026-11-30T17:26:00+00:00"
-    },
-    {
-      "title": "PGL Major Stage 2 round 5 matchups set",
-      "title_ru": "Определены пары 5-го раунда 2-го этапа мейджора PGL",
-      "summary": "NAVI and The MongolZ will face off in one of the three decider matches on the final day of Stage 2.",
-      "summary_ru": "NAVI и The MongolZ встретятся в одном из трех решающих матчей в последний день Этапа 2.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/-LxmkVPyCAh1oPb4fUjMjA.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=0%2C1%2C6995%2C4663&w=800&s=ef4dbc08ff64c486409f4aed69f56d07",
-      "source": "HLTV",
-      "category": "Турниры",
-      "link": "https://www.hltv.org/news/46114/pgl-major-stage-2-round-5-matchups-set",
-      "published": "2026-11-30T16:00:00+00:00"
-    },
-    {
-      "title": "NIP beat NAVI to reach Stage 3",
-      "title_ru": "NIP обыграли NAVI и прошли в 3-й этап",
-      "summary": "The Ninjas recovered from a 2-13 loss on Inferno to leave NAVI facing elimination.",
-      "summary_ru": "Ninjas оправились от поражения со счетом 2–13 на Inferno и оставили NAVI на грани вылета.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/zfxPHkcG91U9D1bdTVR4b7.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&w=800&s=bbb8373b16c03d942bfa6b51fc742f39",
-      "source": "HLTV",
-      "category": "Команды",
-      "link": "https://www.hltv.org/news/46116/nip-beat-navi-to-reach-stage-3",
-      "published": "2026-11-30T15:52:00+00:00"
     }
   ]
 }
