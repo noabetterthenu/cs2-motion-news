@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-04T09:42:02.830548+00:00",
+  "updated_at": "2026-12-04T10:46:54.771340+00:00",
   "articles": [
+    {
+      "title": "NIP annihilate Falcons for second win in Stage 3",
+      "title_ru": "NIP разгромили Falcons и одержали вторую победу в 3-м этапе",
+      "summary": "A run from Stage 1 to playoffs is just one win away from reality for NIP.",
+      "summary_ru": "Команде NIP осталось одержать всего одну победу, чтобы пройти путь от 1-го этапа до плей-офф.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/NNvjA23MaP_2V6cRlY14QX.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=472&q=75&rect=1044%2C1223%2C3038%2C2022&w=800&s=2d501c4c339fcfa57f758b02e53dc017",
+      "source": "HLTV",
+      "category": "Команды",
+      "link": "https://www.hltv.org/news/46169/nip-annihilate-falcons-for-second-win-in-stage-3",
+      "published": "2026-12-04T09:56:00+00:00"
+    },
     {
       "title": "G2 outlast Legacy to go within a win from playoffs",
       "title_ru": "G2 обыграли Legacy и теперь им нужна всего одна победа, чтобы попасть в плей-офф",
@@ -649,17 +660,6 @@
       "category": "Команды",
       "link": "https://www.hltv.org/news/46118/fallen-to-continue-playing-after-2026",
       "published": "2026-11-30T18:04:00+00:00"
-    },
-    {
-      "title": "JT: \"We have higher aspirations\"",
-      "title_ru": "Дж. Т.: «У нас более высокие устремления»",
-      "summary": "Liquid are out in Stage 2 despite some promising Big Events under JT in the lead-up to the Major.",
-      "summary_ru": "Liquid выбыли на втором этапе, несмотря на некоторые многообещающие крупные турниры под руководством JT в преддверии мейджора.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/rof_aXCRGgStG1vUkhxT8k.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=2460%2C544%2C2253%2C1502&w=800&s=f36d912d52e4f29a5cbf3801b876cecb",
-      "source": "HLTV",
-      "category": "Команды",
-      "link": "https://www.hltv.org/news/46104/jt-we-have-higher-aspirations",
-      "published": "2026-11-30T17:26:00+00:00"
     }
   ]
 }
