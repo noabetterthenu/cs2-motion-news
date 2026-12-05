@@ -1,6 +1,39 @@
 {
-  "updated_at": "2026-12-05T16:38:04.722748+00:00",
+  "updated_at": "2026-12-05T17:36:58.865178+00:00",
   "articles": [
+    {
+      "title": "On the ground at PGL Major Singapore Stage 3",
+      "title_ru": "На месте событий PGL Major Singapore, этап 3",
+      "summary": "Welcome to the home of our behind the scenes action for Stage 3.",
+      "summary_ru": "Добро пожаловать в раздел, посвященный нашей закулисной деятельности на 3-м этапе.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/plzeKII_Iyy7_8XW3ulTWc.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=0%2C1%2C8192%2C5461&w=800&s=894cafb0d669a4affc7f40de161e291b",
+      "source": "HLTV",
+      "category": "Турниры",
+      "link": "https://www.hltv.org/news/46135/on-the-ground-at-pgl-major-singapore-stage-3",
+      "published": "2026-12-05T17:12:00+00:00"
+    },
+    {
+      "title": "Short news: Week 47",
+      "title_ru": "Короткие новости: неделя 47",
+      "summary": "Catch up with more Counter-Strike news in bite-sized pieces.",
+      "summary_ru": "Узнавайте больше новостей о Counter-Strike в коротких сводках.",
+      "image": "",
+      "source": "HLTV",
+      "category": "Команды",
+      "link": "https://www.hltv.org/news/46117/short-news-week-47",
+      "published": "2026-12-05T17:11:00+00:00"
+    },
+    {
+      "title": "mezii: \"We want to win trophies; if we mess up before, it's going to be a big disappointment\"",
+      "title_ru": "Месси: «Мы хотим завоевывать трофеи; если мы облажаемся раньше, это будет большим разочарованием»",
+      "summary": "\"It's always different when you get to the playoffs, it feels like a different game,\" the Brit added.",
+      "summary_ru": "«Когда доходишь до плей-офф, всегда все по-другому. Кажется, что это другая игра», — добавил британец.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/gSQVoilpSOSkS8wVOb4iej.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=472&q=75&rect=1571%2C150%2C3734%2C2483&w=800&s=ef8a8469936cce2e56ab280e065ad189",
+      "source": "HLTV",
+      "category": "Команды",
+      "link": "https://www.hltv.org/news/46183/mezii-we-want-to-win-trophies-if-we-mess-up-before-its-going-to-be-a-big-disappointment",
+      "published": "2026-12-05T17:05:00+00:00"
+    },
     {
       "title": "Spirit to face MOUZ, NAVI to face Aurora with elimination on the line on final day of Stage 3",
       "title_ru": "Spirit сыграет с MOUZ, а NAVI — с Aurora в матчах на выбывание в последний день 3-го этапа",
@@ -21,17 +54,6 @@
       "source": "HLTV",
       "category": "Команды",
       "link": "https://www.hltv.org/news/46189/aurora-send-falcons-packing-in-singapore",
-      "published": "2026-12-05T14:57:00+00:00"
-    },
-    {
-      "title": "On the ground at PGL Major Singapore Stage 3",
-      "title_ru": "На месте событий PGL Major Singapore, этап 3",
-      "summary": "Welcome to the home of our behind the scenes action for Stage 3.",
-      "summary_ru": "Добро пожаловать в раздел, посвященный нашей закулисной деятельности на 3-м этапе.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/plzeKII_Iyy7_8XW3ulTWc.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=0%2C1%2C8192%2C5461&w=800&s=894cafb0d669a4affc7f40de161e291b",
-      "source": "HLTV",
-      "category": "Турниры",
-      "link": "https://www.hltv.org/news/46135/on-the-ground-at-pgl-major-singapore-stage-3",
       "published": "2026-12-05T14:57:00+00:00"
     },
     {
@@ -330,17 +352,6 @@
       "category": "Команды",
       "link": "https://www.hltv.org/news/46164/g2-discontinues-ares-academy-project",
       "published": "2026-12-03T16:16:00+00:00"
-    },
-    {
-      "title": "Short news: Week 47",
-      "title_ru": "Короткие новости: неделя 47",
-      "summary": "Catch up with more Counter-Strike news in bite-sized pieces.",
-      "summary_ru": "Узнавайте больше новостей о Counter-Strike в коротких сводках.",
-      "image": "",
-      "source": "HLTV",
-      "category": "Команды",
-      "link": "https://www.hltv.org/news/46117/short-news-week-47",
-      "published": "2026-12-03T15:30:00+00:00"
     },
     {
       "title": "fr3nd leaves Wildcard as loan expires",
@@ -649,17 +660,6 @@
       "category": "Трансферы",
       "link": "https://www.hltv.org/news/46133/koi-sign-iberian-soul",
       "published": "2026-12-01T19:41:00+00:00"
-    },
-    {
-      "title": "On the ground at PGL Major Singapore Stage 2",
-      "title_ru": "На месте событий PGL Major Singapore, этап 2",
-      "summary": "Welcome to the home of our behind the scenes action for Stage 1.",
-      "summary_ru": "Добро пожаловать в раздел, посвященный закулисной работе на этапе 1.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/-wQ_YHghnBX0ge3ZMWok8T.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=0%2C1%2C6261%2C4174&w=800&s=34258d9f2a7657265d3af2a02109e1cd",
-      "source": "HLTV",
-      "category": "Турниры",
-      "link": "https://www.hltv.org/news/46080/on-the-ground-at-pgl-major-singapore-stage-2",
-      "published": "2026-12-01T19:14:00+00:00"
     }
   ]
 }
