@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-05T08:09:19.725000+00:00",
+  "updated_at": "2026-12-05T09:20:03.084114+00:00",
   "articles": [
+    {
+      "title": "Legacy eliminate Nemiga to keep their Major hopes alive",
+      "title_ru": "Legacy выбивает Nemiga из турнира, сохраняя надежду на выход в мейджор",
+      "summary": "The Brazilian side move to the 2-2 pool after surviving a late scare on Ancient.",
+      "summary_ru": "Бразильская команда переходит в группу 2–2 после того, как едва не проиграла на карте Ancient.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/9Kv5W0hSY6I_A56Mj6kCpZ.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&w=800&s=b3d04feda44ca5b14eb45bf074ad5140",
+      "source": "HLTV",
+      "category": "Турниры",
+      "link": "https://www.hltv.org/news/46182/legacy-eliminate-nemiga-to-keep-their-major-hopes-alive",
+      "published": "2026-12-05T08:18:00+00:00"
+    },
     {
       "title": "Vitality secure playoffs after dominating NIP",
       "title_ru": "Vitality обеспечила себе место в плей-офф, одержав победу над NIP",
@@ -649,17 +660,6 @@
       "category": "Турниры",
       "link": "https://www.hltv.org/news/46110/13-singapore-major-teams-write-letter-to-valve-over-major-revenue-system-we-believe-the-current-model-is-not-sustainable",
       "published": "2026-12-01T16:50:00+00:00"
-    },
-    {
-      "title": "Europe secures 20 invites for Buenos Aires Major",
-      "title_ru": "Европа получает 20 приглашений на мейджор в Буэнос-Айресе",
-      "summary": "The extra invites for Europe come at the expense of both the Americas and Asia.",
-      "summary_ru": "Дополнительные приглашения для Европы предоставляются за счет Северной и Южной Америки, а также Азии.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/8cOOkdYD3F9V7gkPaTlPc6.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&w=800&s=61b36bd65430d53b496bbdcb99d5b082",
-      "source": "HLTV",
-      "category": "Турниры",
-      "link": "https://www.hltv.org/news/46130/europe-secures-20-invites-for-buenos-aires-major",
-      "published": "2026-12-01T16:17:00+00:00"
     }
   ]
 }
