@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-05T21:36:06.316600+00:00",
+  "updated_at": "2026-12-05T22:34:41.809043+00:00",
   "articles": [
+    {
+      "title": "BIG eclipse SAW to lift ROG JOURNEY Winter trophy",
+      "title_ru": "BIG eclipse SAW, чтобы поднять зимний трофей ROG JOURNEY",
+      "summary": "A back-and-forth affair, closed out by a substantial comeback to score a useful VRS haul.",
+      "summary_ru": "Матч с переменным успехом, завершившийся впечатляющим камбэком и принесший ценные очки VRS.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/nnOg0vlRqeaSuwvNEIuze1.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=474&q=75&w=800&s=92b4100631d894d20b36fe4541ee3cae",
+      "source": "HLTV",
+      "category": "Команды",
+      "link": "https://www.hltv.org/news/46191/big-eclipse-saw-to-lift-rog-journey-winter-trophy",
+      "published": "2026-12-05T21:40:00+00:00"
+    },
     {
       "title": "fame: \"With nafany and groove, they give you space so you can come to them and bring your ideas\"",
       "title_ru": "fame: «Nafany и Groove дают тебе свободу действий, чтобы ты мог подойти к ним и поделиться своими идеями».",
@@ -649,17 +660,6 @@
       "category": "Команды",
       "link": "https://www.hltv.org/news/46131/b1ad3-nowadays-mentality-and-mindset-is-one-of-the-most-crucial-aspects-in-the-game-because-all-teams-are-equal-in-a-lot-of-stuff",
       "published": "2026-12-01T21:01:00+00:00"
-    },
-    {
-      "title": "Visualized: Every team at PGL Major Singapore Stage 3",
-      "title_ru": "Визуализация: все команды на PGL Major Singapore, этап 3",
-      "summary": "The world's best teams arrive in Singapore, and we've got fun facts for all of them.",
-      "summary_ru": "Лучшие команды мира прибывают в Сингапур, и у нас есть интересные факты обо всех них.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/ib2KxO8kqLkbIEHiqnxuZx.png?auto=compress&ixlib=java-2.1.0&q=75&w=800&s=2309c8c627b4a8e2b40cc6b1b516e5c7",
-      "source": "HLTV",
-      "category": "Турниры",
-      "link": "https://www.hltv.org/news/46119/visualized-every-team-at-pgl-major-singapore-stage-3",
-      "published": "2026-12-01T20:09:00+00:00"
     }
   ]
 }
