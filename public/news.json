@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-05T13:36:42.954573+00:00",
+  "updated_at": "2026-12-05T14:37:31.252100+00:00",
   "articles": [
+    {
+      "title": "G2 inch past Spirit into Singapore playoffs",
+      "title_ru": "G2 обошла Spirit и вышла в плей-офф турнира в Сингапуре",
+      "summary": "A dramatic resurgence in form has seen G2 make an unlikely run deep into PGL Major Singapore.",
+      "summary_ru": "Благодаря впечатляющему возвращению к былой форме команда G2 неожиданно далеко продвинулась на турнире PGL Major Singapore.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/kQANDLskTyDE8Gz9SPd6II.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&w=800&s=b1196fe7d7b62cd820e1d2ec676d8c47",
+      "source": "HLTV",
+      "category": "Турниры",
+      "link": "https://www.hltv.org/news/46187/g2-inch-past-spirit-into-singapore-playoffs",
+      "published": "2026-12-05T14:04:00+00:00"
+    },
     {
       "title": "1win recover from map one drubbing against MOUZ to secure Singapore playoffs",
       "title_ru": "1win оправилась от разгрома на первой карте в матче с MOUZ и обеспечила себе место в плей-офф в Сингапуре",
@@ -649,17 +660,6 @@
       "category": "Команды",
       "link": "https://www.hltv.org/news/46126/poiii-on-facing-top-teams-we-did-damage-in-the-beginning-with-one-week-of-practice-so-hopefully-we-can-do-even-more-this-time",
       "published": "2026-12-01T18:29:00+00:00"
-    },
-    {
-      "title": "nqz: \"We truly hope that we can stick together because we have such a special group here\"",
-      "title_ru": "nqz: «Мы очень надеемся, что сможем остаться вместе, потому что у нас здесь такая особенная команда»",
-      "summary": "Rumors around insani's future continue to plague MIBR but nqz hopes the team can continue growing together.",
-      "summary_ru": "Слухи о будущем insani продолжают преследовать MIBR, но nqz надеется, что команда сможет и дальше расти вместе.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/n_igXd2YcbrcKKWG6EMte5.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=0%2C1%2C7118%2C4745&w=800&s=957a69b72a0fce0866768c91c34d2f24",
-      "source": "HLTV",
-      "category": "Команды",
-      "link": "https://www.hltv.org/news/46121/nqz-we-truly-hope-that-we-can-stick-together-because-we-have-such-a-special-group-here",
-      "published": "2026-12-01T18:00:00+00:00"
     }
   ]
 }
