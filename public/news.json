@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-05T10:21:52.560364+00:00",
+  "updated_at": "2026-12-05T11:18:28.883963+00:00",
   "articles": [
+    {
+      "title": "NAVI end BetBoom's Singapore Major run",
+      "title_ru": "NAVI остановили победную серию BetBoom на Singapore Major",
+      "summary": "NAVI swept the overtime on Ancient after letting a 9-3 lead slip.",
+      "summary_ru": "NAVI выиграли овертайм на карте Ancient, упустив преимущество в счете 9:3.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/w-tNDoZsaEAtQLiMgLCDNi.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=474&q=75&w=800&s=7f3285a673b7d925ee1a2dd8532d25bd",
+      "source": "HLTV",
+      "category": "Турниры",
+      "link": "https://www.hltv.org/news/46184/navi-end-betbooms-singapore-major-run",
+      "published": "2026-12-05T10:47:00+00:00"
+    },
     {
       "title": "Legacy eliminate Nemiga to keep their Major hopes alive",
       "title_ru": "Legacy выбивает Nemiga из турнира, сохраняя надежду на выход в мейджор",
@@ -649,17 +660,6 @@
       "category": "Команды",
       "link": "https://www.hltv.org/news/46132/singapore-stage-3-fantasy-to-deliver-50-more-season-points",
       "published": "2026-12-01T17:27:00+00:00"
-    },
-    {
-      "title": "13 Singapore Major teams write letter to Valve over Major revenue system: \"We believe the current model is not sustainable\"",
-      "title_ru": "13 команд, участвовавших в мейджоре в Сингапуре, написали письмо Valve по поводу системы распределения доходов от мейджоров: «Мы считаем, что текущая модель не является устойчивой»",
-      "summary": "The group warned that the CS scene could \"dismantle itself, one organization at a time,\" if nothing is done.",
-      "summary_ru": "Группа предупредила, что сообщество CS может «самоликвидироваться, по одной организации за раз», если ничего не будет предпринято.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/l-FAkqwUzvN8BsuXuhO1lr.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&w=800&s=034c5b0fd81f3949825cb563709457ae",
-      "source": "HLTV",
-      "category": "Турниры",
-      "link": "https://www.hltv.org/news/46110/13-singapore-major-teams-write-letter-to-valve-over-major-revenue-system-we-believe-the-current-model-is-not-sustainable",
-      "published": "2026-12-01T16:50:00+00:00"
     }
   ]
 }
