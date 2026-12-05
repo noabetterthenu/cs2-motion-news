@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-05T17:36:58.865178+00:00",
+  "updated_at": "2026-12-05T18:36:56.165400+00:00",
   "articles": [
+    {
+      "title": "fame: \"With nafany and groove, they give you space so you can come to them and bring your ideas\"",
+      "title_ru": "fame: «Nafany и Groove дают тебе свободу действий, чтобы ты мог подойти к ним и поделиться своими идеями».",
+      "summary": "1win face only one loss as an impressive upset propels them into the top eight.",
+      "summary_ru": "Команда 1win потерпела лишь одно поражение, и благодаря впечатляющей сенсации она вошла в восьмерку лучших.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/eaG4a7tUt111hcDA63BASD.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=472&q=75&rect=298%2C0%2C4358%2C2900&w=800&s=54613e1ca9f5ffcfceb360a6a68e746f",
+      "source": "HLTV",
+      "category": "Команды",
+      "link": "https://www.hltv.org/news/46186/fame-with-nafany-and-groove-they-give-you-space-so-you-can-come-to-them-and-bring-your-ideas",
+      "published": "2026-12-05T18:25:00+00:00"
+    },
     {
       "title": "On the ground at PGL Major Singapore Stage 3",
       "title_ru": "На месте событий PGL Major Singapore, этап 3",
@@ -649,17 +660,6 @@
       "category": "Турниры",
       "link": "https://www.hltv.org/news/46119/visualized-every-team-at-pgl-major-singapore-stage-3",
       "published": "2026-12-01T20:09:00+00:00"
-    },
-    {
-      "title": "KOI sign Iberian Soul",
-      "title_ru": "Вывеска KOI Iberian Soul",
-      "summary": "A significant organization in esports has returned to Counter-Strike.",
-      "summary_ru": "Крупная киберспортивная организация вернулась в Counter-Strike.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/MMLODfdkUTlC0KwG39PGBf.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=474&q=75&w=800&s=d90af38026cc4df1d906aa9f430be7ee",
-      "source": "HLTV",
-      "category": "Трансферы",
-      "link": "https://www.hltv.org/news/46133/koi-sign-iberian-soul",
-      "published": "2026-12-01T19:41:00+00:00"
     }
   ]
 }
