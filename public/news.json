@@ -1,6 +1,28 @@
 {
-  "updated_at": "2026-12-06T14:36:57.273981+00:00",
+  "updated_at": "2026-12-06T15:34:38.044965+00:00",
   "articles": [
+    {
+      "title": "PGL Major Singapore playoff bracket set",
+      "title_ru": "",
+      "summary": "FURIA, Vitality, and Spirit share one side of the bracket.",
+      "summary_ru": "",
+      "image": "https://img-cdn.hltv.org/gallerypicture/D-X3RxApkIxRoH4zWw1-8w.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=0%2C1%2C8192%2C5461&w=800&s=3abf05c63f387222737323694456e756",
+      "source": "HLTV",
+      "category": "Турниры",
+      "link": "https://www.hltv.org/news/46196/pgl-major-singapore-playoff-bracket-set",
+      "published": "2026-12-06T15:26:00+00:00"
+    },
+    {
+      "title": "Spirit eliminate MOUZ as Major Stage 3 wraps up",
+      "title_ru": "",
+      "summary": "The Russian team keeps its CS2 Major playoff appearance streak going.",
+      "summary_ru": "",
+      "image": "https://img-cdn.hltv.org/gallerypicture/URHY7FPK22-2Nb1_4DiCHq.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=474&q=75&w=800&s=d08d88450665e5ebbf7e0404cde578a8",
+      "source": "HLTV",
+      "category": "Турниры",
+      "link": "https://www.hltv.org/news/46198/spirit-eliminate-mouz-as-major-stage-3-wraps-up",
+      "published": "2026-12-06T15:23:00+00:00"
+    },
     {
       "title": "NAVI reach playoffs in Singapore with 2-0 victory over Aurora",
       "title_ru": "NAVI выходят в плей-офф в Сингапуре, одержав победу над Aurora со счетом 2:0",
@@ -638,28 +660,6 @@
       "category": "Команды",
       "link": "https://www.hltv.org/news/46138/karrigan-i-have-no-intention-of-retiring",
       "published": "2026-12-02T07:41:00+00:00"
-    },
-    {
-      "title": "Nemiga fight back to defeat BETBOOM in Stage 3 opener",
-      "title_ru": "Nemiga отыгралась и победила BETBOOM в первом матче 3-го этапа",
-      "summary": "syph0 and Xant3r led the way as Nemiga recovered from a map down.",
-      "summary_ru": "syph0 и Xant3r вели команду вперед, и Nemiga отыгралась после проигрыша на первой карте.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/ts2Pd7B42sa-MIhjovnPDe.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=474&q=75&w=800&s=2958b0b6c062efcadb6ae39f64ae2b45",
-      "source": "HLTV",
-      "category": "Команды",
-      "link": "https://www.hltv.org/news/46137/nemiga-fight-back-to-defeat-betboom-in-stage-3-opener",
-      "published": "2026-12-02T07:12:00+00:00"
-    },
-    {
-      "title": "Falcons begin Major title defense with victory over 100 Thieves",
-      "title_ru": "Falcons начинают защиту титула мейджора с победы над 100 Thieves",
-      "summary": "The IEM Cologne Major champions won their first-ever Cache game.",
-      "summary_ru": "Чемпионы IEM Cologne Major выиграли свой первый матч на карте Cache.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/pASPKDatuaAG2aBumdiE1G.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=474&q=75&w=800&s=7bfa5cb79918812286310851aedff7f4",
-      "source": "HLTV",
-      "category": "Турниры",
-      "link": "https://www.hltv.org/news/46136/falcons-begin-major-title-defense-with-victory-over-100-thieves",
-      "published": "2026-12-02T07:04:00+00:00"
     }
   ]
 }
