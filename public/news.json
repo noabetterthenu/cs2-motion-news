@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-06T18:32:49.038001+00:00",
+  "updated_at": "2026-12-06T19:41:33.584912+00:00",
   "articles": [
+    {
+      "title": "b1t: \"I'm glad that we managed to show good CS, we weren't over this long journey and we understood that our potential was much higher\"",
+      "title_ru": "b1t: «Я рад, что нам удалось показать хорошую игру в CS. Мы еще не прошли этот долгий путь и понимали, что наш потенциал намного выше».",
+      "summary": "The Ukrainian rifler is happy NAVI is starting to show some promise heading into the playoffs.",
+      "summary_ru": "Украинский райфлер рад, что NAVI начинают подавать надежды перед плей-оффом.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/Ks4O9S-w1VQeFkeePw9jAJ.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=524%2C0%2C6424%2C4279&w=800&s=56e0a0f1ca676a983a3ae0aabbec6533",
+      "source": "HLTV",
+      "category": "Команды",
+      "link": "https://www.hltv.org/news/46197/b1t-im-glad-that-we-managed-to-show-good-cs-we-werent-over-this-long-journey-and-we-understood-that-our-potential-was-much-higher",
+      "published": "2026-12-06T18:30:00+00:00"
+    },
     {
       "title": "Europe gains extra Stage 3 invite for Buenos Aires",
       "title_ru": "Европа получает дополнительное приглашение на 3-й этап в Буэнос-Айресе",
@@ -649,17 +660,6 @@
       "category": "Команды",
       "link": "https://www.hltv.org/news/46145/esl-announces-2029-circuit-dates",
       "published": "2026-12-02T13:36:00+00:00"
-    },
-    {
-      "title": "G2 stun Vitality in opening round of Stage 3",
-      "title_ru": "G2 ошеломили Vitality в первом раунде 3-го этапа",
-      "summary": "Two one-sided maps gave way to a fought-out decider.",
-      "summary_ru": "Две игры на картах, завершившиеся с разгромным счетом, сменились напряженной решающей игрой.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/_q055mxQ2seMe5R7SxFPRv.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=0%2C1%2C8192%2C5461&w=800&s=97a378eb313207fd5e26076e90a983e9",
-      "source": "HLTV",
-      "category": "Команды",
-      "link": "https://www.hltv.org/news/46143/g2-stun-vitality-in-opening-round-of-stage-3",
-      "published": "2026-12-02T12:53:00+00:00"
     }
   ]
 }
