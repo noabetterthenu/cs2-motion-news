@@ -1,11 +1,22 @@
 {
-  "updated_at": "2026-12-06T15:34:38.044965+00:00",
+  "updated_at": "2026-12-06T16:34:58.336427+00:00",
   "articles": [
     {
+      "title": "Media: Legacy and NAVI target insani",
+      "title_ru": "Медиа: Legacy и NAVI нацелены на Insani",
+      "summary": "The Brazilian's contract with MIBR is set to expire.",
+      "summary_ru": "Срок действия контракта бразильца с MIBR подходит к концу.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/GEIRkBcrLowMcvK5riC_w7.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&w=800&s=cca5ec0819d762f1f2e40bd1ada7df22",
+      "source": "HLTV",
+      "category": "Команды",
+      "link": "https://www.hltv.org/news/46200/media-legacy-and-navi-target-insani",
+      "published": "2026-12-06T16:24:00+00:00"
+    },
+    {
       "title": "PGL Major Singapore playoff bracket set",
-      "title_ru": "",
+      "title_ru": "Определена сетка плей-офф PGL Major Singapore",
       "summary": "FURIA, Vitality, and Spirit share one side of the bracket.",
-      "summary_ru": "",
+      "summary_ru": "FURIA, Vitality и Spirit оказались в одной части сетки.",
       "image": "https://img-cdn.hltv.org/gallerypicture/D-X3RxApkIxRoH4zWw1-8w.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=0%2C1%2C8192%2C5461&w=800&s=3abf05c63f387222737323694456e756",
       "source": "HLTV",
       "category": "Турниры",
@@ -14,14 +25,25 @@
     },
     {
       "title": "Spirit eliminate MOUZ as Major Stage 3 wraps up",
-      "title_ru": "",
+      "title_ru": "Spirit выбивают MOUZ из турнира, завершая третий этап мейджора",
       "summary": "The Russian team keeps its CS2 Major playoff appearance streak going.",
-      "summary_ru": "",
+      "summary_ru": "Российская команда продолжает свою серию выступлений в плей-офф мейджоров по CS2.",
       "image": "https://img-cdn.hltv.org/gallerypicture/URHY7FPK22-2Nb1_4DiCHq.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=474&q=75&w=800&s=d08d88450665e5ebbf7e0404cde578a8",
       "source": "HLTV",
       "category": "Турниры",
       "link": "https://www.hltv.org/news/46198/spirit-eliminate-mouz-as-major-stage-3-wraps-up",
       "published": "2026-12-06T15:23:00+00:00"
+    },
+    {
+      "title": "Best highlights from PGL Major Singapore Stage 3",
+      "title_ru": "Лучшие моменты 3-го этапа PGL Major Singapore",
+      "summary": "Catch the best clips from the next stage of the Major.",
+      "summary_ru": "Смотрите лучшие клипы следующего этапа мейджора.",
+      "image": "",
+      "source": "HLTV",
+      "category": "Турниры",
+      "link": "https://www.hltv.org/news/46134/best-highlights-from-pgl-major-singapore-stage-3",
+      "published": "2026-12-06T15:12:00+00:00"
     },
     {
       "title": "NAVI reach playoffs in Singapore with 2-0 victory over Aurora",
@@ -121,17 +143,6 @@
       "category": "Команды",
       "link": "https://www.hltv.org/news/46189/aurora-send-falcons-packing-in-singapore",
       "published": "2026-12-05T14:57:00+00:00"
-    },
-    {
-      "title": "Best highlights from PGL Major Singapore Stage 3",
-      "title_ru": "Лучшие моменты 3-го этапа PGL Major Singapore",
-      "summary": "Catch the best clips from the next stage of the Major.",
-      "summary_ru": "Смотрите лучшие клипы следующего этапа мейджора.",
-      "image": "",
-      "source": "HLTV",
-      "category": "Турниры",
-      "link": "https://www.hltv.org/news/46134/best-highlights-from-pgl-major-singapore-stage-3",
-      "published": "2026-12-05T14:43:00+00:00"
     },
     {
       "title": "G2 inch past Spirit into Singapore playoffs",
@@ -649,17 +660,6 @@
       "category": "Команды",
       "link": "https://www.hltv.org/news/46141/spirit-move-past-astralis-in-singapore",
       "published": "2026-12-02T09:18:00+00:00"
-    },
-    {
-      "title": "karrigan: \"I have no intention of retiring\"",
-      "title_ru": "karrigan: «Я не собираюсь уходить на пенсию»",
-      "summary": "\"I'm still hungry to compete and motivated to win,\" the Danish captain added.",
-      "summary_ru": "«Я по-прежнему жажду соревноваться и мотивирован на победу», — добавил датский капитан.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/_cRS53PLOH2h2cdpJeV_Dh.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=474&q=75&w=800&s=2d2d1f4a4af66ec2fd3f68b367febb2f",
-      "source": "HLTV",
-      "category": "Команды",
-      "link": "https://www.hltv.org/news/46138/karrigan-i-have-no-intention-of-retiring",
-      "published": "2026-12-02T07:41:00+00:00"
     }
   ]
 }
