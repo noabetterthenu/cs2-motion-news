@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-06T11:39:51.093998+00:00",
+  "updated_at": "2026-12-06T12:43:04.928299+00:00",
   "articles": [
+    {
+      "title": "NAVI reach playoffs in Singapore with 2-0 victory over Aurora",
+      "title_ru": "NAVI выходят в плей-офф в Сингапуре, одержав победу над Aurora со счетом 2:0",
+      "summary": "NAVI have made it through their second Swiss decider in Singapore to reach the top-8 bracket.",
+      "summary_ru": "NAVI прошли свой второй решающий матч в швейцарской системе в Сингапуре и попали в сетку топ-8.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/wXrnt4-3Wo-SIb4apmfu0v.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=474&q=75&w=800&s=b9b0aed5d4927b526835822464d2015f",
+      "source": "HLTV",
+      "category": "Турниры",
+      "link": "https://www.hltv.org/news/46195/navi-reach-playoffs-in-singapore-with-2-0-victory-over-aurora",
+      "published": "2026-12-06T12:15:00+00:00"
+    },
     {
       "title": "NIP beat Legacy in triple OT to complete run from Stage 1 to the PGL Major Singapore playoffs",
       "title_ru": "NIP обыграла Legacy в третьем овертайме и завершила свой путь от 1-го этапа до плей-офф PGL Major Singapore",
@@ -649,17 +660,6 @@
       "category": "Турниры",
       "link": "https://www.hltv.org/news/46136/falcons-begin-major-title-defense-with-victory-over-100-thieves",
       "published": "2026-12-02T07:04:00+00:00"
-    },
-    {
-      "title": "AZR: \"The talent is obviously there and the mentality can be there sometimes\"",
-      "title_ru": "АЗР: «Талант, очевидно, есть, а вот характер иногда проявляется»",
-      "summary": "FlyQuest showed a good face in Singapore but fell just short of Stage 3.",
-      "summary_ru": "Команда FlyQuest хорошо показала себя в Сингапуре, но не смогла пройти в 3-й этап.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/v5b73JUc3YfQgXtn73YV7Y.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&w=800&s=2351620cd2989e5d3f23b55bd45bdd1f",
-      "source": "HLTV",
-      "category": "Команды",
-      "link": "https://www.hltv.org/news/46125/azr-the-talent-is-obviously-there-and-the-mentality-can-be-there-sometimes",
-      "published": "2026-12-01T21:33:00+00:00"
     }
   ]
 }
