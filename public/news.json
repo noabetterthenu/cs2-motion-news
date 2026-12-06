@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-06T09:42:35.219889+00:00",
+  "updated_at": "2026-12-06T10:43:54.110969+00:00",
   "articles": [
+    {
+      "title": "NIP beat Legacy in triple OT to complete run from Stage 1 to the PGL Major Singapore playoffs",
+      "title_ru": "NIP обыграла Legacy в третьем овертайме и завершила свой путь от 1-го этапа до плей-офф PGL Major Singapore",
+      "summary": "Despite fielding a rookie IGL and a relatively new roster, NIP have gone all the way to the top eight.",
+      "summary_ru": "Несмотря на то, что в команде играет начинающий капитан и относительно новый состав, NIP пробились в восьмерку лучших.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/RVqQEArScebwfBZ0ocOfn7.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=474&q=75&w=800&s=60cc104d650c2a265be4437a2a1c1f22",
+      "source": "HLTV",
+      "category": "Турниры",
+      "link": "https://www.hltv.org/news/46192/nip-beat-legacy-in-triple-ot-to-complete-run-from-stage-1-to-the-pgl-major-singapore-playoffs",
+      "published": "2026-12-06T09:43:00+00:00"
+    },
     {
       "title": "BIG eclipse SAW to lift ROG JOURNEY Winter trophy",
       "title_ru": "BIG eclipse SAW, чтобы поднять зимний трофей ROG JOURNEY",
@@ -649,17 +660,6 @@
       "category": "Команды",
       "link": "https://www.hltv.org/news/46125/azr-the-talent-is-obviously-there-and-the-mentality-can-be-there-sometimes",
       "published": "2026-12-01T21:33:00+00:00"
-    },
-    {
-      "title": "B1ad3: \"Nowadays mentality and mindset is one of the most crucial aspects in the game because all teams are equal in a lot of stuff\"",
-      "title_ru": "B1ad3: «В настоящее время менталитет и настрой — одни из важнейших аспектов игры, потому что во многом все команды равны»",
-      "summary": "B1ad3 feels NAVI's mentality is their biggest enemy, particularly when they enter games as the favorite.",
-      "summary_ru": "B1ad3 считает, что менталитет NAVI — их самый большой враг, особенно когда они вступают в игру в качестве фаворитов.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/ipO1k3Duvy5TjxNBi2IGyB.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&w=800&s=6a4bcd78cae7444aedb04dd23267097c",
-      "source": "HLTV",
-      "category": "Команды",
-      "link": "https://www.hltv.org/news/46131/b1ad3-nowadays-mentality-and-mindset-is-one-of-the-most-crucial-aspects-in-the-game-because-all-teams-are-equal-in-a-lot-of-stuff",
-      "published": "2026-12-01T21:01:00+00:00"
     }
   ]
 }
