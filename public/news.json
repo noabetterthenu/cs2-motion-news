@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-07T11:45:55.672580+00:00",
+  "updated_at": "2026-12-07T12:53:17.505149+00:00",
   "articles": [
+    {
+      "title": "sycrone on MOUZ's season: \"I give it a 7.5/10\"",
+      "title_ru": "sycrone о сезоне MOUZ: «Я бы оценил его на 7,5/10»",
+      "summary": "The Dane is pleased that his team won some trophies, saying that \"it's not the same MOUZ that you saw before.\"",
+      "summary_ru": "Датчанин рад, что его команда завоевала несколько трофеев, и говорит, что «это уже не та MOUZ, которую вы видели раньше».",
+      "image": "https://img-cdn.hltv.org/gallerypicture/Yao7xmEZaCPfnR5gxRlTEN.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=1050%2C0%2C3959%2C2636&w=800&s=62e2dc029b3416ee743c4ce459e4f268",
+      "source": "HLTV",
+      "category": "Команды",
+      "link": "https://www.hltv.org/news/46202/sycrone-on-mouzs-season-i-give-it-a-75-10",
+      "published": "2026-12-07T12:00:00+00:00"
+    },
     {
       "title": "On the ground at PGL Major Singapore Stage 3",
       "title_ru": "На месте событий PGL Major Singapore, этап 3",
@@ -649,17 +660,6 @@
       "category": "Команды",
       "link": "https://www.hltv.org/news/46147/furia-to-face-navi-as-round-2-matches-are-set",
       "published": "2026-12-02T15:31:00+00:00"
-    },
-    {
-      "title": "FURIA start Major run with 2-0 victory over NIP",
-      "title_ru": "FURIA начинает выступление на мейджоре с победы над NIP со счетом 2:0",
-      "summary": "The American-European team were taken the distance on the two maps played in the series.",
-      "summary_ru": "Американо-европейская команда прошла всю дистанцию на двух картах, сыгранных в серии.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/Uc1WpET0B3ibcFVgJcfXLF.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=474&q=75&w=800&s=5d47ca4ee37a9839dd647903c1184a22",
-      "source": "HLTV",
-      "category": "Турниры",
-      "link": "https://www.hltv.org/news/46148/furia-start-major-run-with-2-0-victory-over-nip",
-      "published": "2026-12-02T15:22:00+00:00"
     }
   ]
 }
