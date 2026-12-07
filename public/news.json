@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-07T12:53:17.505149+00:00",
+  "updated_at": "2026-12-07T14:17:57.842742+00:00",
   "articles": [
+    {
+      "title": "Short news: Week 47",
+      "title_ru": "Короткие новости: неделя 47",
+      "summary": "Catch up with more Counter-Strike news in bite-sized pieces.",
+      "summary_ru": "Узнавайте больше новостей о Counter-Strike в коротких сводках.",
+      "image": "",
+      "source": "HLTV",
+      "category": "Команды",
+      "link": "https://www.hltv.org/news/46117/short-news-week-47",
+      "published": "2026-12-07T13:37:00+00:00"
+    },
     {
       "title": "sycrone on MOUZ's season: \"I give it a 7.5/10\"",
       "title_ru": "sycrone о сезоне MOUZ: «Я бы оценил его на 7,5/10»",
@@ -66,17 +77,6 @@
       "category": "Команды",
       "link": "https://www.hltv.org/news/46201/europe-gains-extra-stage-3-invite-for-buenos-aires",
       "published": "2026-12-06T17:53:00+00:00"
-    },
-    {
-      "title": "Short news: Week 47",
-      "title_ru": "Короткие новости: неделя 47",
-      "summary": "Catch up with more Counter-Strike news in bite-sized pieces.",
-      "summary_ru": "Узнавайте больше новостей о Counter-Strike в коротких сводках.",
-      "image": "",
-      "source": "HLTV",
-      "category": "Команды",
-      "link": "https://www.hltv.org/news/46117/short-news-week-47",
-      "published": "2026-12-06T17:05:00+00:00"
     },
     {
       "title": "Media: kyousuke to be benched by Falcons",
