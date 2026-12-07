@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-07T15:36:06.913554+00:00",
+  "updated_at": "2026-12-07T16:51:44.027531+00:00",
   "articles": [
+    {
+      "title": "Xizt on Krimbo: \"He's been a leader for us since day one\"",
+      "title_ru": "Xizt о Krimbo: «Он был нашим лидером с самого первого дня»",
+      "summary": "\"I kind of always knew that on paper, in game, it's going to work really well position-wise and role-wise,\" the Swedish tactician added.",
+      "summary_ru": "«Я всегда знал, что на бумаге, в игре, это будет очень хорошо работать с точки зрения позиций и ролей», — добавил шведский тактик.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/SVtnCJre-NzQbpjzATujFZ.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=472&q=75&rect=188%2C0%2C3728%2C2480&w=800&s=c6fdb4c5dadc9fe09ada2f81a205f6eb",
+      "source": "HLTV",
+      "category": "Команды",
+      "link": "https://www.hltv.org/news/46193/xizt-on-krimbo-hes-been-a-leader-for-us-since-day-one",
+      "published": "2026-12-07T16:48:00+00:00"
+    },
     {
       "title": "Short news: Week 47",
       "title_ru": "Короткие новости: неделя 47",
@@ -649,17 +660,6 @@
       "category": "Команды",
       "link": "https://www.hltv.org/news/46144/matys-on-g2s-struggles-it-was-really-tough-mentally-you-start-to-question-yourself-question-everything",
       "published": "2026-12-02T16:42:00+00:00"
-    },
-    {
-      "title": "FURIA to face NAVI as round 2 matches are set",
-      "title_ru": "FURIA сыграет с NAVI: определены матчи второго раунда",
-      "summary": "Another match between two top-10 sides in Spirit and Nemiga awaits in the 1-0 pool.",
-      "summary_ru": "Еще один матч между двумя командами из топ-10 — Spirit и Nemiga — ожидает нас в группе 1–0.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/OHS2eQ7KvRcknA-Rq7EqeD.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=0%2C0%2C5721%2C3814&w=800&s=1ea4c572b2e99cc6b6bcd99712ed7575",
-      "source": "HLTV",
-      "category": "Команды",
-      "link": "https://www.hltv.org/news/46147/furia-to-face-navi-as-round-2-matches-are-set",
-      "published": "2026-12-02T15:31:00+00:00"
     }
   ]
 }
