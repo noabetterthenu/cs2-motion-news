@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-07T21:27:35.102977+00:00",
+  "updated_at": "2026-12-07T22:29:54.700412+00:00",
   "articles": [
+    {
+      "title": "Valve releases December VRS",
+      "title_ru": "Valve выпускает декабрьский VRS",
+      "summary": "Invites for PGL Lodz will be handed out based on the latest release.",
+      "summary_ru": "Приглашения на PGL Lodz будут выдаваться на основании последнего релиза.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/mzmUapXPkff51sa0ZW0Rpj.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=0%2C0%2C5223%2C3482&w=800&s=4a0e4c5679f7d6fe529d8f4b6bb6d449",
+      "source": "HLTV",
+      "category": "Команды",
+      "link": "https://www.hltv.org/news/46206/valve-releases-december-vrs",
+      "published": "2026-12-07T22:01:00+00:00"
+    },
     {
       "title": "daps parts ways with NRG",
       "title_ru": "daps покидает команду NRG",
@@ -649,17 +660,6 @@
       "category": "Турниры",
       "link": "https://www.hltv.org/news/46139/niko-the-season-was-a-complete-waste-so-we-just-want-to-give-it-our-all-for-this-major",
       "published": "2026-12-02T18:01:00+00:00"
-    },
-    {
-      "title": "ENCE brand sold to Swedish ownership",
-      "title_ru": "Бренд ENCE продан шведским владельцам",
-      "summary": "Swedish Counter-Strike legend walle led the negotiations on behalf of the successful buyer.",
-      "summary_ru": "Шведская легенда Counter-Strike walle вел переговоры от имени успешного покупателя.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/aEJA6huOpwZ58f_bKJbRjM.jpg?auto=compress&ixlib=java-2.1.0&q=75&w=800&s=15a9181bd806a600986d91f8090ecabc",
-      "source": "HLTV",
-      "category": "Команды",
-      "link": "https://www.hltv.org/news/46150/ence-brand-sold-to-swedish-ownership",
-      "published": "2026-12-02T17:10:00+00:00"
     }
   ]
 }
