@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-07T18:53:19.281326+00:00",
+  "updated_at": "2026-12-07T21:27:35.102977+00:00",
   "articles": [
+    {
+      "title": "daps parts ways with NRG",
+      "title_ru": "daps покидает команду NRG",
+      "summary": "The Canadian coach leaves the organization after three years.",
+      "summary_ru": "Канадский тренер покидает организацию после трех лет работы.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/m_CQlqn0ckBpKioQl5dRCM.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=0%2C1%2C7351%2C4900&w=800&s=bc66fbdffa33b053b9808d87bd8fe77d",
+      "source": "HLTV",
+      "category": "Команды",
+      "link": "https://www.hltv.org/news/46205/daps-parts-ways-with-nrg",
+      "published": "2026-12-07T19:16:00+00:00"
+    },
     {
       "title": "Xizt on Krimbo: \"He's been a leader for us since day one\"",
       "title_ru": "Xizt о Krimbo: «Он был нашим лидером с самого первого дня»",
@@ -649,17 +660,6 @@
       "category": "Команды",
       "link": "https://www.hltv.org/news/46150/ence-brand-sold-to-swedish-ownership",
       "published": "2026-12-02T17:10:00+00:00"
-    },
-    {
-      "title": "MATYS on G2's struggles: \"It was really tough mentally; you start to question yourself, question everything\"",
-      "title_ru": "MATYS о трудностях G2: «Это было очень тяжело психологически; начинаешь сомневаться в себе, сомневаться во всём»",
-      "summary": "The Slovakian rifler says G2 has a lot of work still to do before reaching their final form.",
-      "summary_ru": "Словацкий райфлер говорит, что G2 еще предстоит проделать большую работу, прежде чем команда достигнет своей оптимальной формы.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/tNDBhASe5rK2nfZg-u2FA1.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=552%2C668%2C5226%2C3480&w=800&s=53b7818a34bee6e3d85569d2e2853e4e",
-      "source": "HLTV",
-      "category": "Команды",
-      "link": "https://www.hltv.org/news/46144/matys-on-g2s-struggles-it-was-really-tough-mentally-you-start-to-question-yourself-question-everything",
-      "published": "2026-12-02T16:42:00+00:00"
     }
   ]
 }
