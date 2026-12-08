@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-08T11:49:36.111936+00:00",
+  "updated_at": "2026-12-08T12:57:27.819727+00:00",
   "articles": [
+    {
+      "title": "huNter-: \"We just kept believing all the time. We kept trusting\"",
+      "title_ru": "Hunter-: «Мы просто продолжали верить всё это время. Мы продолжали доверять».",
+      "summary": "huNter- emphasises shutting out the noise and only caring about what happens inside the practice room.",
+      "summary_ru": "huNter — делает акцент на том, чтобы не обращать внимания на посторонний шум и сосредоточиться только на том, что происходит в тренировочной комнате.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/ghX_l_jmWEhzlmHVQ4hLSv.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=0%2C0%2C5454%2C3636&w=800&s=e5d2afd077b2e93f6fce809dac308408",
+      "source": "HLTV",
+      "category": "Команды",
+      "link": "https://www.hltv.org/news/46190/hunter-we-just-kept-believing-all-the-time-we-kept-trusting",
+      "published": "2026-12-08T12:30:00+00:00"
+    },
     {
       "title": "mithR leaves JiJieHao",
       "title_ru": "mithR покидает JiJieHao",
@@ -649,17 +660,6 @@
       "category": "Команды",
       "link": "https://www.hltv.org/news/46149/fallen-on-not-retiring-it-doesnt-change-much-because-everything-we-were-doing-was-pretending-that-i-wouldnt-retire",
       "published": "2026-12-02T21:21:00+00:00"
-    },
-    {
-      "title": "xfl0ud on SunPayus: \"The team is young, he's an unc, but we are finding the middle way\"",
-      "title_ru": "xfl0ud о SunPayus: «Команда молодая, он — новичок, но мы находим компромисс»",
-      "summary": "\"He gives us a lot, and we give him the space he needs [that] maybe he didn't get in his previous teams,\" the Turkish rifler added.",
-      "summary_ru": "«Он многое нам дает, а мы предоставляем ему пространство, которое ему нужно и которого, возможно, у него не было в предыдущих командах», — добавил турецкий райфлер.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/6Weeknzo4wv-lMPjECSmmy.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=1156%2C315%2C5255%2C3503&w=800&s=080db9e7a49afbf588a000c45a619415",
-      "source": "HLTV",
-      "category": "Команды",
-      "link": "https://www.hltv.org/news/46142/xfl0ud-on-sunpayus-the-team-is-young-hes-an-unc-but-we-are-finding-the-middle-way",
-      "published": "2026-12-02T19:51:00+00:00"
     }
   ]
 }
