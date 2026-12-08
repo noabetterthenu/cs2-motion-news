@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-08T14:10:03.897218+00:00",
+  "updated_at": "2026-12-08T15:29:08.429294+00:00",
   "articles": [
+    {
+      "title": "Short news: Week 47",
+      "title_ru": "Короткие новости: неделя 47",
+      "summary": "Catch up with more Counter-Strike news in bite-sized pieces.",
+      "summary_ru": "Узнавайте больше новостей о Counter-Strike в коротких сводках.",
+      "image": "",
+      "source": "HLTV",
+      "category": "Команды",
+      "link": "https://www.hltv.org/news/46117/short-news-week-47",
+      "published": "2026-12-08T14:43:00+00:00"
+    },
     {
       "title": "huNter-: \"We just kept believing all the time. We kept trusting\"",
       "title_ru": "Hunter-: «Мы просто продолжали верить всё это время. Мы продолжали доверять».",
@@ -13,6 +24,17 @@
       "published": "2026-12-08T12:30:00+00:00"
     },
     {
+      "title": "huNter-: \"The last couple of months were one of the toughest periods in my career, but we just kept believing\"",
+      "title_ru": "huNter-: «Последние пару месяцев были одним из самых тяжелых периодов в моей карьере, но мы просто продолжали верить»",
+      "summary": "huNter- emphasises shutting out the noise and only caring about what happens inside the practice room.",
+      "summary_ru": "huNter — делает акцент на том, чтобы не обращать внимания на посторонний шум и сосредоточиться только на том, что происходит в тренировочной комнате.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/kQANDLskTyDE8Gz9SPd6II.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=0%2C160%2C4956%2C3301&w=800&s=83a8533f6465a1039cd7cb819b0fa248",
+      "source": "HLTV",
+      "category": "Команды",
+      "link": "https://www.hltv.org/news/46190/hunter-the-last-couple-of-months-were-one-of-the-toughest-periods-in-my-career-but-we-just-kept-believing",
+      "published": "2026-12-08T12:30:00+00:00"
+    },
+    {
       "title": "mithR leaves JiJieHao",
       "title_ru": "mithR покидает JiJieHao",
       "summary": "The Danish coach is taking a break from activity after a hectic year.",
@@ -22,17 +44,6 @@
       "category": "Команды",
       "link": "https://www.hltv.org/news/46207/mithr-leaves-jijiehao",
       "published": "2026-12-08T10:58:00+00:00"
-    },
-    {
-      "title": "Short news: Week 47",
-      "title_ru": "Короткие новости: неделя 47",
-      "summary": "Catch up with more Counter-Strike news in bite-sized pieces.",
-      "summary_ru": "Узнавайте больше новостей о Counter-Strike в коротких сводках.",
-      "image": "",
-      "source": "HLTV",
-      "category": "Команды",
-      "link": "https://www.hltv.org/news/46117/short-news-week-47",
-      "published": "2026-12-08T10:25:00+00:00"
     },
     {
       "title": "Valve releases December VRS",
@@ -649,17 +660,6 @@
       "category": "Трансферы",
       "link": "https://www.hltv.org/news/46151/pain-bench-tatu",
       "published": "2026-12-02T21:48:00+00:00"
-    },
-    {
-      "title": "FalleN on not retiring: \"It doesn't change much, because everything we [were doing] was pretending that I wouldn't retire\"",
-      "title_ru": "FalleN о том, что не уходит на пенсию: «Это мало что меняет, потому что всё, что мы [делали], было основано на том, что я не уйду на пенсию».",
-      "summary": "The Brazilian veteran says his decision not to retire has had minimal impact on FURIA's approach.",
-      "summary_ru": "Бразильский ветеран говорит, что его решение не уходить на пенсию оказало минимальное влияние на подход FURIA.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/2892ihaBok6MnzwjaPjuJW.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=472&q=75&rect=305%2C0%2C4691%2C3121&w=800&s=0143a1ec6b558229fa1feba920e84d76",
-      "source": "HLTV",
-      "category": "Команды",
-      "link": "https://www.hltv.org/news/46149/fallen-on-not-retiring-it-doesnt-change-much-because-everything-we-were-doing-was-pretending-that-i-wouldnt-retire",
-      "published": "2026-12-02T21:21:00+00:00"
     }
   ]
 }
