@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-08T16:35:40.269732+00:00",
+  "updated_at": "2026-12-08T17:46:44.184564+00:00",
   "articles": [
+    {
+      "title": "Media: Legacy turn to luchov as insani alternative",
+      "title_ru": "СМИ: «Легаси» обращается к Лукову как к альтернативе «Инсани»",
+      "summary": "The Brazilian team looks resigned to missing out on signing the MIBR star.",
+      "summary_ru": "Бразильская команда, похоже, смирилась с тем, что ей не удастся подписать звезду MIBR.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/80FleykkfZniuYt8IfL0S1.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&w=800&s=bfc699e0f69b7f44609120cc432e5791",
+      "source": "HLTV",
+      "category": "Команды",
+      "link": "https://www.hltv.org/news/46208/media-legacy-turn-to-luchov-as-insani-alternative",
+      "published": "2026-12-08T16:50:00+00:00"
+    },
     {
       "title": "Short news: Week 47",
       "title_ru": "Короткие новости: неделя 47",
@@ -649,17 +660,6 @@
       "category": "Команды",
       "link": "https://www.hltv.org/news/46152/spirit-survive-nemiga-scare-in-singapore",
       "published": "2026-12-03T06:20:00+00:00"
-    },
-    {
-      "title": "paiN bench Tatu",
-      "title_ru": "Tatu в запасе paiN",
-      "summary": "paiN have opted to bench the former academy player after only 79 days on the team.",
-      "summary_ru": "paiN решили перевести бывшего игрока академии в запас после всего 79 дней в команде.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/j6rKk_HnGJzv8zevFASda5.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&w=800&s=e7ddb739fbfca5fde3957c01244a4425",
-      "source": "HLTV",
-      "category": "Трансферы",
-      "link": "https://www.hltv.org/news/46151/pain-bench-tatu",
-      "published": "2026-12-02T21:48:00+00:00"
     }
   ]
 }
