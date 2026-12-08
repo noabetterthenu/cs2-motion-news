@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-08T10:47:45.073117+00:00",
+  "updated_at": "2026-12-08T11:49:36.111936+00:00",
   "articles": [
+    {
+      "title": "mithR leaves JiJieHao",
+      "title_ru": "mithR покидает JiJieHao",
+      "summary": "The Danish coach is taking a break from activity after a hectic year.",
+      "summary_ru": "Датский тренер берет перерыв в работе после напряженного года.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/h-JWpAaVZXDyuuBiAa9k6M.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&w=800&s=2718b00db69d6b4b15238eb2a0792362",
+      "source": "HLTV",
+      "category": "Команды",
+      "link": "https://www.hltv.org/news/46207/mithr-leaves-jijiehao",
+      "published": "2026-12-08T10:58:00+00:00"
+    },
     {
       "title": "Short news: Week 47",
       "title_ru": "Короткие новости: неделя 47",
@@ -649,17 +660,6 @@
       "category": "Команды",
       "link": "https://www.hltv.org/news/46142/xfl0ud-on-sunpayus-the-team-is-young-hes-an-unc-but-we-are-finding-the-middle-way",
       "published": "2026-12-02T19:51:00+00:00"
-    },
-    {
-      "title": "NiKo: \"The season was a complete waste, so we just want to give it our all for this Major\"",
-      "title_ru": "NiKo: «Сезон был совершенно бесполезным, поэтому мы просто хотим выложиться на этом мейджоре»",
-      "summary": "NiKo wants to end the year on a high amidst reports of karrigan's impending benching.",
-      "summary_ru": "NiKo хочет завершить год на высокой ноте на фоне сообщений о предстоящем переводе karrigan'а в запас.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/77kBN4rx4DNcaxnOZ8UCZx.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=472&q=75&rect=841%2C0%2C4129%2C2747&w=800&s=75e47c68649e902923d4207f4ff573cf",
-      "source": "HLTV",
-      "category": "Турниры",
-      "link": "https://www.hltv.org/news/46139/niko-the-season-was-a-complete-waste-so-we-just-want-to-give-it-our-all-for-this-major",
-      "published": "2026-12-02T18:01:00+00:00"
     }
   ]
 }
