@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-08T19:55:03.875312+00:00",
+  "updated_at": "2026-12-08T20:41:48.227682+00:00",
   "articles": [
+    {
+      "title": "Short news: Week 47",
+      "title_ru": "Короткие новости: неделя 47",
+      "summary": "Catch up with more Counter-Strike news in bite-sized pieces.",
+      "summary_ru": "Узнавайте больше новостей о Counter-Strike в коротких сводках.",
+      "image": "",
+      "source": "HLTV",
+      "category": "Команды",
+      "link": "https://www.hltv.org/news/46117/short-news-week-47",
+      "published": "2026-12-08T20:00:00+00:00"
+    },
     {
       "title": "Media: Legacy turn to luchov as insani alternative",
       "title_ru": "СМИ: «Легаси» обращается к Лукову как к альтернативе «Инсани»",
@@ -11,17 +22,6 @@
       "category": "Команды",
       "link": "https://www.hltv.org/news/46208/media-legacy-turn-to-luchov-as-insani-alternative",
       "published": "2026-12-08T16:50:00+00:00"
-    },
-    {
-      "title": "Short news: Week 47",
-      "title_ru": "Короткие новости: неделя 47",
-      "summary": "Catch up with more Counter-Strike news in bite-sized pieces.",
-      "summary_ru": "Узнавайте больше новостей о Counter-Strike в коротких сводках.",
-      "image": "",
-      "source": "HLTV",
-      "category": "Команды",
-      "link": "https://www.hltv.org/news/46117/short-news-week-47",
-      "published": "2026-12-08T16:20:00+00:00"
     },
     {
       "title": "huNter-: \"We just kept believing all the time. We kept trusting\"",
