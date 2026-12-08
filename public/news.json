@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-08T08:22:10.769135+00:00",
+  "updated_at": "2026-12-08T10:47:45.073117+00:00",
   "articles": [
+    {
+      "title": "Short news: Week 47",
+      "title_ru": "Короткие новости: неделя 47",
+      "summary": "Catch up with more Counter-Strike news in bite-sized pieces.",
+      "summary_ru": "Узнавайте больше новостей о Counter-Strike в коротких сводках.",
+      "image": "",
+      "source": "HLTV",
+      "category": "Команды",
+      "link": "https://www.hltv.org/news/46117/short-news-week-47",
+      "published": "2026-12-08T10:25:00+00:00"
+    },
     {
       "title": "Valve releases December VRS",
       "title_ru": "Valve выпускает декабрьский VRS",
@@ -33,17 +44,6 @@
       "category": "Команды",
       "link": "https://www.hltv.org/news/46193/xizt-on-krimbo-hes-been-a-leader-for-us-since-day-one",
       "published": "2026-12-07T16:48:00+00:00"
-    },
-    {
-      "title": "Short news: Week 47",
-      "title_ru": "Короткие новости: неделя 47",
-      "summary": "Catch up with more Counter-Strike news in bite-sized pieces.",
-      "summary_ru": "Узнавайте больше новостей о Counter-Strike в коротких сводках.",
-      "image": "",
-      "source": "HLTV",
-      "category": "Команды",
-      "link": "https://www.hltv.org/news/46117/short-news-week-47",
-      "published": "2026-12-07T13:37:00+00:00"
     },
     {
       "title": "sycrone on MOUZ's season: \"I give it a 7.5/10\"",
