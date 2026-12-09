@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-09T16:30:05.323738+00:00",
+  "updated_at": "2026-12-09T17:57:19.009848+00:00",
   "articles": [
+    {
+      "title": "Official: Falcons bench karrigan and kyousuke",
+      "title_ru": "Официально: Falcons отправляют karrigan и kyousuke в запас",
+      "summary": "After an underwhelming season, Falcons are hitting the reset button.",
+      "summary_ru": "После неудачного сезона «Фэлконс» решили начать всё с чистого листа.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/rJJQjG5SOFHiVPTbpHM5a4.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=474&q=75&w=800&s=c1690d865cfc140f062eb02803e605e5",
+      "source": "HLTV",
+      "category": "Трансферы",
+      "link": "https://www.hltv.org/news/46209/official-falcons-bench-karrigan-and-kyousuke",
+      "published": "2026-12-09T17:01:00+00:00"
+    },
     {
       "title": "Alliance bench roster*",
       "title_ru": "Список игроков на скамейке альянса*",
@@ -649,17 +660,6 @@
       "category": "Команды",
       "link": "https://www.hltv.org/news/46163/fr3nd-leaves-wildcard-as-loan-expires",
       "published": "2026-12-03T15:15:00+00:00"
-    },
-    {
-      "title": "FURIA beat NAVI after 21-2 run to enter 2-0 pool in Singapore",
-      "title_ru": "FURIA обыграла NAVI со счетом 21:2 и вышла в группу 2–0 в Сингапуре",
-      "summary": "FalleN's troops passed their second test at the Major with flying colors.",
-      "summary_ru": "Команда FalleN с блеском прошла второе испытание на мейджоре.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/FTMe6Pbcmt_JOz2fHcp5yS.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&w=800&s=06afeb9b9524187fa9b82a25f2d8c3e0",
-      "source": "HLTV",
-      "category": "Команды",
-      "link": "https://www.hltv.org/news/46162/furia-beat-navi-after-21-2-run-to-enter-2-0-pool-in-singapore",
-      "published": "2026-12-03T14:37:00+00:00"
     }
   ]
 }
