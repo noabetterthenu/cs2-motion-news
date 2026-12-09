@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-09T18:52:07.964590+00:00",
+  "updated_at": "2026-12-09T20:02:14.176411+00:00",
   "articles": [
+    {
+      "title": "Short news: Week 47",
+      "title_ru": "Короткие новости: неделя 47",
+      "summary": "Catch up with more Counter-Strike news in bite-sized pieces.",
+      "summary_ru": "Узнавайте больше новостей о Counter-Strike в коротких сводках.",
+      "image": "",
+      "source": "HLTV",
+      "category": "Команды",
+      "link": "https://www.hltv.org/news/46117/short-news-week-47",
+      "published": "2026-12-09T18:55:00+00:00"
+    },
     {
       "title": "Inner Circle reinstate jR as head coach",
       "title_ru": "Inner Circle восстанавливают jR в должности главного тренера",
@@ -66,17 +77,6 @@
       "category": "Команды",
       "link": "https://www.hltv.org/news/46214/heroic-among-teams-to-attend-draculan-s8",
       "published": "2026-12-09T10:54:00+00:00"
-    },
-    {
-      "title": "Short news: Week 47",
-      "title_ru": "Короткие новости: неделя 47",
-      "summary": "Catch up with more Counter-Strike news in bite-sized pieces.",
-      "summary_ru": "Узнавайте больше новостей о Counter-Strike в коротких сводках.",
-      "image": "",
-      "source": "HLTV",
-      "category": "Команды",
-      "link": "https://www.hltv.org/news/46117/short-news-week-47",
-      "published": "2026-12-09T10:45:00+00:00"
     },
     {
       "title": "ESL Pro League S25 moved to Stockholm",
