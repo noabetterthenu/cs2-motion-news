@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-09T14:46:17.372668+00:00",
+  "updated_at": "2026-12-09T16:30:05.323738+00:00",
   "articles": [
+    {
+      "title": "Alliance bench roster*",
+      "title_ru": "Список игроков на скамейке альянса*",
+      "summary": "The organization say that they \"remain committed\" to CS2, and intend to retain its core.",
+      "summary_ru": "Организация заявляет, что «остается приверженной» CS2 и намерена сохранить свой основной состав.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/Q9o82jmZGmPcRuoFP5lGM_.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=472&q=75&rect=4537%2C351%2C1867%2C1241&w=800&s=11c4b729b34465adb086d6699ef23271",
+      "source": "HLTV",
+      "category": "Трансферы",
+      "link": "https://www.hltv.org/news/46211/alliance-bench-roster",
+      "published": "2026-12-09T14:50:00+00:00"
+    },
     {
       "title": "Relog to run back-to-back 32-team $150k LANs in Belgrade ahead of Buenos Aires invites",
       "title_ru": "Relog проведет два подряд LAN-турнира с участием 32 команд и призовым фондом $150 тыс. в Белграде перед приглашениями в Буэнос-Айрес",
@@ -649,17 +660,6 @@
       "category": "Команды",
       "link": "https://www.hltv.org/news/46162/furia-beat-navi-after-21-2-run-to-enter-2-0-pool-in-singapore",
       "published": "2026-12-03T14:37:00+00:00"
-    },
-    {
-      "title": "Vitality win OT twice in 2-0 victory over Astralis to reach 1-1 pool",
-      "title_ru": "Vitality дважды побеждают в овертайме, одержав победу со счетом 2–0 над Astralis и сравняв счет в группе до 1–1",
-      "summary": "The apEX-led squad needed just two maps to secure the win, but had to go to extra rounds on both.",
-      "summary_ru": "Команде под руководством apEX понадобилось всего две карты, чтобы одержать победу, но на обеих картах пришлось играть дополнительные раунды.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/ZZ6OXrqbdUVq6IICi9ELUC.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=474&q=75&w=800&s=08402a0a7c36e7d99c0d5d52b43d5dff",
-      "source": "HLTV",
-      "category": "Команды",
-      "link": "https://www.hltv.org/news/46160/vitality-win-ot-twice-in-2-0-victory-over-astralis-to-reach-1-1-pool",
-      "published": "2026-12-03T13:31:00+00:00"
     }
   ]
 }
