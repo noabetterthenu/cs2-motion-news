@@ -1,6 +1,28 @@
 {
-  "updated_at": "2026-12-09T17:57:19.009848+00:00",
+  "updated_at": "2026-12-09T18:52:07.964590+00:00",
   "articles": [
+    {
+      "title": "Inner Circle reinstate jR as head coach",
+      "title_ru": "Inner Circle восстанавливают jR в должности главного тренера",
+      "summary": "The Ukrainian is taking charge of the team after stepping down from the role just two months ago.",
+      "summary_ru": "Украинец возглавил команду после того, как ушел с этой должности всего два месяца назад.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/DWa_WYZGuOuHGNg1ORvSFG.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=474&q=75&w=800&s=09a167b9e559da34c667d70bd18d03c5",
+      "source": "HLTV",
+      "category": "Команды",
+      "link": "https://www.hltv.org/news/46218/inner-circle-reinstate-jr-as-head-coach",
+      "published": "2026-12-09T18:34:00+00:00"
+    },
+    {
+      "title": "zonic interview: Singapore Major results, double change, IGL NiKo, and 2027 goals",
+      "title_ru": "Интервью с zonic: результаты мейджора в Сингапуре, двойная замена, NiKo в роли IGL и цели на 2027 год",
+      "summary": "The Danish coach has shed some light on the end-of-the-season roster changes.",
+      "summary_ru": "Датский тренер пролил свет на изменения в составе в конце сезона.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/RVitrzjv5x1T6OBcRgGg6K.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=472&q=75&rect=1796%2C38%2C4129%2C2746&w=800&s=cea588764cf38edf881d2e796152d597",
+      "source": "HLTV",
+      "category": "Турниры",
+      "link": "https://www.hltv.org/news/46216/zonic-interview-singapore-major-results-double-change-igl-niko-and-2027-goals",
+      "published": "2026-12-09T18:00:00+00:00"
+    },
     {
       "title": "Official: Falcons bench karrigan and kyousuke",
       "title_ru": "Официально: Falcons отправляют karrigan и kyousuke в запас",
@@ -638,28 +660,6 @@
       "category": "Команды",
       "link": "https://www.hltv.org/news/46165/nip-send-aurora-to-0-2-pool",
       "published": "2026-12-03T16:51:00+00:00"
-    },
-    {
-      "title": "G2 discontinues Ares academy project",
-      "title_ru": "G2 прекращает проект академии Ares",
-      "summary": "The organization cited issues with sustainability resulting from a struggling buyout market in the tier-two space.",
-      "summary_ru": "Организация сослалась на проблемы с устойчивостью, возникшие из-за трудностей на рынке выкупа в сегменте второго уровня.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/ykaRavoFUc3HDLr-cRHt7W.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=0%2C1%2C8192%2C5461&w=800&s=0b9c61b78b9187fee635a36d4ce044a4",
-      "source": "HLTV",
-      "category": "Команды",
-      "link": "https://www.hltv.org/news/46164/g2-discontinues-ares-academy-project",
-      "published": "2026-12-03T16:16:00+00:00"
-    },
-    {
-      "title": "fr3nd leaves Wildcard as loan expires",
-      "title_ru": "fr3nd покидает Wildcard в связи с окончанием срока аренды",
-      "summary": "The Polish AWPer is back on PURE's bench following the Major.",
-      "summary_ru": "Польский снайпер вернулся на скамейку запасных PURE после мейджора.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/9-N4sRoyvQc5IcoWH9uwF3.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=474&q=75&w=800&s=fbe6ff17acbaf41fd5b973e86513f4f0",
-      "source": "HLTV",
-      "category": "Команды",
-      "link": "https://www.hltv.org/news/46163/fr3nd-leaves-wildcard-as-loan-expires",
-      "published": "2026-12-03T15:15:00+00:00"
     }
   ]
 }
