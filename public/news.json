@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T20:02:14.176411+00:00",
+  "updated_at": "2026-12-09T21:31:32.579745+00:00",
   "articles": [
     {
       "title": "Short news: Week 47",
@@ -10,7 +10,18 @@
       "source": "HLTV",
       "category": "Команды",
       "link": "https://www.hltv.org/news/46117/short-news-week-47",
-      "published": "2026-12-09T18:55:00+00:00"
+      "published": "2026-12-09T20:55:00+00:00"
+    },
+    {
+      "title": "dumau on missing playoffs: \"It was a very big deal personally; it's like the second step to be a Major champion. But I believe one day I will make it\"",
+      "title_ru": "dumau о непопадании в плей-офф: «Лично для меня это было очень важно; это как второй шаг к тому, чтобы стать чемпионом мейджора. Но я верю, что однажды у меня получится».",
+      "summary": "dumau spoke at length about Legacy's exit from the Major and their season overall.",
+      "summary_ru": "dumau подробно рассказал о вылете Legacy с мейджора и об их сезоне в целом.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/clmYetSOnX6p6bq4a48kjT.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=472&q=75&rect=654%2C9%2C4912%2C3268&w=800&s=65b4a781fbe1e4863cc61e82d3442166",
+      "source": "HLTV",
+      "category": "Турниры",
+      "link": "https://www.hltv.org/news/46194/dumau-on-missing-playoffs-it-was-a-very-big-deal-personally-its-like-the-second-step-to-be-a-major-champion-but-i-believe-one-day-i-will-make-it",
+      "published": "2026-12-09T20:33:00+00:00"
     },
     {
       "title": "Inner Circle reinstate jR as head coach",
@@ -649,17 +660,6 @@
       "category": "Команды",
       "link": "https://www.hltv.org/news/46154/xertion-yesterday-wasnt-a-good-showcase-of-how-we-want-to-play-today-was-a-step-forward",
       "published": "2026-12-03T17:48:00+00:00"
-    },
-    {
-      "title": "NIP send Aurora to 0-2 pool",
-      "title_ru": "NIP отправляет Aurora в пул 0–2",
-      "summary": "Aurora crumbled on the Nuke T side as NIP soared to victory.",
-      "summary_ru": "Aurora потерпела поражение на стороне атаки на карте Nuke, а NIP одержала победу.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/Lz64qXcOMZaxcr6d37WBLS.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&w=800&s=0cc92a91501eec0ce45e18aa70c61ff1",
-      "source": "HLTV",
-      "category": "Команды",
-      "link": "https://www.hltv.org/news/46165/nip-send-aurora-to-0-2-pool",
-      "published": "2026-12-03T16:51:00+00:00"
     }
   ]
 }
