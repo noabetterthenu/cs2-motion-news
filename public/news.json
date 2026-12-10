@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-10T13:00:06.530952+00:00",
+  "updated_at": "2026-12-10T14:53:23.257099+00:00",
   "articles": [
+    {
+      "title": "NAVI defeat FUT 2-0 to reach semis in Singapore",
+      "title_ru": "NAVI побеждают FUT со счетом 2:0 и выходят в полуфинал в Сингапуре",
+      "summary": "Slow starts on either map condemned FUT as NAVI came out on top despite losing big leads.",
+      "summary_ru": "Медленный старт на обеих картах обрек FUT на поражение, и NAVI одержали победу, несмотря на потерю большого преимущества.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/Pj5brUjUpkQWVzoIyKgIFr.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&w=800&s=dc481df96adf096088b2dd01cc84bc3b",
+      "source": "HLTV",
+      "category": "Команды",
+      "link": "https://www.hltv.org/news/46225/navi-defeat-fut-2-0-to-reach-semis-in-singapore",
+      "published": "2026-12-10T14:48:00+00:00"
+    },
     {
       "title": "BLAST relocates Rio de Janeiro Open to Malta",
       "title_ru": "BLAST переносит Rio de Janeiro Open на Мальту",
@@ -649,17 +660,6 @@
       "category": "Команды",
       "link": "https://www.hltv.org/news/46168/mouz-edge-past-nemiga-to-reach-2-1-pool",
       "published": "2026-12-04T07:05:00+00:00"
-    },
-    {
-      "title": "paiN complete roster with KSCERATO's Bold Prediction gtw",
-      "title_ru": "Полный состав paiN и смелый прогноз KSCERATO gtw",
-      "summary": "The 16-year-old is making his debut against his former team, RED Canids Academy.",
-      "summary_ru": "16-летний игрок дебютирует в матче против своей бывшей команды RED Canids Academy.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/Pr4XOz6t_AHU-ZunbG8Uf8.png?auto=compress&ixlib=java-2.1.0&q=75&rect=0%2C0%2C1279%2C852&w=800&s=371ece2a51c73491af1b933bf4cad2c9",
-      "source": "HLTV",
-      "category": "Трансферы",
-      "link": "https://www.hltv.org/news/46166/pain-complete-roster-with-ksceratos-bold-prediction-gtw",
-      "published": "2026-12-03T22:03:00+00:00"
     }
   ]
 }
