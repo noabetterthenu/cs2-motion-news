@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-10T19:15:12.607135+00:00",
+  "updated_at": "2026-12-10T20:47:44.258648+00:00",
   "articles": [
+    {
+      "title": "Aleksib: \"I feel happy for makazze, I know it's slightly personal and I think the NAVI Junior guys feel it as well\"",
+      "title_ru": "Aleksib: «Я рад за makazze. Знаю, что это немного личное, и думаю, что парни из NAVI Junior тоже это чувствуют»",
+      "summary": "Aleksib also says he is looking forward to facing former teammate huNter- in the semi-finals.",
+      "summary_ru": "Алексиб также говорит, что с нетерпением ждет встречи с бывшим товарищем по команде huNter- в полуфинале.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/iEbtSpQZyLnv2IuiFGfop6.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&w=800&s=a7ae6dd9102e69fbf9857e17304a8039",
+      "source": "HLTV",
+      "category": "Команды",
+      "link": "https://www.hltv.org/news/46226/aleksib-i-feel-happy-for-makazze-i-know-its-slightly-personal-and-i-think-the-navi-junior-guys-feel-it-as-well",
+      "published": "2026-12-10T19:59:00+00:00"
+    },
     {
       "title": "NertZ: \"I think it's just easier for us because there is no pressure on us after a terrible season\"",
       "title_ru": "NertZ: «Думаю, нам просто проще, потому что после ужасного сезона на нас нет никакого давления»",
@@ -649,17 +660,6 @@
       "category": "Команды",
       "link": "https://www.hltv.org/news/46171/vitality-clinch-barnburner-against-navi-to-make-it-to-2-1-pool",
       "published": "2026-12-04T10:57:00+00:00"
-    },
-    {
-      "title": "NIP annihilate Falcons for second win in Stage 3",
-      "title_ru": "NIP разгромили Falcons и одержали вторую победу в 3-м этапе",
-      "summary": "A run from Stage 1 to playoffs is just one win away from reality for NIP.",
-      "summary_ru": "Команде NIP осталось одержать всего одну победу, чтобы пройти путь от 1-го этапа до плей-офф.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/NNvjA23MaP_2V6cRlY14QX.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=472&q=75&rect=1044%2C1223%2C3038%2C2022&w=800&s=2d501c4c339fcfa57f758b02e53dc017",
-      "source": "HLTV",
-      "category": "Команды",
-      "link": "https://www.hltv.org/news/46169/nip-annihilate-falcons-for-second-win-in-stage-3",
-      "published": "2026-12-04T09:56:00+00:00"
     }
   ]
 }
