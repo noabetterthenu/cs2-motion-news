@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-10T17:59:58.568393+00:00",
+  "updated_at": "2026-12-10T19:15:12.607135+00:00",
   "articles": [
+    {
+      "title": "NertZ: \"I think it's just easier for us because there is no pressure on us after a terrible season\"",
+      "title_ru": "NertZ: «Думаю, нам просто проще, потому что после ужасного сезона на нас нет никакого давления»",
+      "summary": "The Israeli rifler is relishing the chance of a surprise Major run.",
+      "summary_ru": "Израильский райфлер наслаждается возможностью неожиданного участия в мейджоре.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/wCXsI09a_GoChiFTWzxo6Y.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=472&q=75&rect=1373%2C235%2C3931%2C2614&w=800&s=68b0e8266cf6551128d9c844699ebda5",
+      "source": "HLTV",
+      "category": "Команды",
+      "link": "https://www.hltv.org/news/46223/nertz-i-think-its-just-easier-for-us-because-there-is-no-pressure-on-us-after-a-terrible-season",
+      "published": "2026-12-10T18:00:00+00:00"
+    },
     {
       "title": "xKacpersky: \"I didn't shoot the best, maybe because of stage, maybe just an off day\"",
       "title_ru": "xKacpersky: «Я стрелял не лучшим образом, возможно, из-за этапа, а может, просто был неудачный день»",
@@ -649,17 +660,6 @@
       "category": "Команды",
       "link": "https://www.hltv.org/news/46169/nip-annihilate-falcons-for-second-win-in-stage-3",
       "published": "2026-12-04T09:56:00+00:00"
-    },
-    {
-      "title": "G2 outlast Legacy to go within a win from playoffs",
-      "title_ru": "G2 обыграли Legacy и теперь им нужна всего одна победа, чтобы попасть в плей-офф",
-      "summary": "G2 made up for a missing NertZ to move up within one win of the playoffs.",
-      "summary_ru": "G2 компенсировали отсутствие NertZ и оказались в одном шаге от плей-офф.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/xuPOWD-vnlapsKGcb9MxH4.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=474&q=75&w=800&s=8413a1da8b93b685545aea8cda03ec25",
-      "source": "HLTV",
-      "category": "Турниры",
-      "link": "https://www.hltv.org/news/46167/g2-outlast-legacy-to-go-within-a-win-from-playoffs",
-      "published": "2026-12-04T07:39:00+00:00"
     }
   ]
 }
