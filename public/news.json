@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-10T16:28:56.580569+00:00",
+  "updated_at": "2026-12-10T17:59:58.568393+00:00",
   "articles": [
+    {
+      "title": "xKacpersky: \"I didn't shoot the best, maybe because of stage, maybe just an off day\"",
+      "title_ru": "xKacpersky: «Я стрелял не лучшим образом, возможно, из-за этапа, а может, просто был неудачный день»",
+      "summary": "NIP's Cinderella run from Stage 1 came to an end after nerves got the better of them and comms became shaky on stage.",
+      "summary_ru": "Сказочный путь NIP, начавшийся на этапе 1, подошел к концу, когда нервы взяли верх над игроками, а связь между ними стала нестабильной.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/GCnALPc-qkaOZyY1I7le68.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=474&q=75&w=800&s=70f79faf1704ff3a94dabfd464d8d4db",
+      "source": "HLTV",
+      "category": "Команды",
+      "link": "https://www.hltv.org/news/46224/xkacpersky-i-didnt-shoot-the-best-maybe-because-of-stage-maybe-just-an-off-day",
+      "published": "2026-12-10T16:50:00+00:00"
+    },
     {
       "title": "Live updates from PGL Major Singapore quarter-finals",
       "title_ru": "Оперативные новости из четвертьфиналов PGL Major Singapore",
@@ -649,17 +660,6 @@
       "category": "Турниры",
       "link": "https://www.hltv.org/news/46167/g2-outlast-legacy-to-go-within-a-win-from-playoffs",
       "published": "2026-12-04T07:39:00+00:00"
-    },
-    {
-      "title": "MOUZ edge past Nemiga to reach 2-1 pool",
-      "title_ru": "MOUZ обошла Nemiga и вышла в группу 2–1",
-      "summary": "Nemiga will play for their tournament lives on Saturday.",
-      "summary_ru": "В субботу Nemiga будет бороться за то, чтобы остаться в турнире.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/XjyL6wgGB-rCIsqaomNoLW.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=0%2C0%2C6046%2C4027&w=800&s=452870ad76e9c4b3126dcbc5d83e43b1",
-      "source": "HLTV",
-      "category": "Команды",
-      "link": "https://www.hltv.org/news/46168/mouz-edge-past-nemiga-to-reach-2-1-pool",
-      "published": "2026-12-04T07:05:00+00:00"
     }
   ]
 }
