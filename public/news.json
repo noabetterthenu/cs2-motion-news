@@ -1,6 +1,28 @@
 {
-  "updated_at": "2026-12-10T09:34:26.426171+00:00",
+  "updated_at": "2026-12-10T11:27:22.572706+00:00",
   "articles": [
+    {
+      "title": "G2 beat NIP to reach semi-finals in Singapore",
+      "title_ru": "",
+      "summary": "The Samurai picked up a two-map win to reach their first Major semi-finals since Shanghai.",
+      "summary_ru": "",
+      "image": "https://img-cdn.hltv.org/gallerypicture/dvsLFz2x9rgaNXeVS2XEYG.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=0%2C0%2C4848%2C3232&w=800&s=e28507c95e8b4aa32412fb0f17bf436e",
+      "source": "HLTV",
+      "category": "Турниры",
+      "link": "https://www.hltv.org/news/46221/g2-beat-nip-to-reach-semi-finals-in-singapore",
+      "published": "2026-12-10T11:13:00+00:00"
+    },
+    {
+      "title": "Short news: Week 47",
+      "title_ru": "Короткие новости: неделя 47",
+      "summary": "Catch up with more Counter-Strike news in bite-sized pieces.",
+      "summary_ru": "Узнавайте больше новостей о Counter-Strike в коротких сводках.",
+      "image": "",
+      "source": "HLTV",
+      "category": "Команды",
+      "link": "https://www.hltv.org/news/46117/short-news-week-47",
+      "published": "2026-12-10T09:42:00+00:00"
+    },
     {
       "title": "Live updates from PGL Major Singapore quarter-finals",
       "title_ru": "Оперативные новости из четвертьфиналов PGL Major Singapore",
@@ -22,17 +44,6 @@
       "category": "Турниры",
       "link": "https://www.hltv.org/news/46219/on-the-ground-at-pgl-major-singapore-playoffs",
       "published": "2026-12-10T08:09:00+00:00"
-    },
-    {
-      "title": "Short news: Week 47",
-      "title_ru": "Короткие новости: неделя 47",
-      "summary": "Catch up with more Counter-Strike news in bite-sized pieces.",
-      "summary_ru": "Узнавайте больше новостей о Counter-Strike в коротких сводках.",
-      "image": "",
-      "source": "HLTV",
-      "category": "Команды",
-      "link": "https://www.hltv.org/news/46117/short-news-week-47",
-      "published": "2026-12-09T20:55:00+00:00"
     },
     {
       "title": "dumau on missing playoffs: \"It was a very big deal personally; it's like the second step to be a Major champion. But I believe one day I will make it\"",
@@ -649,17 +660,6 @@
       "category": "Турниры",
       "link": "https://www.hltv.org/news/46159/nafany-when-it-was-2021-or-2022-making-the-major-was-like-a-happy-new-year-but-now-its-like-regular-holidays",
       "published": "2026-12-03T20:55:00+00:00"
-    },
-    {
-      "title": "ropz: \"To close out the season with a Major win would make everything else kind of meaningless, even if we had these bad results now\"",
-      "title_ru": "ropz: «Завершить сезон победой на мейджоре — это перекрыло бы все остальное, даже если бы сейчас у нас были плохие результаты»",
-      "summary": "\"We're not playing as usual at the peak we were at, but we won two trophies this season,\" ropz added. \"That's insane for most of the teams, maybe for all teams even.\"",
-      "summary_ru": "«Мы играем не так, как обычно, не на пике формы, но в этом сезоне мы выиграли два трофея, — добавил ropz. — «Для большинства команд это просто невероятно, а может быть, и для всех команд».",
-      "image": "https://img-cdn.hltv.org/gallerypicture/jpxJpfPZMw-3to7kEO4MSg.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=489%2C0%2C6800%2C4529&w=800&s=ce54d0b97eeb8cef57635dfcc4750747",
-      "source": "HLTV",
-      "category": "Турниры",
-      "link": "https://www.hltv.org/news/46161/ropz-to-close-out-the-season-with-a-major-win-would-make-everything-else-kind-of-meaningless-even-if-we-had-these-bad-results-now",
-      "published": "2026-12-03T20:00:00+00:00"
     }
   ]
 }
