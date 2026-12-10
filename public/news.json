@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-10T14:53:23.257099+00:00",
+  "updated_at": "2026-12-10T16:28:56.580569+00:00",
   "articles": [
+    {
+      "title": "Live updates from PGL Major Singapore quarter-finals",
+      "title_ru": "Оперативные новости из четвертьфиналов PGL Major Singapore",
+      "summary": "The Singapore Indoor Stadium will open its doors to the remaining eight teams at the Major.",
+      "summary_ru": "Крытый стадион Сингапура откроет свои двери для оставшихся восьми команд, участвующих в мейджоре.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/OFhiFB9ZGJ7eMzHwD-DGfi.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=474&q=75&w=800&s=f8ec6afe49a5aac2929f294abc5e9bd7",
+      "source": "HLTV",
+      "category": "Обновления",
+      "link": "https://www.hltv.org/news/46220/live-updates-from-pgl-major-singapore-quarter-finals",
+      "published": "2026-12-10T15:58:00+00:00"
+    },
     {
       "title": "NAVI defeat FUT 2-0 to reach semis in Singapore",
       "title_ru": "NAVI побеждают FUT со счетом 2:0 и выходят в полуфинал в Сингапуре",
@@ -44,17 +55,6 @@
       "category": "Команды",
       "link": "https://www.hltv.org/news/46117/short-news-week-47",
       "published": "2026-12-10T09:42:00+00:00"
-    },
-    {
-      "title": "Live updates from PGL Major Singapore quarter-finals",
-      "title_ru": "Оперативные новости из четвертьфиналов PGL Major Singapore",
-      "summary": "The Singapore Indoor Stadium will open its doors to the remaining eight teams at the Major.",
-      "summary_ru": "Крытый стадион Сингапура откроет свои двери для оставшихся восьми команд, участвующих в мейджоре.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/OFhiFB9ZGJ7eMzHwD-DGfi.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=474&q=75&w=800&s=f8ec6afe49a5aac2929f294abc5e9bd7",
-      "source": "HLTV",
-      "category": "Обновления",
-      "link": "https://www.hltv.org/news/46220/live-updates-from-pgl-major-singapore-quarter-finals",
-      "published": "2026-12-10T08:30:00+00:00"
     },
     {
       "title": "On the ground at PGL Major Singapore playoffs",
