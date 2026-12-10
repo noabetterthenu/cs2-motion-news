@@ -1,11 +1,22 @@
 {
-  "updated_at": "2026-12-10T11:27:22.572706+00:00",
+  "updated_at": "2026-12-10T13:00:06.530952+00:00",
   "articles": [
     {
+      "title": "BLAST relocates Rio de Janeiro Open to Malta",
+      "title_ru": "BLAST переносит Rio de Janeiro Open на Мальту",
+      "summary": "The TO cited legislative and planning considerations as the reason to move the event to the Mediterranean island.",
+      "summary_ru": "В качестве причины переноса мероприятия на средиземноморский остров ТО назвала соображения, связанные с законодательством и планированием.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/mn7uaaCIjU2nindCDzcs5Y.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=474&q=75&w=800&s=cdec7059fc25077132503e2f514d886c",
+      "source": "HLTV",
+      "category": "Команды",
+      "link": "https://www.hltv.org/news/46222/blast-relocates-rio-de-janeiro-open-to-malta",
+      "published": "2026-12-10T11:35:00+00:00"
+    },
+    {
       "title": "G2 beat NIP to reach semi-finals in Singapore",
-      "title_ru": "",
+      "title_ru": "G2 обыграла NIP и вышла в полуфинал в Сингапуре",
       "summary": "The Samurai picked up a two-map win to reach their first Major semi-finals since Shanghai.",
-      "summary_ru": "",
+      "summary_ru": "Самураи одержали победу на двух картах и вышли в свой первый полуфинал мейджора со времен Шанхая.",
       "image": "https://img-cdn.hltv.org/gallerypicture/dvsLFz2x9rgaNXeVS2XEYG.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=0%2C0%2C4848%2C3232&w=800&s=e28507c95e8b4aa32412fb0f17bf436e",
       "source": "HLTV",
       "category": "Турниры",
@@ -649,17 +660,6 @@
       "category": "Трансферы",
       "link": "https://www.hltv.org/news/46166/pain-complete-roster-with-ksceratos-bold-prediction-gtw",
       "published": "2026-12-03T22:03:00+00:00"
-    },
-    {
-      "title": "nafany: \"When it was 2021 or 2022, making the Major was like a Happy New Year, but now it's like regular holidays\"",
-      "title_ru": "nafany: «Когда это было в 2021 или 2022 году, попадание на мейджор было похоже на Новый год, но теперь это как обычные праздники»",
-      "summary": "\"It feels different because I grew up, I'm watching the game with different eyes,\" the Russian IGL adds.",
-      "summary_ru": "«Ощущения другие, потому что я повзрослел и смотрю на игру другими глазами», — добавляет российский IGL.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/Wn5l4o4TLu-07OnMdCfi0S.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=472&q=75&rect=1163%2C194%2C4813%2C3202&w=800&s=09391d5dc786afc827b513bc611aa10a",
-      "source": "HLTV",
-      "category": "Турниры",
-      "link": "https://www.hltv.org/news/46159/nafany-when-it-was-2021-or-2022-making-the-major-was-like-a-happy-new-year-but-now-its-like-regular-holidays",
-      "published": "2026-12-03T20:55:00+00:00"
     }
   ]
 }
