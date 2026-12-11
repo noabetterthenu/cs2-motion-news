@@ -1,6 +1,50 @@
 {
-  "updated_at": "2026-12-11T02:45:55.624964+00:00",
+  "updated_at": "2026-12-11T18:52:47.770542+00:00",
   "articles": [
+    {
+      "title": "groove: \"I don't know of a single team objectively comparable to Vitality, so beating them is a special kind of reward\"",
+      "title_ru": "groove: «Я не знаю ни одной команды, которую можно было бы объективно сравнить с Vitality, поэтому победа над ними — это особая награда»",
+      "summary": "The Russian coach couldn't hide his pride after the victory.",
+      "summary_ru": "Российский тренер не смог скрыть свою гордость после победы.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/MADLfCDdsor3tKOKECZP-1.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=1817%2C239%2C4734%2C3156&w=800&s=c4a3fc006f25d05a7f9cb28ab76153e8",
+      "source": "HLTV",
+      "category": "Команды",
+      "link": "https://www.hltv.org/news/46228/groove-i-dont-know-of-a-single-team-objectively-comparable-to-vitality-so-beating-them-is-a-special-kind-of-reward",
+      "published": "2026-12-11T18:30:00+00:00"
+    },
+    {
+      "title": "mezii: \"The way we lost the last couple tournaments is not on the IGL or just one guy\"",
+      "title_ru": "mezii: «То, как мы проиграли последние несколько турниров, — это не вина IGL или какого-то одного игрока»",
+      "summary": "The Brit credited 1win for their play and changing up their game, which he says Vitality failed to adapt to.",
+      "summary_ru": "Британец отметил игру 1win и их способность менять тактику, к которой, по его словам, Vitality не смогли адаптироваться.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/Wi6RsmYvAa-76d2k7Eka1-.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=836%2C0%2C4436%2C2955&w=800&s=b0100355dbe78a7b0ceba96a3a1f038f",
+      "source": "HLTV",
+      "category": "Турниры",
+      "link": "https://www.hltv.org/news/46229/mezii-the-way-we-lost-the-last-couple-tournaments-is-not-on-the-igl-or-just-one-guy",
+      "published": "2026-12-11T17:04:00+00:00"
+    },
+    {
+      "title": "FURIA overcome Spirit to make Major semi-finals",
+      "title_ru": "FURIA обыграла Spirit и вышла в полуфинал мейджора",
+      "summary": "FURIA took full advantage of a 0.57-rated performance by donk on the final map.",
+      "summary_ru": "На последней карте FURIA в полной мере воспользовалась игрой donk с рейтингом 0,57.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/KhdIXla1OEFwBUo6UPN7OV.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=474&q=75&w=800&s=48cc950bf66e2b0b54b8099e31674cf4",
+      "source": "HLTV",
+      "category": "Турниры",
+      "link": "https://www.hltv.org/news/46231/furia-overcome-spirit-to-make-major-semi-finals",
+      "published": "2026-12-11T16:21:00+00:00"
+    },
+    {
+      "title": "Rio de Janeiro to host IEM Brazil 2027",
+      "title_ru": "Рио-де-Жанейро примет IEM Brazil 2027",
+      "summary": "The Farmasi Arena will once again open its doors for the playoffs.",
+      "summary_ru": "Арена Farmasi снова откроет свои двери для плей-офф.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/MURiOAoR9I2stxDhxxmMdZ.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=474&q=75&w=800&s=b06b709646a01e6aec155f1f001133fb",
+      "source": "HLTV",
+      "category": "Команды",
+      "link": "https://www.hltv.org/news/46230/rio-de-janeiro-to-host-iem-brazil-2027",
+      "published": "2026-12-11T15:04:00+00:00"
+    },
     {
       "title": "Short news: Week 47",
       "title_ru": "Короткие новости: неделя 47",
@@ -10,7 +54,18 @@
       "source": "HLTV",
       "category": "Команды",
       "link": "https://www.hltv.org/news/46117/short-news-week-47",
-      "published": "2026-12-10T21:06:00+00:00"
+      "published": "2026-12-11T14:44:00+00:00"
+    },
+    {
+      "title": "1win stun Vitality to reach Singapore Major semi-finals",
+      "title_ru": "1win ошеломили Vitality и вышли в полуфинал Singapore Major",
+      "summary": "The Russian team's impressive run continues as they claim another big scalp in Singapore.",
+      "summary_ru": "Впечатляющая серия российской команды продолжается, и она одерживает еще одну крупную победу в Сингапуре.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/qLKv8V2RVEaLELjCVKep-j.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&w=800&s=4590c952a23a9cf6c1fa1ac2b9a78407",
+      "source": "HLTV",
+      "category": "Турниры",
+      "link": "https://www.hltv.org/news/46227/1win-stun-vitality-to-reach-singapore-major-semi-finals",
+      "published": "2026-12-11T11:33:00+00:00"
     },
     {
       "title": "Aleksib: \"I feel happy for makazze, I know it's slightly personal and I think the NAVI Junior guys feel it as well\"",
@@ -22,6 +77,17 @@
       "category": "Команды",
       "link": "https://www.hltv.org/news/46226/aleksib-i-feel-happy-for-makazze-i-know-its-slightly-personal-and-i-think-the-navi-junior-guys-feel-it-as-well",
       "published": "2026-12-10T19:59:00+00:00"
+    },
+    {
+      "title": "On the ground at PGL Major Singapore playoffs",
+      "title_ru": "На месте событий: плей-офф PGL Major Singapore",
+      "summary": "Welcome to the home of our behind-the-scenes action for the playoffs in Singapore.",
+      "summary_ru": "Добро пожаловать в штаб-квартиру, где мы готовимся к плей-офф в Сингапуре.",
+      "image": "",
+      "source": "HLTV",
+      "category": "Турниры",
+      "link": "https://www.hltv.org/news/46219/on-the-ground-at-pgl-major-singapore-playoffs",
+      "published": "2026-12-10T18:59:00+00:00"
     },
     {
       "title": "NertZ: \"I think it's just easier for us because there is no pressure on us after a terrible season\"",
@@ -88,17 +154,6 @@
       "category": "Турниры",
       "link": "https://www.hltv.org/news/46221/g2-beat-nip-to-reach-semi-finals-in-singapore",
       "published": "2026-12-10T11:13:00+00:00"
-    },
-    {
-      "title": "On the ground at PGL Major Singapore playoffs",
-      "title_ru": "На месте событий: плей-офф PGL Major Singapore",
-      "summary": "Welcome to the home of our behind-the-scenes action for the playoffs in Singapore.",
-      "summary_ru": "Добро пожаловать в штаб-квартиру, где мы готовимся к плей-офф в Сингапуре.",
-      "image": "",
-      "source": "HLTV",
-      "category": "Турниры",
-      "link": "https://www.hltv.org/news/46219/on-the-ground-at-pgl-major-singapore-playoffs",
-      "published": "2026-12-10T08:09:00+00:00"
     },
     {
       "title": "dumau on missing playoffs: \"It was a very big deal personally; it's like the second step to be a Major champion. But I believe one day I will make it\"",
@@ -605,61 +660,6 @@
       "category": "Турниры",
       "link": "https://www.hltv.org/news/46179/falcons-vs-aurora-headlines-major-stage-3-day-4",
       "published": "2026-12-04T16:32:00+00:00"
-    },
-    {
-      "title": "FURIA cruise past 1win into Singapore playoffs",
-      "title_ru": "FURIA легко обыграла 1win и вышла в плей-офф турнира в Сингапуре",
-      "summary": "One of the favorites to claim the Major trophy underlined their credentials with a demolition of 1win.",
-      "summary_ru": "Один из фаворитов, претендующих на трофей мейджора, подтвердил свой статус, разгромив команду 1win.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/_RALiFPHrLQra_xgtDBUeh.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&w=800&s=12f980e9051e2d5a56dc63b2c423fb26",
-      "source": "HLTV",
-      "category": "Турниры",
-      "link": "https://www.hltv.org/news/46178/furia-cruise-past-1win-into-singapore-playoffs",
-      "published": "2026-12-04T15:59:00+00:00"
-    },
-    {
-      "title": "Aurora end 100 Thieves' run in Singapore",
-      "title_ru": "Aurora прерывает серию побед 100 Thieves в Сингапуре",
-      "summary": "The Thieves went down 0-2 after struggling on the CT side of their trusty Dust2 and are out of the tournament after 11 consecutive days of play.",
-      "summary_ru": "Команда Thieves проиграла со счетом 0–2 после напряженной борьбы за позицию контртеррористов на своей любимой карте Dust2 и выбыла из турнира после 11 дней непрерывной игры.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/WAG_SlbMmT-KUt90vtnw15.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&w=800&s=6f8cdf6a4e248b6b051734c9e84b51e8",
-      "source": "HLTV",
-      "category": "Команды",
-      "link": "https://www.hltv.org/news/46176/aurora-end-100-thieves-run-in-singapore",
-      "published": "2026-12-04T15:34:00+00:00"
-    },
-    {
-      "title": "FUT battle past Spirit into the Major playoffs",
-      "title_ru": "FUT обыграла Spirit и вышла в плей-офф мейджора",
-      "summary": "Incredible individual performances by xfl0ud and dem0n were paired with Krabeni's fantastic calling.",
-      "summary_ru": "Невероятная индивидуальная игра xfl0ud и dem0n сочеталась с фантастическими решениями Krabeni.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/8LM0WqE9-9Wp0h72gZKZXU.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=474&q=75&w=800&s=85e3a81d3fe0749e572d587efd07349e",
-      "source": "HLTV",
-      "category": "Турниры",
-      "link": "https://www.hltv.org/news/46174/fut-battle-past-spirit-into-the-major-playoffs",
-      "published": "2026-12-04T14:09:00+00:00"
-    },
-    {
-      "title": "BETBOOM come back from 1-9 on decider against Astralis to stay alive in Singapore",
-      "title_ru": "BETBOOM отыгрались со счета 1–9 в решающей игре против Astralis, чтобы остаться в борьбе в Сингапуре",
-      "summary": "Astralis' run with a stand-in ends with a winless Stage 3 record.",
-      "summary_ru": "Выступление Astralis с заменой заканчивается серией поражений на этапе 3.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/5i-JKKrZliAOh50LLkNPkB.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=778%2C322%2C4801%2C3201&w=800&s=a3fe723c9271e88fca8ed0097c7fe405",
-      "source": "HLTV",
-      "category": "Команды",
-      "link": "https://www.hltv.org/news/46172/betboom-come-back-from-1-9-on-decider-against-astralis-to-stay-alive-in-singapore",
-      "published": "2026-12-04T12:58:00+00:00"
-    },
-    {
-      "title": "Vitality clinch barnburner against NAVI to make it to 2-1 pool",
-      "title_ru": "Vitality одержала яркую победу над NAVI и вышла в группу 2–1",
-      "summary": "NAVI are facing elimination after falling at the final hurdle against Vitality.",
-      "summary_ru": "NAVI грозит вылет после поражения на последнем этапе от Vitality.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/eNDIhDghthu8BtC-28KSvB.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&w=800&s=71165873e56e8da084c5ae251ad07d50",
-      "source": "HLTV",
-      "category": "Команды",
-      "link": "https://www.hltv.org/news/46171/vitality-clinch-barnburner-against-navi-to-make-it-to-2-1-pool",
-      "published": "2026-12-04T10:57:00+00:00"
     }
   ]
 }
