@@ -1,6 +1,39 @@
 {
-  "updated_at": "2026-12-11T18:52:47.770542+00:00",
+  "updated_at": "2026-12-12T09:59:00.417834+00:00",
   "articles": [
+    {
+      "title": "Live updates from PGL Major Singapore semi-finals",
+      "title_ru": "Оперативные новости с полуфиналов PGL Major Singapore",
+      "summary": "The Singapore Indoor Stadium will open its doors to the remaining four teams at the Major.",
+      "summary_ru": "Крытый стадион Сингапура откроет свои двери для оставшихся четырех команд, участвующих в мейджоре.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/OFhiFB9ZGJ7eMzHwD-DGfi.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=474&q=75&w=800&s=f8ec6afe49a5aac2929f294abc5e9bd7",
+      "source": "HLTV",
+      "category": "Обновления",
+      "link": "https://www.hltv.org/news/46234/live-updates-from-pgl-major-singapore-semi-finals",
+      "published": "2026-12-12T08:37:00+00:00"
+    },
+    {
+      "title": "YEKINDAR: \"I feel like today everybody was nervous on the server\"",
+      "title_ru": "YEKINDAR: «Мне кажется, сегодня на сервере все нервничали»",
+      "summary": "FURIA came out on top against Spirit in an exhausting three-map series. \"After five days break, coming in and playing quarter-finals of the Major against such a strong opponent is definitely challenging,\" the Latvian added.",
+      "summary_ru": "FURIA одержала верх над Spirit в изнурительной серии из трех карт. «После пятидневного перерыва выйти на игру четвертьфинала мейджора против такого сильного соперника — это, конечно, непросто», — добавил латвиец.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/dClLzvsHhyx1lW_TxrbRe3.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=474&q=75&w=800&s=ecc1e56a3d0f9cc86558602bd665375b",
+      "source": "HLTV",
+      "category": "Команды",
+      "link": "https://www.hltv.org/news/46233/yekindar-i-feel-like-today-everybody-was-nervous-on-the-server",
+      "published": "2026-12-11T20:37:00+00:00"
+    },
+    {
+      "title": "magixx: \"It's a difficult period of time; we are just not playing well enough\"",
+      "title_ru": "magixx: «Это сложный период; мы просто недостаточно хорошо играем»",
+      "summary": "Spirit's in-game leader spoke about what went wrong in the loss that ended his team's run at the Major.",
+      "summary_ru": "Игровой лидер Spirit рассказал о том, что пошло не так в матче, который завершил выступление его команды на мейджоре.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/cexuPY7bcFIGMw_Zi3O2Zx.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=474&q=75&w=800&s=f37b13a14ec4c8a4b2267b2841b5681d",
+      "source": "HLTV",
+      "category": "Команды",
+      "link": "https://www.hltv.org/news/46232/magixx-its-a-difficult-period-of-time-we-are-just-not-playing-well-enough",
+      "published": "2026-12-11T19:30:00+00:00"
+    },
     {
       "title": "groove: \"I don't know of a single team objectively comparable to Vitality, so beating them is a special kind of reward\"",
       "title_ru": "groove: «Я не знаю ни одной команды, которую можно было бы объективно сравнить с Vitality, поэтому победа над ними — это особая награда»",
@@ -10,6 +43,17 @@
       "source": "HLTV",
       "category": "Команды",
       "link": "https://www.hltv.org/news/46228/groove-i-dont-know-of-a-single-team-objectively-comparable-to-vitality-so-beating-them-is-a-special-kind-of-reward",
+      "published": "2026-12-11T18:30:00+00:00"
+    },
+    {
+      "title": "groove: \"I don't know of a single team objectively comparable to Vitality, so beating them is really a special kind of reward\"",
+      "title_ru": "groove: «Я не знаю ни одной команды, которую можно было бы объективно сравнить с Vitality, поэтому победа над ними — это действительно особая награда».",
+      "summary": "The Russian coach couldn't hide his pride after the victory.",
+      "summary_ru": "Российский тренер не смог скрыть свою гордость после победы.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/MADLfCDdsor3tKOKECZP-1.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=1817%2C239%2C4734%2C3156&w=800&s=c4a3fc006f25d05a7f9cb28ab76153e8",
+      "source": "HLTV",
+      "category": "Команды",
+      "link": "https://www.hltv.org/news/46228/groove-i-dont-know-of-a-single-team-objectively-comparable-to-vitality-so-beating-them-is-really-a-special-kind-of-reward",
       "published": "2026-12-11T18:30:00+00:00"
     },
     {
@@ -616,50 +660,6 @@
       "category": "Турниры",
       "link": "https://www.hltv.org/news/46175/dem0n-last-major-we-were-missing-the-balls-in-important-games-now-we-could-show-our-balls",
       "published": "2026-12-04T19:45:00+00:00"
-    },
-    {
-      "title": "Krimbo: \"There's definitely some exhaustion, but this tournament is the dream of every CS player\"",
-      "title_ru": "Krimbo: «Конечно, мы устали, но этот турнир — мечта каждого игрока в CS»",
-      "summary": "While NIP are tired after a Major that began in Stage 1, Krimbo says adrenaline is keeping them going.",
-      "summary_ru": "Хотя игроки NIP устали после мейджора, который начался на первом этапе, Кримбо говорит, что их поддерживает адреналин.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/qB5cv_2QBnV2cgDyVTS-6s.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=474&q=75&w=800&s=121236d75783de86a4ed9cbe04d4161f",
-      "source": "HLTV",
-      "category": "Турниры",
-      "link": "https://www.hltv.org/news/46170/krimbo-theres-definitely-some-exhaustion-but-this-tournament-is-the-dream-of-every-cs-player",
-      "published": "2026-12-04T19:03:00+00:00"
-    },
-    {
-      "title": "gla1ve: \"There's no doubt that everyone on this team wants more than Stage 3\"",
-      "title_ru": "gla1ve: «Нет никаких сомнений в том, что каждый в этой команде хочет большего, чем 3-й этап»",
-      "summary": "The Danish coach is satisfied with 100T's showing in Singapore but insists the team wants more in 2027.",
-      "summary_ru": "Датский тренер доволен выступлением 100T в Сингапуре, но настаивает на том, что команда хочет большего в 2027 году.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/sFUA-8F3-W6ac6lhVPhFeW.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=417%2C16%2C3220%2C2147&w=800&s=44e643ac2f0a2388e7912a3dc17f1334",
-      "source": "HLTV",
-      "category": "Команды",
-      "link": "https://www.hltv.org/news/46177/gla1ve-theres-no-doubt-that-everyone-on-this-team-wants-more-than-stage-3",
-      "published": "2026-12-04T17:30:00+00:00"
-    },
-    {
-      "title": "Staehr on his future: \"I have made a decision; people have to wait and see\"",
-      "title_ru": "Стаэр о своем будущем: «Я принял решение; людям придется подождать и посмотреть»",
-      "summary": "The Danish rifler remained tight-lipped on his future.",
-      "summary_ru": "Датский райфлер хранил молчание о своем будущем.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/R1qRRF4UvIbwB0slXW3jab.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=472&q=75&rect=2088%2C56%2C3564%2C2370&w=800&s=d496d57c2a73a9dfbee0e379f4ff8205",
-      "source": "HLTV",
-      "category": "Команды",
-      "link": "https://www.hltv.org/news/46173/staehr-on-his-future-i-have-made-a-decision-people-have-to-wait-and-see",
-      "published": "2026-12-04T16:51:00+00:00"
-    },
-    {
-      "title": "Falcons vs Aurora headlines Major Stage 3 day 4",
-      "title_ru": "Falcons против Aurora — главные события 4-го дня 3-го этапа Major",
-      "summary": "The reigning Major champions face a tough battle for survival in Singapore.",
-      "summary_ru": "Действующим чемпионам Major предстоит тяжелая борьба за выживание в Сингапуре.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/QsO0FFccR_5i29M_DfOpvj.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&w=800&s=0ac420e56c5ed44ee276155b7cfc56cb",
-      "source": "HLTV",
-      "category": "Турниры",
-      "link": "https://www.hltv.org/news/46179/falcons-vs-aurora-headlines-major-stage-3-day-4",
-      "published": "2026-12-04T16:32:00+00:00"
     }
   ]
 }
