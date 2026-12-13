@@ -1,6 +1,83 @@
 {
-  "updated_at": "2026-12-12T09:59:00.417834+00:00",
+  "updated_at": "2026-12-13T01:51:03.383628+00:00",
   "articles": [
+    {
+      "title": "Short news: Week 47",
+      "title_ru": "Короткие новости: неделя 47",
+      "summary": "Catch up with more Counter-Strike news in bite-sized pieces.",
+      "summary_ru": "Узнавайте больше новостей о Counter-Strike в коротких сводках.",
+      "image": "",
+      "source": "HLTV",
+      "category": "Команды",
+      "link": "https://www.hltv.org/news/46117/short-news-week-47",
+      "published": "2026-12-12T19:30:00+00:00"
+    },
+    {
+      "title": "On the ground at PGL Major Singapore playoffs",
+      "title_ru": "На месте событий: плей-офф PGL Major Singapore",
+      "summary": "Welcome to the home of our behind-the-scenes action for the playoffs in Singapore.",
+      "summary_ru": "Добро пожаловать в штаб-квартиру, где мы готовимся к плей-офф в Сингапуре.",
+      "image": "",
+      "source": "HLTV",
+      "category": "Турниры",
+      "link": "https://www.hltv.org/news/46219/on-the-ground-at-pgl-major-singapore-playoffs",
+      "published": "2026-12-12T18:00:00+00:00"
+    },
+    {
+      "title": "sidde on FURIA's season: \"We need this cherry on top with the Major\"",
+      "title_ru": "sidde о сезоне FURIA: «Нам нужна эта вишенка на торте — победа на мейджоре»",
+      "summary": "FURIA's coach says that the team is expecting a tough test against NAVI on Sunday.",
+      "summary_ru": "Тренер FURIA говорит, что в воскресенье команду ждет непростое испытание в матче с NAVI.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/ioFDZ8D480DHWUPA1oCCtk.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=686%2C106%2C2844%2C1894&w=800&s=867d538250450fbaee22e28bb2fafca4",
+      "source": "HLTV",
+      "category": "Турниры",
+      "link": "https://www.hltv.org/news/46239/sidde-on-furias-season-we-need-this-cherry-on-top-with-the-major",
+      "published": "2026-12-12T17:00:00+00:00"
+    },
+    {
+      "title": "sAw on Major success: \"I don't think you should judge the team by one tournament\"",
+      "title_ru": "sAw о победе на мейджоре: «Не думаю, что стоит судить о команде по одному турниру»",
+      "summary": "The Finnish tactician was honest in his assesment of G2's season.",
+      "summary_ru": "Финский тактик честно оценил сезон G2.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/UhYIZK8TYqAUS04YKLrCNZ.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=472&q=75&rect=1027%2C385%2C4789%2C3184&w=800&s=d5e8c4a49f1e39514215a36db435653f",
+      "source": "HLTV",
+      "category": "Турниры",
+      "link": "https://www.hltv.org/news/46236/saw-on-major-success-i-dont-think-you-should-judge-the-team-by-one-tournament",
+      "published": "2026-12-12T16:00:00+00:00"
+    },
+    {
+      "title": "B1ad3: \"It's always good to have this bracket. And we all know that finals are a different battlefield\"",
+      "title_ru": "B1ad3: «Всегда приятно попасть в эту сетку. И мы все знаем, что финал — это совсем другое поле боя».",
+      "summary": "NAVI's skipper is looking forward to seeing his team play their first best-of-five Major final.",
+      "summary_ru": "Капитан NAVI с нетерпением ждет, когда его команда сыграет свой первый финал мейджора в формате best-of-five.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/6-47FMnFndzjW5i-Zb4VVy.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=492%2C70%2C2563%2C1709&w=800&s=3e22a4db1a7a34bb240bb3a7ea15782d",
+      "source": "HLTV",
+      "category": "Турниры",
+      "link": "https://www.hltv.org/news/46237/b1ad3-its-always-good-to-have-this-bracket-and-we-all-know-that-finals-are-a-different-battlefield",
+      "published": "2026-12-12T14:40:00+00:00"
+    },
+    {
+      "title": "FURIA reach second consecutive Major final with 2-0 victory over 1win",
+      "title_ru": "FURIA выходит во второй подряд финал мейджора, победив 1win со счетом 2:0",
+      "summary": "The Brazilian-majority squad will play NAVI for the championship on Sunday.",
+      "summary_ru": "Команда, в которой большинство игроков — бразильцы, в воскресенье сыграет с NAVI за чемпионский титул.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/9cAlvpLaoe-jYERYFumN0a.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=0%2C0%2C2362%2C1574&w=800&s=3732d20a958f97eceb00ce498e0d1fd6",
+      "source": "HLTV",
+      "category": "Турниры",
+      "link": "https://www.hltv.org/news/46238/furia-reach-second-consecutive-major-final-with-2-0-victory-over-1win",
+      "published": "2026-12-12T14:29:00+00:00"
+    },
+    {
+      "title": "NAVI beat G2 to reach Singapore Major final",
+      "title_ru": "NAVI обыграли G2 и вышли в финал Singapore Major",
+      "summary": "NAVI are one win away from claiming the organization's third Major title.",
+      "summary_ru": "NAVI отделяет всего одна победа от третьего титула мейджора в истории организации.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/b1wclhb2CNCUvtcfh0f-oG.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=0%2C0%2C3532%2C2353&w=800&s=ee6e2f7ded7cd83d64bc10492af0e3d2",
+      "source": "HLTV",
+      "category": "Турниры",
+      "link": "https://www.hltv.org/news/46235/navi-beat-g2-to-reach-singapore-major-final",
+      "published": "2026-12-12T11:14:00+00:00"
+    },
     {
       "title": "Live updates from PGL Major Singapore semi-finals",
       "title_ru": "Оперативные новости с полуфиналов PGL Major Singapore",
@@ -10,6 +87,17 @@
       "source": "HLTV",
       "category": "Обновления",
       "link": "https://www.hltv.org/news/46234/live-updates-from-pgl-major-singapore-semi-finals",
+      "published": "2026-12-12T08:37:00+00:00"
+    },
+    {
+      "title": "The PGL Major Singapore semi-finals as they happened",
+      "title_ru": "Полуфиналы PGL Major Singapore: как это было",
+      "summary": "The Singapore Indoor Stadium will open its doors to the remaining four teams at the Major.",
+      "summary_ru": "Крытый стадион Сингапура откроет свои двери для оставшихся четырех команд, участвующих в мейджоре.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/OFhiFB9ZGJ7eMzHwD-DGfi.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=474&q=75&w=800&s=f8ec6afe49a5aac2929f294abc5e9bd7",
+      "source": "HLTV",
+      "category": "Турниры",
+      "link": "https://www.hltv.org/news/46234/the-pgl-major-singapore-semi-finals-as-they-happened",
       "published": "2026-12-12T08:37:00+00:00"
     },
     {
@@ -90,17 +178,6 @@
       "published": "2026-12-11T15:04:00+00:00"
     },
     {
-      "title": "Short news: Week 47",
-      "title_ru": "Короткие новости: неделя 47",
-      "summary": "Catch up with more Counter-Strike news in bite-sized pieces.",
-      "summary_ru": "Узнавайте больше новостей о Counter-Strike в коротких сводках.",
-      "image": "",
-      "source": "HLTV",
-      "category": "Команды",
-      "link": "https://www.hltv.org/news/46117/short-news-week-47",
-      "published": "2026-12-11T14:44:00+00:00"
-    },
-    {
       "title": "1win stun Vitality to reach Singapore Major semi-finals",
       "title_ru": "1win ошеломили Vitality и вышли в полуфинал Singapore Major",
       "summary": "The Russian team's impressive run continues as they claim another big scalp in Singapore.",
@@ -121,17 +198,6 @@
       "category": "Команды",
       "link": "https://www.hltv.org/news/46226/aleksib-i-feel-happy-for-makazze-i-know-its-slightly-personal-and-i-think-the-navi-junior-guys-feel-it-as-well",
       "published": "2026-12-10T19:59:00+00:00"
-    },
-    {
-      "title": "On the ground at PGL Major Singapore playoffs",
-      "title_ru": "На месте событий: плей-офф PGL Major Singapore",
-      "summary": "Welcome to the home of our behind-the-scenes action for the playoffs in Singapore.",
-      "summary_ru": "Добро пожаловать в штаб-квартиру, где мы готовимся к плей-офф в Сингапуре.",
-      "image": "",
-      "source": "HLTV",
-      "category": "Турниры",
-      "link": "https://www.hltv.org/news/46219/on-the-ground-at-pgl-major-singapore-playoffs",
-      "published": "2026-12-10T18:59:00+00:00"
     },
     {
       "title": "NertZ: \"I think it's just easier for us because there is no pressure on us after a terrible season\"",
@@ -594,72 +660,6 @@
       "category": "Турниры",
       "link": "https://www.hltv.org/news/46187/g2-inch-past-spirit-into-singapore-playoffs",
       "published": "2026-12-05T14:04:00+00:00"
-    },
-    {
-      "title": "1win recover from map one drubbing against MOUZ to secure Singapore playoffs",
-      "title_ru": "1win оправилась от разгрома на первой карте в матче с MOUZ и обеспечила себе место в плей-офф в Сингапуре",
-      "summary": "A nail-biting finish to the Dust2 decider sees 1win complete an impressive run to the playoffs.",
-      "summary_ru": "Напряженная концовка решающей карты Dust2 завершилась впечатляющим проходом 1win в плей-офф.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/319hY6wLpP-9OM8zpHPtNK.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=474&q=75&w=800&s=be824a4365763e38f04e992dd9a20497",
-      "source": "HLTV",
-      "category": "Турниры",
-      "link": "https://www.hltv.org/news/46185/1win-recover-from-map-one-drubbing-against-mouz-to-secure-singapore-playoffs",
-      "published": "2026-12-05T11:14:00+00:00"
-    },
-    {
-      "title": "NAVI end BETBOOM's Singapore Major run",
-      "title_ru": "NAVI остановили победную серию BetBoom на Singapore Major",
-      "summary": "NAVI swept the overtime on Ancient after letting a 9-3 lead slip.",
-      "summary_ru": "NAVI выиграли овертайм на карте Ancient, упустив преимущество в счете 9:3.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/w-tNDoZsaEAtQLiMgLCDNi.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=474&q=75&w=800&s=7f3285a673b7d925ee1a2dd8532d25bd",
-      "source": "HLTV",
-      "category": "Турниры",
-      "link": "https://www.hltv.org/news/46184/navi-end-betbooms-singapore-major-run",
-      "published": "2026-12-05T10:47:00+00:00"
-    },
-    {
-      "title": "Legacy eliminate Nemiga to keep their Major hopes alive",
-      "title_ru": "Legacy выбивает Nemiga из турнира, сохраняя надежду на выход в мейджор",
-      "summary": "The Brazilian side move to the 2-2 pool after surviving a late scare on Ancient.",
-      "summary_ru": "Бразильская команда переходит в группу 2–2 после того, как едва не проиграла на карте Ancient.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/9Kv5W0hSY6I_A56Mj6kCpZ.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&w=800&s=b3d04feda44ca5b14eb45bf074ad5140",
-      "source": "HLTV",
-      "category": "Турниры",
-      "link": "https://www.hltv.org/news/46182/legacy-eliminate-nemiga-to-keep-their-major-hopes-alive",
-      "published": "2026-12-05T08:18:00+00:00"
-    },
-    {
-      "title": "Vitality secure playoffs after dominating NIP",
-      "title_ru": "Vitality обеспечила себе место в плей-офф, одержав победу над NIP",
-      "summary": "ZywOo ends Stage 3 with a 1.53 rating over 10 maps after a superb Nuke finish to Vitality's Swiss group campaign.",
-      "summary_ru": "ZywOo завершает 3-й этап с рейтингом 1,53 после 10 карт и великолепного финала на Nuke в швейцарской группе Vitality.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/HDNcnIJkcKMpr_twPH59Fc.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=0%2C0%2C5892%2C3928&w=800&s=06e978ba22475e6124008ba0a4f7cf30",
-      "source": "HLTV",
-      "category": "Турниры",
-      "link": "https://www.hltv.org/news/46181/vitality-secure-playoffs-after-dominating-nip",
-      "published": "2026-12-05T07:51:00+00:00"
-    },
-    {
-      "title": "molodoy on FalleN's U-turn: \"He told us on the first day of the Major; everybody was shocked\"",
-      "title_ru": "molodoy о развороте FalleN: «Он сказал нам об этом в первый день мейджора; все были шокированы»",
-      "summary": "The Kazakhstani AWPer said \"nobody knew\" that 'The Professor' would postpone retirement.",
-      "summary_ru": "Казахстанский AWP-игрок сказал, что «никто не знал», что «Профессор» отложит уход на пенсию.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/RUtKesacLkezbzdxRgEh_h.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&w=800&s=851dd68e87ad4496d6423c8d97ebb7b0",
-      "source": "HLTV",
-      "category": "Турниры",
-      "link": "https://www.hltv.org/news/46180/molodoy-on-fallens-u-turn-he-told-us-on-the-first-day-of-the-major-everybody-was-shocked",
-      "published": "2026-12-04T21:08:00+00:00"
-    },
-    {
-      "title": "dem0n: \"Last [Major] we were missing the balls in important games; now we could show our balls\"",
-      "title_ru": "dem0n: «На последнем [Major] нам не хватало смелости в важных матчах; теперь мы можем показать свою смелость»",
-      "summary": "dem0n is proud of how his team has improved in the short time since Cologne.",
-      "summary_ru": "dem0n гордится тем, как его команда улучшила свои результаты за короткое время, прошедшее после Кёльна.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/I2aknssUaL6A8Ap8UfT-k6.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=663%2C514%2C4528%2C3016&w=800&s=bdff825efc0978426b8a5e39eefc68d3",
-      "source": "HLTV",
-      "category": "Турниры",
-      "link": "https://www.hltv.org/news/46175/dem0n-last-major-we-were-missing-the-balls-in-important-games-now-we-could-show-our-balls",
-      "published": "2026-12-04T19:45:00+00:00"
     }
   ]
 }
