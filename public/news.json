@@ -1,6 +1,83 @@
 {
-  "updated_at": "2026-12-14T05:48:02.912952+00:00",
+  "updated_at": "2026-12-15T17:40:02.795819+00:00",
   "articles": [
+    {
+      "title": "Short news: Week 48",
+      "title_ru": "Короткие новости: неделя 48",
+      "summary": "Catch up with more Counter-Strike news in bite-sized pieces.",
+      "summary_ru": "Узнавайте больше новостей о Counter-Strike в коротких сводках.",
+      "image": "",
+      "source": "HLTV",
+      "category": "Команды",
+      "link": "https://www.hltv.org/news/46254/short-news-week-48",
+      "published": "2026-12-15T17:19:00+00:00"
+    },
+    {
+      "title": "Sources: b1t, w0nderful and makazze commit future to NAVI",
+      "title_ru": "Источники: b1t, w0nderful и makazze связывают свое будущее с NAVI",
+      "summary": "The trio penned new contracts with the Ukrainian organization earlier this year.",
+      "summary_ru": "В начале этого года это трио подписало новые контракты с украинской организацией.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/gK9rNs_v-EQh_mXj5IknfS.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=474&q=75&w=800&s=ed9117e3269bc79454a75ee85d1a2e56",
+      "source": "HLTV",
+      "category": "Команды",
+      "link": "https://www.hltv.org/news/46261/sources-b1t-w0nderful-and-makazze-commit-future-to-navi",
+      "published": "2026-12-15T14:56:00+00:00"
+    },
+    {
+      "title": "1win and BASED Esports to run six $100,000 Private Club events in 2027",
+      "title_ru": "1win и BASED Esports проведут шесть турниров Private Club с призовым фондом 100 000 $ в 2027 году",
+      "summary": "The tier-two LAN circuit continues after running two events in 2026.",
+      "summary_ru": "LAN-турниры второго уровня продолжатся после проведения двух мероприятий в 2026 году.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/nhn6Sl12ri6B1hsIsL_0wk.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&w=800&s=c31b8b52f12d556c31a23f08bed35aa8",
+      "source": "HLTV",
+      "category": "Команды",
+      "link": "https://www.hltv.org/news/46260/1win-and-based-esports-to-run-six-100000-private-club-events-in-2027",
+      "published": "2026-12-15T12:18:00+00:00"
+    },
+    {
+      "title": "New player comparison page goes live",
+      "title_ru": "Запуск новой страницы сравнения игроков",
+      "summary": "The compare page has received an overhaul in line with the new advanced tab on player profiles.",
+      "summary_ru": "Страница сравнения была обновлена в соответствии с новой вкладкой «Дополнительно» в профилях игроков.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/F5op3f_diCy5b-PB-R07h6.jpg?auto=compress&ixlib=java-2.1.0&q=75&w=800&s=b93ba545a012041b93f6eef4120ac99a",
+      "source": "HLTV",
+      "category": "Команды",
+      "link": "https://www.hltv.org/news/46257/new-player-comparison-page-goes-live",
+      "published": "2026-12-15T11:41:00+00:00"
+    },
+    {
+      "title": "Sources: Astralis close in on Dawy and Anlelele",
+      "title_ru": "Источники: Astralis близки к подписанию Dawy и Anlelele",
+      "summary": "The Danish organization will undergo two changes amid Staehr's imminent departure.",
+      "summary_ru": "В связи с предстоящим уходом Стеэра в датской организации произойдут два изменения.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/zPXtGb-aTecod_cxL3OFlM.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=474&q=75&w=800&s=923a88275a644fbc20986100684b0c16",
+      "source": "HLTV",
+      "category": "Команды",
+      "link": "https://www.hltv.org/news/46256/sources-astralis-close-in-on-dawy-and-anlelele",
+      "published": "2026-12-14T20:50:00+00:00"
+    },
+    {
+      "title": "Sources: Luminosity in advanced talks with REZ",
+      "title_ru": "Источники: Luminosity ведет активные переговоры с REZ",
+      "summary": "The Swedish rifler looks set to leave GamerLegion after almost two years.",
+      "summary_ru": "Шведский райфлер, похоже, покинет GamerLegion почти через два года после присоединения к команде.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/6xdD-Z92IJCahJa6WepbXJ.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&w=800&s=3ec6f7520eef96774b8489716adcb043",
+      "source": "HLTV",
+      "category": "Команды",
+      "link": "https://www.hltv.org/news/46255/sources-luminosity-in-advanced-talks-with-rez",
+      "published": "2026-12-14T17:30:00+00:00"
+    },
+    {
+      "title": "fnatic comes under new ownership",
+      "title_ru": "Fnatic переходит в новые руки",
+      "summary": "A group including fnatic founder Sam Mathews has acquired the brand.",
+      "summary_ru": "Группа, в которую входит основатель Fnatic Сэм Мэтьюз, приобрела бренд.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/DDvTUuy8bJaGj78EAZPgWW.jpg?auto=compress&ixlib=java-2.1.0&q=75&w=800&s=060acfd733dc06968a79e45850558313",
+      "source": "HLTV",
+      "category": "Команды",
+      "link": "https://www.hltv.org/news/46253/fnatic-comes-under-new-ownership",
+      "published": "2026-12-14T13:23:00+00:00"
+    },
     {
       "title": "On the ground at PGL Major Singapore playoffs",
       "title_ru": "На месте событий: плей-офф PGL Major Singapore",
@@ -583,83 +660,6 @@
       "category": "Команды",
       "link": "https://www.hltv.org/news/46202/sycrone-on-mouzs-season-i-give-it-a-75-10",
       "published": "2026-12-07T12:00:00+00:00"
-    },
-    {
-      "title": "On the ground at PGL Major Singapore Stage 3",
-      "title_ru": "На месте событий PGL Major Singapore, этап 3",
-      "summary": "Welcome to the home of our behind the scenes action for Stage 3.",
-      "summary_ru": "Добро пожаловать в раздел, посвященный нашей закулисной деятельности на 3-м этапе.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/plzeKII_Iyy7_8XW3ulTWc.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=0%2C1%2C8192%2C5461&w=800&s=894cafb0d669a4affc7f40de161e291b",
-      "source": "HLTV",
-      "category": "Турниры",
-      "link": "https://www.hltv.org/news/46135/on-the-ground-at-pgl-major-singapore-stage-3",
-      "published": "2026-12-07T09:51:00+00:00"
-    },
-    {
-      "title": "Perfect World announce November 2028 event",
-      "title_ru": "Perfect World анонсирует мероприятие в ноябре 2028 года",
-      "summary": "The Chinese TO has chosen a pre-Major slot for two years' time.",
-      "summary_ru": "Китайский организатор турниров выбрал слот для проведения турнира перед мейджором на два года.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/HXKI0TIOFZefys4YiYh5xO.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&w=800&s=760ff4adf7368f8895eee277d97ec5e7",
-      "source": "HLTV",
-      "category": "Команды",
-      "link": "https://www.hltv.org/news/46203/perfect-world-announce-november-2028-event",
-      "published": "2026-12-07T09:45:00+00:00"
-    },
-    {
-      "title": "PGL Singapore announced for October 2027",
-      "title_ru": "PGL Singapore анонсирован на октябрь 2027 года",
-      "summary": "After hosting the Major there, PGL will return to the Lion City.",
-      "summary_ru": "После проведения там мейджора PGL вернется в Город льва.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/Bi5G7VzhL9kiitQKlyZvFh.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&w=800&s=4e22e8bd432e2ea6e69e3d5b25e164be",
-      "source": "HLTV",
-      "category": "Команды",
-      "link": "https://www.hltv.org/news/46204/pgl-singapore-announced-for-october-2027",
-      "published": "2026-12-07T09:35:00+00:00"
-    },
-    {
-      "title": "b1t: \"I'm glad that we managed to show good CS, we weren't over this long journey and we understood that our potential was much higher\"",
-      "title_ru": "b1t: «Я рад, что нам удалось показать хорошую игру в CS. Мы еще не прошли этот долгий путь и понимали, что наш потенциал намного выше».",
-      "summary": "The Ukrainian rifler is happy NAVI is starting to show some promise heading into the playoffs.",
-      "summary_ru": "Украинский райфлер рад, что NAVI начинают подавать надежды перед плей-оффом.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/Ks4O9S-w1VQeFkeePw9jAJ.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=524%2C0%2C6424%2C4279&w=800&s=56e0a0f1ca676a983a3ae0aabbec6533",
-      "source": "HLTV",
-      "category": "Команды",
-      "link": "https://www.hltv.org/news/46197/b1t-im-glad-that-we-managed-to-show-good-cs-we-werent-over-this-long-journey-and-we-understood-that-our-potential-was-much-higher",
-      "published": "2026-12-06T18:30:00+00:00"
-    },
-    {
-      "title": "Europe gains extra Stage 3 invite for Buenos Aires",
-      "title_ru": "Европа получает дополнительное приглашение на 3-й этап в Буэнос-Айресе",
-      "summary": "NIP's triple-overtime victory over Legacy on the decider of their 2-2 match is a costly one for the Americas region.",
-      "summary_ru": "Победа NIP над Legacy в третьем овертайме решающей игры матча со счетом 2–2 дорого обошлась региону Северной и Южной Америки.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/Kmf2kTfhw5nmwXYP_NLnxt.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=474&q=75&w=800&s=908fc367e3adc0ffbe36cd3b00ab1e18",
-      "source": "HLTV",
-      "category": "Команды",
-      "link": "https://www.hltv.org/news/46201/europe-gains-extra-stage-3-invite-for-buenos-aires",
-      "published": "2026-12-06T17:53:00+00:00"
-    },
-    {
-      "title": "Media: kyousuke to be benched by Falcons",
-      "title_ru": "СМИ: Кёсукэ будет сидеть на скамейке запасных у «Соколов»",
-      "summary": "Falcons' young opener is reportedly set to follow karrigan out the door in 2027.",
-      "summary_ru": "По сообщениям, молодой игрок Falcons, играющий на позиции открывающего, также покинет команду в 2027 году вслед за karrigan.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/5C8YLvaNGU2tEex5MeJhEE.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=472&q=75&rect=367%2C0%2C4016%2C2671&w=800&s=fcec472b21df46e763a62293f3764ed4",
-      "source": "HLTV",
-      "category": "Трансферы",
-      "link": "https://www.hltv.org/news/46199/media-kyousuke-to-be-benched-by-falcons",
-      "published": "2026-12-06T16:40:00+00:00"
-    },
-    {
-      "title": "Media: Legacy and NAVI target insani",
-      "title_ru": "Медиа: Legacy и NAVI нацелены на Insani",
-      "summary": "The Brazilian's contract with MIBR is set to expire.",
-      "summary_ru": "Срок действия контракта бразильца с MIBR подходит к концу.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/GEIRkBcrLowMcvK5riC_w7.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&w=800&s=cca5ec0819d762f1f2e40bd1ada7df22",
-      "source": "HLTV",
-      "category": "Команды",
-      "link": "https://www.hltv.org/news/46200/media-legacy-and-navi-target-insani",
-      "published": "2026-12-06T16:24:00+00:00"
     }
   ]
 }
