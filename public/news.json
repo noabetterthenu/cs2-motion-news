@@ -1,6 +1,28 @@
 {
-  "updated_at": "2026-12-17T06:53:54.018371+00:00",
+  "updated_at": "2026-12-17T13:53:51.877299+00:00",
   "articles": [
+    {
+      "title": "Sources: FOKUS open to offers for players",
+      "title_ru": "Источники: FOKUS открыт для предложений по игрокам",
+      "summary": "Uncertainty surrounds the German organization's team going into 2027.",
+      "summary_ru": "Существует неопределенность в отношении состава команды немецкой организации на 2027 год.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/7uYcMkP5WNPXSr3fpcG8h7.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=474&q=75&w=800&s=12011560ae3a86ecc3bc897ff12a2f52",
+      "source": "HLTV",
+      "category": "Команды",
+      "link": "https://www.hltv.org/news/46273/sources-fokus-open-to-offers-for-players",
+      "published": "2026-12-17T12:58:00+00:00"
+    },
+    {
+      "title": "The EVPs and All-Stars of PGL Major Singapore 2026",
+      "title_ru": "Самые ценные игроки и звезды турнира PGL Major Singapore 2026",
+      "summary": "KSCERATO takes top spot in the final EVP list of the year.",
+      "summary_ru": "KSCERATO занимает первое место в итоговом списке EVP года.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/9cAlvpLaoe-jYERYFumN0a.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=711%2C196%2C1051%2C700&w=800&s=3359ef53c8f938f058a9e36d89438bbf",
+      "source": "HLTV",
+      "category": "Турниры",
+      "link": "https://www.hltv.org/news/46252/the-evps-and-all-stars-of-pgl-major-singapore-2026",
+      "published": "2026-12-17T11:04:00+00:00"
+    },
     {
       "title": "fl0m bumps prize pool to $50,000 for 2027 Mythical LAN",
       "title_ru": "fl0m увеличивает призовой фонд Mythical LAN 2027 до 50 000 $",
@@ -638,28 +660,6 @@
       "category": "Команды",
       "link": "https://www.hltv.org/news/46215/relog-to-run-back-to-back-32-team-150k-lans-in-belgrade-ahead-of-buenos-aires-invites",
       "published": "2026-12-09T11:09:00+00:00"
-    },
-    {
-      "title": "HEROIC among teams to attend DraculaN S8",
-      "title_ru": "HEROIC среди команд, которые примут участие в DraculaN S8",
-      "summary": "Three top 30 teams will head to Bucharest for one more LAN before Christmas.",
-      "summary_ru": "Три команды из топ-30 отправятся в Бухарест на еще один LAN-турнир перед Рождеством.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/FDHB3eLaG9UoCgdUmvVHPG.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&w=800&s=9c3210177233daed67bc8046980c5efa",
-      "source": "HLTV",
-      "category": "Команды",
-      "link": "https://www.hltv.org/news/46214/heroic-among-teams-to-attend-draculan-s8",
-      "published": "2026-12-09T10:54:00+00:00"
-    },
-    {
-      "title": "ESL Pro League S25 moved to Stockholm",
-      "title_ru": "ESL Pro League S25 перенесена в Стокгольм",
-      "summary": "Geopolitical concerns in Saudi Arabia have caused Pro League to relocate.",
-      "summary_ru": "Геополитические проблемы в Саудовской Аравии привели к переносу Про-лиги.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/kDb-Vdx1jgXSHto7-zKsLJ.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=474&q=75&w=800&s=c1083cb76c01f0fd0bf71f33ec4dd465",
-      "source": "HLTV",
-      "category": "Команды",
-      "link": "https://www.hltv.org/news/46213/esl-pro-league-s25-moved-to-stockholm",
-      "published": "2026-12-09T10:41:00+00:00"
     }
   ]
 }
