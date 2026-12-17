@@ -1,12 +1,45 @@
 {
-  "updated_at": "2026-12-16T19:02:03.686947+00:00",
+  "updated_at": "2026-12-17T06:53:54.018371+00:00",
   "articles": [
+    {
+      "title": "fl0m bumps prize pool to $50,000 for 2027 Mythical LAN",
+      "title_ru": "fl0m увеличивает призовой фонд Mythical LAN 2027 до 50 000 $",
+      "summary": "The North American streamer has revealed more details about his next LAN event.",
+      "summary_ru": "Североамериканский стример раскрыл больше подробностей о своем следующем LAN-турнире.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/34kX0clFiiDIegf24WzbyL.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&w=800&s=cffd0f47187def054db22c3c37dda431",
+      "source": "HLTV",
+      "category": "Команды",
+      "link": "https://www.hltv.org/news/46271/fl0m-bumps-prize-pool-to-50000-for-2027-mythical-lan",
+      "published": "2026-12-16T20:56:00+00:00"
+    },
+    {
+      "title": "Short news: Week 48",
+      "title_ru": "Короткие новости: неделя 48",
+      "summary": "Catch up with more Counter-Strike news in bite-sized pieces.",
+      "summary_ru": "Узнавайте больше новостей о Counter-Strike в коротких сводках.",
+      "image": "",
+      "source": "HLTV",
+      "category": "Команды",
+      "link": "https://www.hltv.org/news/46254/short-news-week-48",
+      "published": "2026-12-16T20:19:00+00:00"
+    },
+    {
+      "title": "HLTV Prospects ranking: December 2026",
+      "title_ru": "Рейтинг HLTV Prospects: декабрь 2026 г.",
+      "summary": "tired73 breaks into the top 20 after his first games against high-ranked opposition.",
+      "summary_ru": "tired73 попадает в топ-20 после своих первых игр против высокорейтинговых соперников.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/tH586-5ng7IIS1QyDouWeW.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=472&q=75&rect=945%2C224%2C3897%2C2592&w=800&s=cab14649157c97616be09aad566c9995",
+      "source": "HLTV",
+      "category": "Команды",
+      "link": "https://www.hltv.org/news/46250/hltv-prospects-ranking-december-2026",
+      "published": "2026-12-16T19:30:00+00:00"
+    },
     {
       "title": "Streamer of the Year 2026 - Community Voting",
       "title_ru": "Стример года — 2026: голосование сообщества",
       "summary": "Welcome to the HLTV Awards 2026 Community voting.",
       "summary_ru": "Добро пожаловать на голосование сообщества HLTV Awards 2026.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/YjuRJDGJfq3jDFHRoJRwMW.jpg?auto=compress&ixlib=java-2.1.0&q=75&s=48071feaead097fd00b515c521b10f43",
+      "image": "https://img-cdn.hltv.org/gallerypicture/-D4bI3xgQ4SdQ_wqIG13Qw.png?auto=compress&ixlib=java-2.1.0&q=75&w=800&s=7523fc89097537026b0e241a792d1bec",
       "source": "HLTV",
       "category": "Команды",
       "link": "https://www.hltv.org/news/46268/streamer-of-the-year-2026-community-voting",
@@ -55,17 +88,6 @@
       "category": "Команды",
       "link": "https://www.hltv.org/news/46264/skin-of-the-year-2026-community-voting",
       "published": "2026-12-16T19:00:00+00:00"
-    },
-    {
-      "title": "Short news: Week 48",
-      "title_ru": "Короткие новости: неделя 48",
-      "summary": "Catch up with more Counter-Strike news in bite-sized pieces.",
-      "summary_ru": "Узнавайте больше новостей о Counter-Strike в коротких сводках.",
-      "image": "",
-      "source": "HLTV",
-      "category": "Команды",
-      "link": "https://www.hltv.org/news/46254/short-news-week-48",
-      "published": "2026-12-16T17:07:00+00:00"
     },
     {
       "title": "HLTV Conference returns during Awards weekend tackling the CS economy and match-fixing",
@@ -638,28 +660,6 @@
       "category": "Команды",
       "link": "https://www.hltv.org/news/46213/esl-pro-league-s25-moved-to-stockholm",
       "published": "2026-12-09T10:41:00+00:00"
-    },
-    {
-      "title": "Media: Alliance to bench roster",
-      "title_ru": "СМИ: Alliance отправляет игрока в запас",
-      "summary": "A report indicates that the loss of a key sponsor will spell the end of Alliance's CS team.",
-      "summary_ru": "Согласно одному из отчетов, потеря ключевого спонсора будет означать конец команды Alliance по CS.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/Q9o82jmZGmPcRuoFP5lGM_.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=472&q=75&rect=4537%2C351%2C1867%2C1241&w=800&s=11c4b729b34465adb086d6699ef23271",
-      "source": "HLTV",
-      "category": "Трансферы",
-      "link": "https://www.hltv.org/news/46211/media-alliance-to-bench-roster",
-      "published": "2026-12-09T09:13:00+00:00"
-    },
-    {
-      "title": "FUT players are on 3/4 of lineups for Singapore Playoffs Fantasy",
-      "title_ru": "Игроки FUT составляют 3/4 составов в фэнтези-лиге плей-офф в Сингапуре",
-      "summary": "dem0n is the most popular player in Playoffs Fantasy.",
-      "summary_ru": "dem0n — самый популярный игрок в фэнтези-лиге плей-офф.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/wIYOaVESV91Mip4cC_y-Vw.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=474&q=75&w=800&s=fc3d4b45bb68449548d8c906301f9468",
-      "source": "HLTV",
-      "category": "Турниры",
-      "link": "https://www.hltv.org/news/46210/fut-players-are-on-3-4-of-lineups-for-singapore-playoffs-fantasy",
-      "published": "2026-12-09T08:58:00+00:00"
     }
   ]
 }
