@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-18T01:51:46.113829+00:00",
+  "updated_at": "2026-12-18T07:31:25.961652+00:00",
   "articles": [
+    {
+      "title": "BLAST to run 2028 Major in Las Vegas",
+      "title_ru": "BLAST проведет мейджор 2028 года в Лас-Вегасе",
+      "summary": "BLAST is aiming to host \"the largest esports event in North American history\".",
+      "summary_ru": "BLAST стремится провести «крупнейшее киберспортивное мероприятие в истории Северной Америки».",
+      "image": "https://img-cdn.hltv.org/gallerypicture/9Abi8PbRI1SDPtN5Ky5CK0.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=0%2C0%2C5965%2C3976&w=800&s=e885c02586deb92b36427900a0b34bba",
+      "source": "HLTV",
+      "category": "Турниры",
+      "link": "https://www.hltv.org/news/46272/blast-to-run-2028-major-in-las-vegas",
+      "published": "2026-12-18T03:43:00+00:00"
+    },
     {
       "title": "GamerLegion bid farewell to Snax",
       "title_ru": "GamerLegion попрощалась со Snax",
@@ -649,17 +660,6 @@
       "category": "Команды",
       "link": "https://www.hltv.org/news/46218/inner-circle-reinstate-jr-as-head-coach",
       "published": "2026-12-09T18:34:00+00:00"
-    },
-    {
-      "title": "zonic interview: Singapore Major results, double change, IGL NiKo, and 2027 goals",
-      "title_ru": "Интервью с zonic: результаты мейджора в Сингапуре, двойная замена, NiKo в роли IGL и цели на 2027 год",
-      "summary": "The Danish coach has shed some light on the end-of-the-season roster changes.",
-      "summary_ru": "Датский тренер пролил свет на изменения в составе в конце сезона.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/RVitrzjv5x1T6OBcRgGg6K.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=472&q=75&rect=1796%2C38%2C4129%2C2746&w=800&s=cea588764cf38edf881d2e796152d597",
-      "source": "HLTV",
-      "category": "Турниры",
-      "link": "https://www.hltv.org/news/46216/zonic-interview-singapore-major-results-double-change-igl-niko-and-2027-goals",
-      "published": "2026-12-09T18:00:00+00:00"
     }
   ]
 }
