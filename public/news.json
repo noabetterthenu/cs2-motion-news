@@ -1,6 +1,50 @@
 {
-  "updated_at": "2026-12-17T13:53:51.877299+00:00",
+  "updated_at": "2026-12-18T01:51:46.113829+00:00",
   "articles": [
+    {
+      "title": "GamerLegion bid farewell to Snax",
+      "title_ru": "GamerLegion попрощалась со Snax",
+      "summary": "The Pole departs the team after two months on the bench.",
+      "summary_ru": "Поляк покидает команду после двух месяцев на скамейке запасных.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/HxSTD0fmV1cDdfJOAXgGPu.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=542%2C0%2C5039%2C3359&w=800&s=459ab784c1dd4e990584e8a2b4d6e471",
+      "source": "HLTV",
+      "category": "Команды",
+      "link": "https://www.hltv.org/news/46275/gamerlegion-bid-farewell-to-snax",
+      "published": "2026-12-17T18:50:00+00:00"
+    },
+    {
+      "title": "Rostermania tracker: Winter 2026",
+      "title_ru": "Отслеживание изменений в составах: зима 2026 года",
+      "summary": "Find all of the transfers and reports from the winter player break in one place.",
+      "summary_ru": "Все трансферы и отчеты о зимнем перерыве в одном месте.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/zJJJQPa9nJn6sOyW0S-kNE.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=474&q=75&w=800&s=e98a2d313828f9c5168db247188831ab",
+      "source": "HLTV",
+      "category": "Трансферы",
+      "link": "https://www.hltv.org/news/46270/rostermania-tracker-winter-2026",
+      "published": "2026-12-17T17:51:00+00:00"
+    },
+    {
+      "title": "ksloks' stand-in stint with Legacy concludes",
+      "title_ru": "Завершилось временное участие ksloks в команде Legacy",
+      "summary": "The Brazilian youngster's time with Legacy is over as the team continues to look for a permanent fifth.",
+      "summary_ru": "Время бразильского юноши в Legacy закончилось, и команда продолжает поиски постоянного пятого игрока.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/QXfdETZWeA9BmupbfRU76k.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&w=800&s=12c4bf75a19d36e43e38e840a8476f00",
+      "source": "HLTV",
+      "category": "Команды",
+      "link": "https://www.hltv.org/news/46274/ksloks-stand-in-stint-with-legacy-concludes",
+      "published": "2026-12-17T16:23:00+00:00"
+    },
+    {
+      "title": "Short news: Week 48",
+      "title_ru": "Короткие новости: неделя 48",
+      "summary": "Catch up with more Counter-Strike news in bite-sized pieces.",
+      "summary_ru": "Узнавайте больше новостей о Counter-Strike в коротких сводках.",
+      "image": "",
+      "source": "HLTV",
+      "category": "Команды",
+      "link": "https://www.hltv.org/news/46254/short-news-week-48",
+      "published": "2026-12-17T14:19:00+00:00"
+    },
     {
       "title": "Sources: FOKUS open to offers for players",
       "title_ru": "Источники: FOKUS открыт для предложений по игрокам",
@@ -33,17 +77,6 @@
       "category": "Команды",
       "link": "https://www.hltv.org/news/46271/fl0m-bumps-prize-pool-to-50000-for-2027-mythical-lan",
       "published": "2026-12-16T20:56:00+00:00"
-    },
-    {
-      "title": "Short news: Week 48",
-      "title_ru": "Короткие новости: неделя 48",
-      "summary": "Catch up with more Counter-Strike news in bite-sized pieces.",
-      "summary_ru": "Узнавайте больше новостей о Counter-Strike в коротких сводках.",
-      "image": "",
-      "source": "HLTV",
-      "category": "Команды",
-      "link": "https://www.hltv.org/news/46254/short-news-week-48",
-      "published": "2026-12-16T20:19:00+00:00"
     },
     {
       "title": "HLTV Prospects ranking: December 2026",
@@ -627,39 +660,6 @@
       "category": "Турниры",
       "link": "https://www.hltv.org/news/46216/zonic-interview-singapore-major-results-double-change-igl-niko-and-2027-goals",
       "published": "2026-12-09T18:00:00+00:00"
-    },
-    {
-      "title": "Official: Falcons bench karrigan and kyousuke",
-      "title_ru": "Официально: Falcons отправляют karrigan и kyousuke в запас",
-      "summary": "After an underwhelming season, Falcons are hitting the reset button.",
-      "summary_ru": "После неудачного сезона «Фэлконс» решили начать всё с чистого листа.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/rJJQjG5SOFHiVPTbpHM5a4.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=474&q=75&w=800&s=c1690d865cfc140f062eb02803e605e5",
-      "source": "HLTV",
-      "category": "Трансферы",
-      "link": "https://www.hltv.org/news/46209/official-falcons-bench-karrigan-and-kyousuke",
-      "published": "2026-12-09T17:01:00+00:00"
-    },
-    {
-      "title": "Alliance bench roster*",
-      "title_ru": "Список игроков на скамейке альянса*",
-      "summary": "The organization say that they \"remain committed\" to CS2, and intend to retain its core.",
-      "summary_ru": "Организация заявляет, что «остается приверженной» CS2 и намерена сохранить свой основной состав.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/Q9o82jmZGmPcRuoFP5lGM_.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=472&q=75&rect=4537%2C351%2C1867%2C1241&w=800&s=11c4b729b34465adb086d6699ef23271",
-      "source": "HLTV",
-      "category": "Трансферы",
-      "link": "https://www.hltv.org/news/46211/alliance-bench-roster",
-      "published": "2026-12-09T14:50:00+00:00"
-    },
-    {
-      "title": "Relog to run back-to-back 32-team $150k LANs in Belgrade ahead of Buenos Aires invites",
-      "title_ru": "Relog проведет два подряд LAN-турнира с участием 32 команд и призовым фондом $150 тыс. в Белграде перед приглашениями в Буэнос-Айрес",
-      "summary": "1xBet VRS DAST and VRS DAST_2 will give out $300,003 from March 31 to April 5, 2027.",
-      "summary_ru": "1xBet VRS DAST и VRS DAST_2 раздадут 300 003 $ с 31 марта по 5 апреля 2027 года.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/r0Bj5ACr2sYOg57-Q2_CLS.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=0%2C0%2C6058%2C4038&w=800&s=76ec7b4166e9eaa9cc2ba48465342fef",
-      "source": "HLTV",
-      "category": "Команды",
-      "link": "https://www.hltv.org/news/46215/relog-to-run-back-to-back-32-team-150k-lans-in-belgrade-ahead-of-buenos-aires-invites",
-      "published": "2026-12-09T11:09:00+00:00"
     }
   ]
 }
