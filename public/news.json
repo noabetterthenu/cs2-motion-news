@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-19T07:13:23.763959+00:00",
+  "updated_at": "2026-12-19T13:27:03.657774+00:00",
   "articles": [
+    {
+      "title": "HLTV Awards 2026 panel: Who votes and how it works",
+      "title_ru": "Жюри HLTV Awards 2026: кто голосует и как это работает",
+      "summary": "Thirty-five experts have been assembled to decide on seven awards.",
+      "summary_ru": "Для определения семи победителей было собрано тридцать пять экспертов.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/cKK1LPfJjAqo1mXyHU6O3J.png?auto=compress&ixlib=java-2.1.0&q=75&rect=283%2C0%2C1619%2C1080&w=800&s=4df680d5c7e22cb06f827cb854dc2283",
+      "source": "HLTV",
+      "category": "Команды",
+      "link": "https://www.hltv.org/news/46258/hltv-awards-2026-panel-who-votes-and-how-it-works",
+      "published": "2026-12-19T11:02:00+00:00"
+    },
     {
       "title": "Media: Wildcard bench team amid contract renegotiation",
       "title_ru": "СМИ: Команда Wildcard на скамейке запасных на фоне пересмотра контрактов",
@@ -649,17 +660,6 @@
       "category": "Команды",
       "link": "https://www.hltv.org/news/46230/rio-de-janeiro-to-host-iem-brazil-2027",
       "published": "2026-12-11T15:04:00+00:00"
-    },
-    {
-      "title": "1win stun Vitality to reach Singapore Major semi-finals",
-      "title_ru": "1win ошеломили Vitality и вышли в полуфинал Singapore Major",
-      "summary": "The Russian team's impressive run continues as they claim another big scalp in Singapore.",
-      "summary_ru": "Впечатляющая серия российской команды продолжается, и она одерживает еще одну крупную победу в Сингапуре.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/qLKv8V2RVEaLELjCVKep-j.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&w=800&s=4590c952a23a9cf6c1fa1ac2b9a78407",
-      "source": "HLTV",
-      "category": "Турниры",
-      "link": "https://www.hltv.org/news/46227/1win-stun-vitality-to-reach-singapore-major-semi-finals",
-      "published": "2026-12-11T11:33:00+00:00"
     }
   ]
 }
