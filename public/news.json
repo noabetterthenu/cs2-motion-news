@@ -1,6 +1,50 @@
 {
-  "updated_at": "2026-12-19T17:45:51.951088+00:00",
+  "updated_at": "2026-12-19T20:42:43.597481+00:00",
   "articles": [
+    {
+      "title": "HLTV Awards: 2026 panel vote nominees revealed",
+      "title_ru": "HLTV Awards: объявлены номинанты, за которых будет голосовать жюри в 2026 году",
+      "summary": "2026's nominees for Opener, Closer, IGL, AWPer, Support, Coach and Highlight of the Year have been announced.",
+      "summary_ru": "Объявлены номинанты 2026 года в категориях «Опенер», «Клозер», «ИГЛ», «АВПшер», «Саппорт», «Тренер» и «Лучший момент года».",
+      "image": "https://img-cdn.hltv.org/gallerypicture/yXdou3gRk5k27Nj3LFtN8X.png?auto=compress&ixlib=java-2.1.0&q=75&rect=150%2C0%2C1620%2C1080&w=800&s=f05def2404c136e241141c69ddf5ab0f",
+      "source": "HLTV",
+      "category": "Команды",
+      "link": "https://www.hltv.org/news/46285/hltv-awards-2026-panel-vote-nominees-revealed",
+      "published": "2026-12-19T18:30:00+00:00"
+    },
+    {
+      "title": "Short news: Week 48",
+      "title_ru": "Короткие новости: неделя 48",
+      "summary": "Catch up with more Counter-Strike news in bite-sized pieces.",
+      "summary_ru": "Узнавайте больше новостей о Counter-Strike в коротких сводках.",
+      "image": "",
+      "source": "HLTV",
+      "category": "Команды",
+      "link": "https://www.hltv.org/news/46254/short-news-week-48",
+      "published": "2026-12-19T18:08:00+00:00"
+    },
+    {
+      "title": "DENDELE set to bench maxxkor",
+      "title_ru": "DENDELE для скамейки maxxkor",
+      "summary": "The Brazilian team is in the market for a new AWPer.",
+      "summary_ru": "Бразильская команда ищет нового снайпера.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/6eBUNgs07MQtxMNHfse-Io.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=461%2C639%2C4796%2C3197&w=800&s=76cc57ff7fd6e977e94ee4ebe2b01ebc",
+      "source": "HLTV",
+      "category": "Трансферы",
+      "link": "https://www.hltv.org/news/46287/dendele-set-to-bench-maxxkor",
+      "published": "2026-12-19T17:53:00+00:00"
+    },
+    {
+      "title": "Media: MIBR target Nikodeon",
+      "title_ru": "СМИ: MIBR присматриваются к Nikodeon",
+      "summary": "The Brazilian organization has identified a potential replacement for insani.",
+      "summary_ru": "Бразильская организация определила потенциальную замену для insani.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/AyCg1OT6_FsLfvxLAcJdSs.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=540&q=75&w=800&s=e2931cbb333ec3e13b69058c520be257",
+      "source": "HLTV",
+      "category": "Команды",
+      "link": "https://www.hltv.org/news/46286/media-mibr-target-nikodeon",
+      "published": "2026-12-19T17:37:00+00:00"
+    },
     {
       "title": "HLTV Awards 2026 panel: Who votes and how it works",
       "title_ru": "Жюри HLTV Awards 2026: кто голосует и как это работает",
@@ -55,17 +99,6 @@
       "category": "Команды",
       "link": "https://www.hltv.org/news/46217/why-falcons-failed-to-recapture-the-cologne-magic-in-singapore",
       "published": "2026-12-18T19:00:00+00:00"
-    },
-    {
-      "title": "Short news: Week 48",
-      "title_ru": "Короткие новости: неделя 48",
-      "summary": "Catch up with more Counter-Strike news in bite-sized pieces.",
-      "summary_ru": "Узнавайте больше новостей о Counter-Strike в коротких сводках.",
-      "image": "",
-      "source": "HLTV",
-      "category": "Команды",
-      "link": "https://www.hltv.org/news/46254/short-news-week-48",
-      "published": "2026-12-18T18:26:00+00:00"
     },
     {
       "title": "Lekr0 retires and transitions to coaching",
@@ -627,39 +660,6 @@
       "category": "Команды",
       "link": "https://www.hltv.org/news/46228/groove-i-dont-know-of-a-single-team-objectively-comparable-to-vitality-so-beating-them-is-really-a-special-kind-of-reward",
       "published": "2026-12-11T18:30:00+00:00"
-    },
-    {
-      "title": "mezii: \"The way we lost the last couple tournaments is not on the IGL or just one guy\"",
-      "title_ru": "mezii: «То, как мы проиграли последние несколько турниров, — это не вина IGL или какого-то одного игрока»",
-      "summary": "The Brit credited 1win for their play and changing up their game, which he says Vitality failed to adapt to.",
-      "summary_ru": "Британец отметил игру 1win и их способность менять тактику, к которой, по его словам, Vitality не смогли адаптироваться.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/Wi6RsmYvAa-76d2k7Eka1-.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=836%2C0%2C4436%2C2955&w=800&s=b0100355dbe78a7b0ceba96a3a1f038f",
-      "source": "HLTV",
-      "category": "Турниры",
-      "link": "https://www.hltv.org/news/46229/mezii-the-way-we-lost-the-last-couple-tournaments-is-not-on-the-igl-or-just-one-guy",
-      "published": "2026-12-11T17:04:00+00:00"
-    },
-    {
-      "title": "FURIA overcome Spirit to make Major semi-finals",
-      "title_ru": "FURIA обыграла Spirit и вышла в полуфинал мейджора",
-      "summary": "FURIA took full advantage of a 0.57-rated performance by donk on the final map.",
-      "summary_ru": "На последней карте FURIA в полной мере воспользовалась игрой donk с рейтингом 0,57.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/KhdIXla1OEFwBUo6UPN7OV.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=474&q=75&w=800&s=48cc950bf66e2b0b54b8099e31674cf4",
-      "source": "HLTV",
-      "category": "Турниры",
-      "link": "https://www.hltv.org/news/46231/furia-overcome-spirit-to-make-major-semi-finals",
-      "published": "2026-12-11T16:21:00+00:00"
-    },
-    {
-      "title": "Rio de Janeiro to host IEM Brazil 2027",
-      "title_ru": "Рио-де-Жанейро примет IEM Brazil 2027",
-      "summary": "The Farmasi Arena will once again open its doors for the playoffs.",
-      "summary_ru": "Арена Farmasi снова откроет свои двери для плей-офф.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/MURiOAoR9I2stxDhxxmMdZ.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=474&q=75&w=800&s=b06b709646a01e6aec155f1f001133fb",
-      "source": "HLTV",
-      "category": "Команды",
-      "link": "https://www.hltv.org/news/46230/rio-de-janeiro-to-host-iem-brazil-2027",
-      "published": "2026-12-11T15:04:00+00:00"
     }
   ]
 }
