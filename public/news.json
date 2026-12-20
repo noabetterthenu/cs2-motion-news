@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-19T23:38:56.254048+00:00",
+  "updated_at": "2026-12-20T08:52:34.081193+00:00",
   "articles": [
+    {
+      "title": "Zero's road from local LANs in Guangdong to the big stage",
+      "title_ru": "Путь Zero от местных LAN-турниров в Гуандуне до большой сцены",
+      "summary": "The former HLTV Prospect looks back on his route to TYLOO and a first year that put his game to the test against stronger opposition.",
+      "summary_ru": "Бывший участник программы HLTV Prospect вспоминает свой путь в TYLOO и первый год, когда его игра была проверена в матчах с более сильными соперниками.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/MEJDidGKhe96YyEjedOjHf.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&w=800&s=7f0e73ab67abae2937b43cd15b48fb4e",
+      "source": "HLTV",
+      "category": "Команды",
+      "link": "https://www.hltv.org/news/45991/zeros-road-from-local-lans-in-guangdong-to-the-big-stage",
+      "published": "2026-12-19T23:45:00+00:00"
+    },
     {
       "title": "HLTV Awards: 2026 panel vote nominees revealed",
       "title_ru": "HLTV Awards: объявлены номинанты, за которых будет голосовать жюри в 2026 году",
@@ -648,17 +659,6 @@
       "source": "HLTV",
       "category": "Команды",
       "link": "https://www.hltv.org/news/46228/groove-i-dont-know-of-a-single-team-objectively-comparable-to-vitality-so-beating-them-is-a-special-kind-of-reward",
-      "published": "2026-12-11T18:30:00+00:00"
-    },
-    {
-      "title": "groove: \"I don't know of a single team objectively comparable to Vitality, so beating them is really a special kind of reward\"",
-      "title_ru": "groove: «Я не знаю ни одной команды, которую можно было бы объективно сравнить с Vitality, поэтому победа над ними — это действительно особая награда».",
-      "summary": "The Russian coach couldn't hide his pride after the victory.",
-      "summary_ru": "Российский тренер не смог скрыть свою гордость после победы.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/MADLfCDdsor3tKOKECZP-1.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=1817%2C239%2C4734%2C3156&w=800&s=c4a3fc006f25d05a7f9cb28ab76153e8",
-      "source": "HLTV",
-      "category": "Команды",
-      "link": "https://www.hltv.org/news/46228/groove-i-dont-know-of-a-single-team-objectively-comparable-to-vitality-so-beating-them-is-really-a-special-kind-of-reward",
       "published": "2026-12-11T18:30:00+00:00"
     }
   ]
