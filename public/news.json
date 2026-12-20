@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-20T19:02:52.341676+00:00",
+  "updated_at": "2026-12-20T22:37:07.294920+00:00",
   "articles": [
+    {
+      "title": "FISSURE Playground 5 to take place in China; four 2029 events unveiled",
+      "title_ru": "FISSURE Playground 5 пройдет в Китае; анонсированы четыре мероприятия на 2029 год",
+      "summary": "The tournament organizer has also changed the dates for one of its 2028 events.",
+      "summary_ru": "Организатор турнира также изменил даты одного из своих мероприятий 2028 года.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/TjUC5UFKIDHebhY3WsEKpn.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=0%2C0%2C5926%2C3950&w=800&s=afdb3b3497e762eecfbec921448679b5",
+      "source": "HLTV",
+      "category": "Команды",
+      "link": "https://www.hltv.org/news/46292/fissure-playground-5-to-take-place-in-china-four-2029-events-unveiled",
+      "published": "2026-12-20T20:26:00+00:00"
+    },
     {
       "title": "Short news: Week 48",
       "title_ru": "Короткие новости: неделя 48",
@@ -649,17 +660,6 @@
       "category": "Турниры",
       "link": "https://www.hltv.org/news/46235/navi-beat-g2-to-reach-singapore-major-final",
       "published": "2026-12-12T11:14:00+00:00"
-    },
-    {
-      "title": "Live updates from PGL Major Singapore semi-finals",
-      "title_ru": "Оперативные новости с полуфиналов PGL Major Singapore",
-      "summary": "The Singapore Indoor Stadium will open its doors to the remaining four teams at the Major.",
-      "summary_ru": "Крытый стадион Сингапура откроет свои двери для оставшихся четырех команд, участвующих в мейджоре.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/OFhiFB9ZGJ7eMzHwD-DGfi.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=474&q=75&w=800&s=f8ec6afe49a5aac2929f294abc5e9bd7",
-      "source": "HLTV",
-      "category": "Обновления",
-      "link": "https://www.hltv.org/news/46234/live-updates-from-pgl-major-singapore-semi-finals",
-      "published": "2026-12-12T08:37:00+00:00"
     }
   ]
 }
