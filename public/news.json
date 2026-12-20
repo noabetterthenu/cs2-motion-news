@@ -1,6 +1,39 @@
 {
-  "updated_at": "2026-12-20T08:52:34.081193+00:00",
+  "updated_at": "2026-12-20T14:58:04.774398+00:00",
   "articles": [
+    {
+      "title": "BC.Game dominate TYLOO to win ZOWIE eXTREMESLAND Asia Open",
+      "title_ru": "BC.Game одержала победу над TYLOO и выиграла ZOWIE eXTREMESLAND Asia Open",
+      "summary": "s1mple and company end their year with a LAN trophy.",
+      "summary_ru": "s1mple и компания завершают год с трофеем LAN-турнира.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/ZJRovG62qwVy25VgGtUwol.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=472&q=75&rect=1013%2C0%2C5838%2C3884&w=800&s=c65d583eebd7774cdfd5db3bf2b144f4",
+      "source": "HLTV",
+      "category": "Команды",
+      "link": "https://www.hltv.org/news/46290/bcgame-dominate-tyloo-to-win-zowie-extremesland-asia-open",
+      "published": "2026-12-20T12:05:00+00:00"
+    },
+    {
+      "title": "Sashi announce Anlelele sale",
+      "title_ru": "Sashi объявляет о распродаже Anlelele",
+      "summary": "The Vietnamese rifler leaves Sashi ahead of his reported move to Astralis.",
+      "summary_ru": "Вьетнамский райфлер покидает Sashi перед своим предполагаемым переходом в Astralis.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/zeRQN__WyJsvIE3rKtnWNy.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=472&q=75&rect=770%2C372%2C5868%2C3903&w=800&s=bf5c2e55a251b9456d6eaa634ba60383",
+      "source": "HLTV",
+      "category": "Команды",
+      "link": "https://www.hltv.org/news/46289/sashi-announce-anlelele-sale",
+      "published": "2026-12-20T11:28:00+00:00"
+    },
+    {
+      "title": "Short news: Week 48",
+      "title_ru": "Короткие новости: неделя 48",
+      "summary": "Catch up with more Counter-Strike news in bite-sized pieces.",
+      "summary_ru": "Узнавайте больше новостей о Counter-Strike в коротких сводках.",
+      "image": "",
+      "source": "HLTV",
+      "category": "Команды",
+      "link": "https://www.hltv.org/news/46254/short-news-week-48",
+      "published": "2026-12-20T11:03:00+00:00"
+    },
     {
       "title": "Zero's road from local LANs in Guangdong to the big stage",
       "title_ru": "Путь Zero от местных LAN-турниров в Гуандуне до большой сцены",
@@ -22,17 +55,6 @@
       "category": "Команды",
       "link": "https://www.hltv.org/news/46285/hltv-awards-2026-panel-vote-nominees-revealed",
       "published": "2026-12-19T18:30:00+00:00"
-    },
-    {
-      "title": "Short news: Week 48",
-      "title_ru": "Короткие новости: неделя 48",
-      "summary": "Catch up with more Counter-Strike news in bite-sized pieces.",
-      "summary_ru": "Узнавайте больше новостей о Counter-Strike в коротких сводках.",
-      "image": "",
-      "source": "HLTV",
-      "category": "Команды",
-      "link": "https://www.hltv.org/news/46254/short-news-week-48",
-      "published": "2026-12-19T18:08:00+00:00"
     },
     {
       "title": "DENDELE set to bench maxxkor",
@@ -638,28 +660,6 @@
       "category": "Команды",
       "link": "https://www.hltv.org/news/46233/yekindar-i-feel-like-today-everybody-was-nervous-on-the-server",
       "published": "2026-12-11T20:37:00+00:00"
-    },
-    {
-      "title": "magixx: \"It's a difficult period of time; we are just not playing well enough\"",
-      "title_ru": "magixx: «Это сложный период; мы просто недостаточно хорошо играем»",
-      "summary": "Spirit's in-game leader spoke about what went wrong in the loss that ended his team's run at the Major.",
-      "summary_ru": "Игровой лидер Spirit рассказал о том, что пошло не так в матче, который завершил выступление его команды на мейджоре.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/cexuPY7bcFIGMw_Zi3O2Zx.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=474&q=75&w=800&s=f37b13a14ec4c8a4b2267b2841b5681d",
-      "source": "HLTV",
-      "category": "Команды",
-      "link": "https://www.hltv.org/news/46232/magixx-its-a-difficult-period-of-time-we-are-just-not-playing-well-enough",
-      "published": "2026-12-11T19:30:00+00:00"
-    },
-    {
-      "title": "groove: \"I don't know of a single team objectively comparable to Vitality, so beating them is a special kind of reward\"",
-      "title_ru": "groove: «Я не знаю ни одной команды, которую можно было бы объективно сравнить с Vitality, поэтому победа над ними — это особая награда»",
-      "summary": "The Russian coach couldn't hide his pride after the victory.",
-      "summary_ru": "Российский тренер не смог скрыть свою гордость после победы.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/MADLfCDdsor3tKOKECZP-1.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=1817%2C239%2C4734%2C3156&w=800&s=c4a3fc006f25d05a7f9cb28ab76153e8",
-      "source": "HLTV",
-      "category": "Команды",
-      "link": "https://www.hltv.org/news/46228/groove-i-dont-know-of-a-single-team-objectively-comparable-to-vitality-so-beating-them-is-a-special-kind-of-reward",
-      "published": "2026-12-11T18:30:00+00:00"
     }
   ]
 }
