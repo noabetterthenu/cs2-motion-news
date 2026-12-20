@@ -1,6 +1,39 @@
 {
-  "updated_at": "2026-12-20T14:58:04.774398+00:00",
+  "updated_at": "2026-12-20T19:02:52.341676+00:00",
   "articles": [
+    {
+      "title": "Short news: Week 48",
+      "title_ru": "Короткие новости: неделя 48",
+      "summary": "Catch up with more Counter-Strike news in bite-sized pieces.",
+      "summary_ru": "Узнавайте больше новостей о Counter-Strike в коротких сводках.",
+      "image": "",
+      "source": "HLTV",
+      "category": "Команды",
+      "link": "https://www.hltv.org/news/46254/short-news-week-48",
+      "published": "2026-12-20T18:16:00+00:00"
+    },
+    {
+      "title": "Top 20 players of 2026: Introduction",
+      "title_ru": "20 лучших игроков 2026 года: введение",
+      "summary": "The countdown begins a little earlier than usual, at  17:00  on December 23.",
+      "summary_ru": "Обратный отсчет начнется немного раньше обычного — 23 декабря в  17:00 .",
+      "image": "https://img-cdn.hltv.org/gallerypicture/Tu6_RX4bJxrjMdthPYHSHP.png?auto=compress&ixlib=java-2.1.0&q=75&rect=150%2C0%2C1620%2C1080&w=800&s=1fdd5ea499213513f9e9da995718ffdb",
+      "source": "HLTV",
+      "category": "Команды",
+      "link": "https://www.hltv.org/news/46291/top-20-players-of-2026-introduction",
+      "published": "2026-12-20T17:38:00+00:00"
+    },
+    {
+      "title": "Media: dav1deuS to return to 9z",
+      "title_ru": "СМИ: dav1deuS вернется в 9z",
+      "summary": "The Chilean is on the verge of returning to the organization with which he made his Major debut in 2022.",
+      "summary_ru": "Чилийский игрок близок к возвращению в организацию, с которой он дебютировал на мейджоре в 2022 году.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/RkLSQEj-xAaMZvrJNt7yG9.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=0%2C1%2C8192%2C5461&w=800&s=5abf4a61a69ae47a831f43a0b2e73bfd",
+      "source": "HLTV",
+      "category": "Команды",
+      "link": "https://www.hltv.org/news/46288/media-dav1deus-to-return-to-9z",
+      "published": "2026-12-20T16:54:00+00:00"
+    },
     {
       "title": "BC.Game dominate TYLOO to win ZOWIE eXTREMESLAND Asia Open",
       "title_ru": "BC.Game одержала победу над TYLOO и выиграла ZOWIE eXTREMESLAND Asia Open",
@@ -22,17 +55,6 @@
       "category": "Команды",
       "link": "https://www.hltv.org/news/46289/sashi-announce-anlelele-sale",
       "published": "2026-12-20T11:28:00+00:00"
-    },
-    {
-      "title": "Short news: Week 48",
-      "title_ru": "Короткие новости: неделя 48",
-      "summary": "Catch up with more Counter-Strike news in bite-sized pieces.",
-      "summary_ru": "Узнавайте больше новостей о Counter-Strike в коротких сводках.",
-      "image": "",
-      "source": "HLTV",
-      "category": "Команды",
-      "link": "https://www.hltv.org/news/46254/short-news-week-48",
-      "published": "2026-12-20T11:03:00+00:00"
     },
     {
       "title": "Zero's road from local LANs in Guangdong to the big stage",
@@ -638,28 +660,6 @@
       "category": "Обновления",
       "link": "https://www.hltv.org/news/46234/live-updates-from-pgl-major-singapore-semi-finals",
       "published": "2026-12-12T08:37:00+00:00"
-    },
-    {
-      "title": "The PGL Major Singapore semi-finals as they happened",
-      "title_ru": "Полуфиналы PGL Major Singapore: как это было",
-      "summary": "The Singapore Indoor Stadium will open its doors to the remaining four teams at the Major.",
-      "summary_ru": "Крытый стадион Сингапура откроет свои двери для оставшихся четырех команд, участвующих в мейджоре.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/OFhiFB9ZGJ7eMzHwD-DGfi.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=474&q=75&w=800&s=f8ec6afe49a5aac2929f294abc5e9bd7",
-      "source": "HLTV",
-      "category": "Турниры",
-      "link": "https://www.hltv.org/news/46234/the-pgl-major-singapore-semi-finals-as-they-happened",
-      "published": "2026-12-12T08:37:00+00:00"
-    },
-    {
-      "title": "YEKINDAR: \"I feel like today everybody was nervous on the server\"",
-      "title_ru": "YEKINDAR: «Мне кажется, сегодня на сервере все нервничали»",
-      "summary": "FURIA came out on top against Spirit in an exhausting three-map series. \"After five days break, coming in and playing quarter-finals of the Major against such a strong opponent is definitely challenging,\" the Latvian added.",
-      "summary_ru": "FURIA одержала верх над Spirit в изнурительной серии из трех карт. «После пятидневного перерыва выйти на игру четвертьфинала мейджора против такого сильного соперника — это, конечно, непросто», — добавил латвиец.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/dClLzvsHhyx1lW_TxrbRe3.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=474&q=75&w=800&s=ecc1e56a3d0f9cc86558602bd665375b",
-      "source": "HLTV",
-      "category": "Команды",
-      "link": "https://www.hltv.org/news/46233/yekindar-i-feel-like-today-everybody-was-nervous-on-the-server",
-      "published": "2026-12-11T20:37:00+00:00"
     }
   ]
 }
