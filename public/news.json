@@ -1,6 +1,28 @@
 {
-  "updated_at": "2026-12-22T15:09:57.368022+00:00",
+  "updated_at": "2026-12-22T20:55:21.567776+00:00",
   "articles": [
+    {
+      "title": "Media: n1ssim set for paiN return",
+      "title_ru": "СМИ: n1ssim готовится вернуться в paiN",
+      "summary": "The 25-year-old is set to depart Legacy after two years.",
+      "summary_ru": "25-летний игрок покинет Legacy через два года.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/YCg-vyj9Qw40zCknGBO1QQ.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=0%2C0%2C5612%2C3738&w=800&s=7a96d2e959d6c7ee84d737c436eb356a",
+      "source": "HLTV",
+      "category": "Команды",
+      "link": "https://www.hltv.org/news/46301/media-n1ssim-set-for-pain-return",
+      "published": "2026-12-22T20:50:00+00:00"
+    },
+    {
+      "title": "Media: 9z to complete roster with ivz",
+      "title_ru": "СМИ: 9z укомплектовали состав, подписав ivz",
+      "summary": "The ShindeN AWPer will be the final piece of 9z's 2027 puzzle.",
+      "summary_ru": "Снайпер ShindeN станет последним элементом в головоломке 9z на 2027 год.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/UZdyCqcqSKbJ5pQUHtJ2nl.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=472&q=75&rect=664%2C111%2C4259%2C2832&w=800&s=58c0a66d48100d529281cd8a6eb78003",
+      "source": "HLTV",
+      "category": "Трансферы",
+      "link": "https://www.hltv.org/news/46299/media-9z-to-complete-roster-with-ivz",
+      "published": "2026-12-22T15:52:00+00:00"
+    },
     {
       "title": "Staehr departs Astralis",
       "title_ru": "Staehr покидает Astralis",
@@ -638,28 +660,6 @@
       "category": "Турниры",
       "link": "https://www.hltv.org/news/46243/furia-crowned-pgl-major-singapore-champions-with-3-1-victory-over-navi",
       "published": "2026-12-13T14:54:00+00:00"
-    },
-    {
-      "title": "Short news: Week 47",
-      "title_ru": "Короткие новости: неделя 47",
-      "summary": "Catch up with more Counter-Strike news in bite-sized pieces.",
-      "summary_ru": "Узнавайте больше новостей о Counter-Strike в коротких сводках.",
-      "image": "",
-      "source": "HLTV",
-      "category": "Команды",
-      "link": "https://www.hltv.org/news/46117/short-news-week-47",
-      "published": "2026-12-13T13:01:00+00:00"
-    },
-    {
-      "title": "PGL and BLAST set for no clashes as 2029 and 2030 event calendars revealed",
-      "title_ru": "",
-      "summary": "Meanwhile ESL will have to deal with multiple clashing events with the two organizers.",
-      "summary_ru": "",
-      "image": "https://img-cdn.hltv.org/gallerypicture/S8S9l63LnoYJ8xU1AV3inp.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=474&q=75&w=800&s=719cf9131a39fde155aaa326fa459661",
-      "source": "HLTV",
-      "category": "Команды",
-      "link": "https://www.hltv.org/news/46242/pgl-and-blast-set-for-no-clashes-as-2029-and-2030-event-calendars-revealed",
-      "published": "2026-12-13T10:54:00+00:00"
     }
   ]
 }
