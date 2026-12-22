@@ -1,6 +1,28 @@
 {
-  "updated_at": "2026-12-21T18:01:44.794635+00:00",
+  "updated_at": "2026-12-22T00:53:40.732165+00:00",
   "articles": [
+    {
+      "title": "Short news: Week 48",
+      "title_ru": "Короткие новости: неделя 48",
+      "summary": "Catch up with more Counter-Strike news in bite-sized pieces.",
+      "summary_ru": "Узнавайте больше новостей о Counter-Strike в коротких сводках.",
+      "image": "",
+      "source": "HLTV",
+      "category": "Команды",
+      "link": "https://www.hltv.org/news/46254/short-news-week-48",
+      "published": "2026-12-21T20:53:00+00:00"
+    },
+    {
+      "title": "Burmylov headlines new FaZe academy roster",
+      "title_ru": "Бурмилов возглавляет новый состав академии FaZe",
+      "summary": "The North American organization has also landed two ex-Falcons Force players.",
+      "summary_ru": "Североамериканская организация также заполучила двух бывших игроков Falcons Force.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/EpdgoSDeYP0GAJrjCgE7rw.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&w=800&s=74ac35a915336eb844549d647078b030",
+      "source": "HLTV",
+      "category": "Трансферы",
+      "link": "https://www.hltv.org/news/46293/burmylov-headlines-new-faze-academy-roster",
+      "published": "2026-12-21T18:37:00+00:00"
+    },
     {
       "title": "karrigan interview: Reflecting on Falcons stint, regrets, and future",
       "title_ru": "Интервью с karrigan: размышления о периоде в Falcons, сожалениях и будущем",
@@ -44,17 +66,6 @@
       "category": "Команды",
       "link": "https://www.hltv.org/news/46292/fissure-playground-5-to-take-place-in-china-four-2029-events-unveiled",
       "published": "2026-12-20T20:26:00+00:00"
-    },
-    {
-      "title": "Short news: Week 48",
-      "title_ru": "Короткие новости: неделя 48",
-      "summary": "Catch up with more Counter-Strike news in bite-sized pieces.",
-      "summary_ru": "Узнавайте больше новостей о Counter-Strike в коротких сводках.",
-      "image": "",
-      "source": "HLTV",
-      "category": "Команды",
-      "link": "https://www.hltv.org/news/46254/short-news-week-48",
-      "published": "2026-12-20T18:16:00+00:00"
     },
     {
       "title": "Top 20 players of 2026: Introduction",
@@ -649,17 +660,6 @@
       "category": "Турниры",
       "link": "https://www.hltv.org/news/46239/sidde-on-furias-season-we-need-this-cherry-on-top-with-the-major",
       "published": "2026-12-12T17:00:00+00:00"
-    },
-    {
-      "title": "sAw on Major success: \"I don't think you should judge the team by one tournament\"",
-      "title_ru": "sAw о победе на мейджоре: «Не думаю, что стоит судить о команде по одному турниру»",
-      "summary": "The Finnish tactician was honest in his assesment of G2's season.",
-      "summary_ru": "Финский тактик честно оценил сезон G2.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/UhYIZK8TYqAUS04YKLrCNZ.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=472&q=75&rect=1027%2C385%2C4789%2C3184&w=800&s=d5e8c4a49f1e39514215a36db435653f",
-      "source": "HLTV",
-      "category": "Турниры",
-      "link": "https://www.hltv.org/news/46236/saw-on-major-success-i-dont-think-you-should-judge-the-team-by-one-tournament",
-      "published": "2026-12-12T16:00:00+00:00"
     }
   ]
 }
