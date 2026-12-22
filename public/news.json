@@ -1,6 +1,39 @@
 {
-  "updated_at": "2026-12-22T07:10:45.176104+00:00",
+  "updated_at": "2026-12-22T15:09:57.368022+00:00",
   "articles": [
+    {
+      "title": "Staehr departs Astralis",
+      "title_ru": "Staehr покидает Astralis",
+      "summary": "The Dane will make his final appearance for the team at PGL Bucharest.",
+      "summary_ru": "Датчанин в последний раз сыграет за команду на PGL Bucharest.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/T1VZW7--XxChEt_qyhpjJL.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=470%2C197%2C4138%2C2755&w=800&s=c61ce06454770edd2109f44e63d7604a",
+      "source": "HLTV",
+      "category": "Команды",
+      "link": "https://www.hltv.org/news/46298/staehr-departs-astralis",
+      "published": "2026-12-22T14:21:00+00:00"
+    },
+    {
+      "title": "gAuLeS announces g3x return to Counter-Strike",
+      "title_ru": "gAuLeS объявляет о возвращении g3x в Counter-Strike",
+      "summary": "The streamer's organization will return in 2027 fielding a young academy squad.",
+      "summary_ru": "Организация стримера вернется в 2027 году с молодой командой из академии.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/TyVnLl4qWeznXZgP6vpMGt.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=472&q=75&rect=1584%2C143%2C4599%2C3058&w=800&s=e2fd1608ccec619afc92d1be97ce2c3c",
+      "source": "HLTV",
+      "category": "Команды",
+      "link": "https://www.hltv.org/news/46297/gaules-announces-g3x-return-to-counter-strike",
+      "published": "2026-12-22T10:24:00+00:00"
+    },
+    {
+      "title": "9z part ways with HUASOPEEK, history",
+      "title_ru": "9z расстаются с HUASOPEEK, история",
+      "summary": "The South American squad is down to three members.",
+      "summary_ru": "В южноамериканской команде осталось всего три участника.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/-CoHegKbzNppTrA8iewunH.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=472&q=75&rect=360%2C64%2C5560%2C3698&w=800&s=aa55a52adfa080bc8d67c2d8d875b1fb",
+      "source": "HLTV",
+      "category": "Команды",
+      "link": "https://www.hltv.org/news/46296/9z-part-ways-with-huasopeek-history",
+      "published": "2026-12-22T09:30:00+00:00"
+    },
     {
       "title": "Short news: Week 48",
       "title_ru": "Короткие новости: неделя 48",
@@ -627,39 +660,6 @@
       "category": "Команды",
       "link": "https://www.hltv.org/news/46242/pgl-and-blast-set-for-no-clashes-as-2029-and-2030-event-calendars-revealed",
       "published": "2026-12-13T10:54:00+00:00"
-    },
-    {
-      "title": "G2 claim third place over 1win in Singapore",
-      "title_ru": "",
-      "summary": "HeavyGod's impact swung a hard-fought decider on Dust2.",
-      "summary_ru": "",
-      "image": "https://img-cdn.hltv.org/gallerypicture/XzeQrznFfxjZov9t1aOSw1.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=474&q=75&w=800&s=7154f5d21d25af3febbd5e427750aaf6",
-      "source": "HLTV",
-      "category": "Команды",
-      "link": "https://www.hltv.org/news/46241/g2-claim-third-place-over-1win-in-singapore",
-      "published": "2026-12-13T09:42:00+00:00"
-    },
-    {
-      "title": "Live updates from the PGL Major Singapore grand final",
-      "title_ru": "",
-      "summary": "FURIA seek to clinch a fairytale end to the season, while NAVI aim to cap off a remarkable resurgence.",
-      "summary_ru": "",
-      "image": "https://img-cdn.hltv.org/gallerypicture/OrBgxB9bVgveRSMn3ENmOE.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=0%2C0%2C6196%2C4130&w=800&s=bbe799bdaf9be2cc545c7578e12c12ce",
-      "source": "HLTV",
-      "category": "Обновления",
-      "link": "https://www.hltv.org/news/46240/live-updates-from-the-pgl-major-singapore-grand-final",
-      "published": "2026-12-13T07:23:00+00:00"
-    },
-    {
-      "title": "sidde on FURIA's season: \"We need this cherry on top with the Major\"",
-      "title_ru": "sidde о сезоне FURIA: «Нам нужна эта вишенка на торте — победа на мейджоре»",
-      "summary": "FURIA's coach says that the team is expecting a tough test against NAVI on Sunday.",
-      "summary_ru": "Тренер FURIA говорит, что в воскресенье команду ждет непростое испытание в матче с NAVI.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/ioFDZ8D480DHWUPA1oCCtk.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=686%2C106%2C2844%2C1894&w=800&s=867d538250450fbaee22e28bb2fafca4",
-      "source": "HLTV",
-      "category": "Турниры",
-      "link": "https://www.hltv.org/news/46239/sidde-on-furias-season-we-need-this-cherry-on-top-with-the-major",
-      "published": "2026-12-12T17:00:00+00:00"
     }
   ]
 }
