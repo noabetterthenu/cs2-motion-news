@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-23T06:46:00.352852+00:00",
+  "updated_at": "2026-12-23T20:19:08.969046+00:00",
   "articles": [
+    {
+      "title": "StarLadder announce StarSeries 21 in China",
+      "title_ru": "StarLadder объявляет о проведении StarSeries 21 в Китае",
+      "summary": "The tournament organizer also announced two events for 2028.",
+      "summary_ru": "Организатор турнира также объявил о проведении двух мероприятий в 2028 году.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/Dv9JOKeoHMetLlKD0IpybW.jpg?auto=compress&ixlib=java-2.1.0&q=75&rect=0%2C0%2C6709%2C4466&w=800&s=1bf6216e4420e1627999e33a15a66355",
+      "source": "HLTV",
+      "category": "Команды",
+      "link": "https://www.hltv.org/news/46305/starladder-announce-starseries-21-in-china",
+      "published": "2026-12-23T18:17:00+00:00"
+    },
     {
       "title": "Short news: Week 49",
       "title_ru": "Короткие новости: неделя 49",
@@ -10,7 +21,29 @@
       "source": "HLTV",
       "category": "Команды",
       "link": "https://www.hltv.org/news/46302/short-news-week-49",
-      "published": "2026-12-22T21:32:00+00:00"
+      "published": "2026-12-23T16:24:00+00:00"
+    },
+    {
+      "title": "Top 20 Players of 2026: dem0n (20)",
+      "title_ru": "20 лучших игроков 2026 года: dem0n (20)",
+      "summary": "The Ukrainian rifler grew out of our Prospects ranking in the first season of 2026 and earned his spurs as a Top 20 POTY for the first time in his rookie year. The HLTV Top 20 is brought to you by 1xBet, SkinClub and ATK Gear.",
+      "summary_ru": "Украинский райфлер вышел из нашего рейтинга перспективных игроков в первом сезоне 2026 года и впервые в свой дебютный год вошел в топ-20 лучших игроков года. Рейтинг HLTV Top 20 представлен 1xBet, SkinClub и ATK Gear.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/CNg1Lm7UDe4R0VVHxhgHcE.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=474&q=75&w=800&s=b9f2387a6fa044c2af4269daaa0e50c4",
+      "source": "HLTV",
+      "category": "Команды",
+      "link": "https://www.hltv.org/news/46300/top-20-players-of-2026-dem0n-20",
+      "published": "2026-12-23T16:00:00+00:00"
+    },
+    {
+      "title": "0SAMAS departs JiJieHao",
+      "title_ru": "0SAMAS отходит от причала Цзицзехао",
+      "summary": "0SAMAS calls time on a near two-year tenure with JiJieHao.",
+      "summary_ru": "0SAMAS завершает почти двухлетнее сотрудничество с JiJieHao.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/MxIIFKayBiKghc1p9iP219.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&w=800&s=9ab83c04676ce924f51001fd5c0846ff",
+      "source": "HLTV",
+      "category": "Команды",
+      "link": "https://www.hltv.org/news/46303/0samas-departs-jijiehao",
+      "published": "2026-12-23T11:32:00+00:00"
     },
     {
       "title": "Media: n1ssim set for paiN return",
@@ -627,39 +660,6 @@
       "category": "Команды",
       "link": "https://www.hltv.org/news/46249/raalz-to-retire-at-end-of-season",
       "published": "2026-12-13T16:40:00+00:00"
-    },
-    {
-      "title": "PGL Major Singapore grand final as it happened",
-      "title_ru": "Гранд-финал PGL Major Singapore: как это было",
-      "summary": "FURIA seek to clinch a fairytale end to the season, while NAVI aim to cap off a remarkable resurgence.",
-      "summary_ru": "FURIA стремится завершить сезон сказочно, а NAVI — закрепить свой впечатляющий камбэк.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/OrBgxB9bVgveRSMn3ENmOE.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=0%2C0%2C6196%2C4130&w=800&s=bbe799bdaf9be2cc545c7578e12c12ce",
-      "source": "HLTV",
-      "category": "Турниры",
-      "link": "https://www.hltv.org/news/46240/pgl-major-singapore-grand-final-as-it-happened",
-      "published": "2026-12-13T16:36:00+00:00"
-    },
-    {
-      "title": "Earlier April 5 VRS cutoff set for FiReMajor",
-      "title_ru": "Ранее, 5 апреля, для FiReMajor был установлен порог VRS",
-      "summary": "Invites will go out nearly eight weeks before the Major, as was usual before PGL Singapore.",
-      "summary_ru": "Приглашения будут отправлены примерно за восемь недель до начала мейджора, как это было обычно до PGL Singapore.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/1mZFEhLzz9waq8reFSeNjR.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&w=800&s=56d51c8373e4ebb1626054ae7d465be3",
-      "source": "HLTV",
-      "category": "Турниры",
-      "link": "https://www.hltv.org/news/46245/earlier-april-5-vrs-cutoff-set-for-firemajor",
-      "published": "2026-12-13T16:02:00+00:00"
-    },
-    {
-      "title": "molodoy claims PGL Major Singapore MVP medal",
-      "title_ru": "molodoy получает медаль MVP на PGL Major Singapore",
-      "summary": "2025's Rookie of the Year has ended 2026 with a bang.",
-      "summary_ru": "Дебютант года — 2025 завершил 2026 год с триумфом.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/Fwopv9P3oHhDH0OsruWz1X.jpg?auto=compress&ixlib=java-2.1.0&q=75&rect=1301%2C398%2C4940%2C3289&w=800&s=30ed7f0b59fa3c5ecf360c382d42843d",
-      "source": "HLTV",
-      "category": "Турниры",
-      "link": "https://www.hltv.org/news/46244/molodoy-claims-pgl-major-singapore-mvp-medal",
-      "published": "2026-12-13T15:44:00+00:00"
     }
   ]
 }
