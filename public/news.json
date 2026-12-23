@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-22T20:55:21.567776+00:00",
+  "updated_at": "2026-12-23T00:53:49.905852+00:00",
   "articles": [
+    {
+      "title": "Short news: Week 49",
+      "title_ru": "Короткие новости: неделя 49",
+      "summary": "Catch up with more Counter-Strike news in bite-sized pieces.",
+      "summary_ru": "Узнавайте больше новостей о Counter-Strike в коротких сводках.",
+      "image": "",
+      "source": "HLTV",
+      "category": "Команды",
+      "link": "https://www.hltv.org/news/46302/short-news-week-49",
+      "published": "2026-12-22T21:32:00+00:00"
+    },
     {
       "title": "Media: n1ssim set for paiN return",
       "title_ru": "СМИ: n1ssim готовится вернуться в paiN",
@@ -649,17 +660,6 @@
       "category": "Турниры",
       "link": "https://www.hltv.org/news/46244/molodoy-claims-pgl-major-singapore-mvp-medal",
       "published": "2026-12-13T15:44:00+00:00"
-    },
-    {
-      "title": "FURIA crowned PGL Major Singapore champions with 3-1 victory over NAVI",
-      "title_ru": "FURIA стала чемпионом PGL Major Singapore, одержав победу над NAVI со счетом 3:1",
-      "summary": "A competitive Inferno provided the only spark in an otherwise one-sided grand final dominated by FURIA.",
-      "summary_ru": "Единственной интригой в одностороннем гранд-финале, в котором доминировала FURIA, стала напряженная борьба на карте Inferno.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/V4yrcE6YfQQ83lyVrAWul3.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=0%2C1%2C3043%2C2028&w=800&s=21093c56c2eacbe5ffa3059cd65f7394",
-      "source": "HLTV",
-      "category": "Турниры",
-      "link": "https://www.hltv.org/news/46243/furia-crowned-pgl-major-singapore-champions-with-3-1-victory-over-navi",
-      "published": "2026-12-13T14:54:00+00:00"
     }
   ]
 }
