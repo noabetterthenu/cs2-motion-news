@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-23T20:19:08.969046+00:00",
+  "updated_at": "2026-12-24T00:34:20.904824+00:00",
   "articles": [
+    {
+      "title": "Short news: Week 49",
+      "title_ru": "Короткие новости: неделя 49",
+      "summary": "Catch up with more Counter-Strike news in bite-sized pieces.",
+      "summary_ru": "Узнавайте больше новостей о Counter-Strike в коротких сводках.",
+      "image": "",
+      "source": "HLTV",
+      "category": "Команды",
+      "link": "https://www.hltv.org/news/46302/short-news-week-49",
+      "published": "2026-12-23T20:32:00+00:00"
+    },
     {
       "title": "StarLadder announce StarSeries 21 in China",
       "title_ru": "StarLadder объявляет о проведении StarSeries 21 в Китае",
@@ -11,17 +22,6 @@
       "category": "Команды",
       "link": "https://www.hltv.org/news/46305/starladder-announce-starseries-21-in-china",
       "published": "2026-12-23T18:17:00+00:00"
-    },
-    {
-      "title": "Short news: Week 49",
-      "title_ru": "Короткие новости: неделя 49",
-      "summary": "Catch up with more Counter-Strike news in bite-sized pieces.",
-      "summary_ru": "Узнавайте больше новостей о Counter-Strike в коротких сводках.",
-      "image": "",
-      "source": "HLTV",
-      "category": "Команды",
-      "link": "https://www.hltv.org/news/46302/short-news-week-49",
-      "published": "2026-12-23T16:24:00+00:00"
     },
     {
       "title": "Top 20 Players of 2026: dem0n (20)",
