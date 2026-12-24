@@ -1,6 +1,61 @@
 {
-  "updated_at": "2026-12-24T06:54:41.313130+00:00",
+  "updated_at": "2026-12-24T20:23:08.453922+00:00",
   "articles": [
+    {
+      "title": "MPKBK announces four LANs for Spring 2027, including $100,000 arena final",
+      "title_ru": "MPKBK объявляет о проведении четырех LAN-турниров весной 2027 года, включая финал на арене с призовым фондом 100 000 $",
+      "summary": "The tournament circuit will also feature a stop in Minsk for the first time.",
+      "summary_ru": "Впервые в рамках турнирного цикла состоится этап в Минске.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/Q83q70d821FgkAZG5xkL-j.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=0%2C0%2C7008%2C4672&w=800&s=67c8cef20250b1b843cb174e1cd7b2d0",
+      "source": "HLTV",
+      "category": "Турниры",
+      "link": "https://www.hltv.org/news/46311/mpkbk-announces-four-lans-for-spring-2027-including-100000-arena-final",
+      "published": "2026-12-24T19:30:00+00:00"
+    },
+    {
+      "title": "GenOne overhaul roster with Ex3rcice, Chucky, and JACKZ as new coach",
+      "title_ru": "GenOne обновляет состав с Ex3rcice, Chucky и JACKZ в качестве нового тренера",
+      "summary": "The 34-year-old French veteran will transition to coaching for the first time in his career.",
+      "summary_ru": "34-летний французский ветеран впервые в своей карьере перейдет на тренерскую работу.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/4buuz2GwV82n7RFOpm_Skg.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=0%2C411%2C6471%2C4314&w=800&s=e6a7a234af10f19f17c72e216af1c9e5",
+      "source": "HLTV",
+      "category": "Трансферы",
+      "link": "https://www.hltv.org/news/46310/genone-overhaul-roster-with-ex3rcice-chucky-and-jackz-as-new-coach",
+      "published": "2026-12-24T18:06:00+00:00"
+    },
+    {
+      "title": "Top 20 players of 2026: YEKINDAR (19)",
+      "title_ru": "20 лучших игроков 2026 года: YEKINDAR (19)",
+      "summary": "YEKINDAR returns to the Top 20 Players of the Year list for the second year in a row after being FURIA's third star in a year that saw him earn his career-first MVP award. The HLTV Top 20 is brought to you by 1xBet, SkinClub and ATK Gear.",
+      "summary_ru": "YEKINDAR возвращается в список 20 лучших игроков года второй год подряд после того, как стал третьей звездой FURIA в год, когда он впервые в своей карьере получил награду MVP. Рейтинг HLTV Top 20 представлен 1xBet, SkinClub и ATK Gear.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/04-RP0i98zEz3QXrqKe3pT.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=472&q=75&rect=1687%2C0%2C3541%2C2355&w=800&s=3c757b84fe5b42259e712a06d716dfa2",
+      "source": "HLTV",
+      "category": "Команды",
+      "link": "https://www.hltv.org/news/46306/top-20-players-of-2026-yekindar-19",
+      "published": "2026-12-24T16:00:00+00:00"
+    },
+    {
+      "title": "Official: HUASOPEEK joins Legacy",
+      "title_ru": "Официально: HUASOPEEK присоединяется к Legacy",
+      "summary": "The Brazilian organization has confirmed the signing of their new rifler.",
+      "summary_ru": "Бразильская организация подтвердила подписание контракта с новым райфлером.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/ha-uiSkzCoi10cbQ2Ib6GG.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&w=800&s=125bee96353535a76d992a1061a8be01",
+      "source": "HLTV",
+      "category": "Трансферы",
+      "link": "https://www.hltv.org/news/46309/official-huasopeek-joins-legacy",
+      "published": "2026-12-24T15:34:00+00:00"
+    },
+    {
+      "title": "TYLOO bench Jee",
+      "title_ru": "TYLOO, скамейка, Джи",
+      "summary": "The Chinese side makes another off-season move with the benching of its AWPer.",
+      "summary_ru": "Китайская команда совершает еще один трансфер в межсезонье, отправив своего снайпера в запас.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/Yqb6RMRvqvIMxecx0uieIT.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&w=800&s=56107737e074273cd2406a64ee782143",
+      "source": "HLTV",
+      "category": "Трансферы",
+      "link": "https://www.hltv.org/news/46307/tyloo-bench-jee",
+      "published": "2026-12-24T10:04:00+00:00"
+    },
     {
       "title": "Short news: Week 49",
       "title_ru": "Короткие новости: неделя 49",
@@ -605,61 +660,6 @@
       "category": "Команды",
       "link": "https://www.hltv.org/news/46253/fnatic-comes-under-new-ownership",
       "published": "2026-12-14T13:23:00+00:00"
-    },
-    {
-      "title": "On the ground at PGL Major Singapore playoffs",
-      "title_ru": "На месте событий: плей-офф PGL Major Singapore",
-      "summary": "Welcome to the home of our behind-the-scenes action for the playoffs in Singapore.",
-      "summary_ru": "Добро пожаловать в штаб-квартиру, где мы готовимся к плей-офф в Сингапуре.",
-      "image": "",
-      "source": "HLTV",
-      "category": "Турниры",
-      "link": "https://www.hltv.org/news/46219/on-the-ground-at-pgl-major-singapore-playoffs",
-      "published": "2026-12-13T20:00:00+00:00"
-    },
-    {
-      "title": "FalleN: \"I want to enjoy this bond that this team has as much as I can and once this bond is broken, I think I'll stop\"",
-      "title_ru": "FalleN: «Я хочу как можно дольше наслаждаться этой связью, которая есть у нашей команды, и, когда она исчезнет, я думаю, что уйду»",
-      "summary": "FalleN was filled with gratitude after lifting his third Major trophy and bringing FURIA its first.",
-      "summary_ru": "FalleN был переполнен благодарностью после того, как поднял свой третий трофей мейджора и принес FURIA первый.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/PYxAqFVFkNuEWch7aDsGCZ.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=1138%2C10%2C5289%2C3526&w=800&s=8db73bde6162ee3abf5770d9bb004e7c",
-      "source": "HLTV",
-      "category": "Команды",
-      "link": "https://www.hltv.org/news/46248/fallen-i-want-to-enjoy-this-bond-that-this-team-has-as-much-as-i-can-and-once-this-bond-is-broken-i-think-ill-stop",
-      "published": "2026-12-13T18:40:00+00:00"
-    },
-    {
-      "title": "FURIA-NAVI final takes Singapore Major to third in CS viewership history",
-      "title_ru": "Финал между FURIA и NAVI вывел сингапурский мейджор на третье место в истории CS по количеству зрителей",
-      "summary": "The four-map series pushed the event into the all-time top three.",
-      "summary_ru": "Серия из четырех карт вывела мероприятие в тройку лучших за всю историю.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/3ZnQoDJNrZeZ_Z7LE3PJ8c.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=474&q=75&w=800&s=cf32b9e270a25bec577df6dc789b38dd",
-      "source": "HLTV",
-      "category": "Турниры",
-      "link": "https://www.hltv.org/news/46251/furia-navi-final-takes-singapore-major-to-third-in-cs-viewership-history",
-      "published": "2026-12-13T18:06:00+00:00"
-    },
-    {
-      "title": "molodoy on FalleN: \"Without him, I wouldn't be here\"",
-      "title_ru": "molodoy о FalleN: «Без него меня бы здесь не было»",
-      "summary": "The Kazakh AWPer is happy to continue his Counter-Strike journey with his legendary IGL.",
-      "summary_ru": "Казахстанский снайпер рад продолжить свой путь в Counter-Strike вместе со своим легендарным капитаном.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/bOUe2OaDZdvLyLUR2_ZMiL.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=0%2C0%2C6448%2C4295&w=800&s=9a4c80bce191f3593a9325e3072fb152",
-      "source": "HLTV",
-      "category": "Команды",
-      "link": "https://www.hltv.org/news/46247/molodoy-on-fallen-without-him-i-wouldnt-be-here",
-      "published": "2026-12-13T17:32:00+00:00"
-    },
-    {
-      "title": "raalz to retire at end of season",
-      "title_ru": "Раальц уйдет на пенсию в конце сезона",
-      "summary": "The Danish veteran is hanging up the mouse after competing in three iterations of the game.",
-      "summary_ru": "Датский ветеран завершает карьеру после участия в трех сезонах игры.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/MHw62gbZOMwRLxRawXSMCC.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=474&q=75&w=800&s=dd1710e692e8fb9a4c332526edf9142c",
-      "source": "HLTV",
-      "category": "Команды",
-      "link": "https://www.hltv.org/news/46249/raalz-to-retire-at-end-of-season",
-      "published": "2026-12-13T16:40:00+00:00"
     }
   ]
 }
