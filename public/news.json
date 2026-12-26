@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-26T16:43:16.998126+00:00",
+  "updated_at": "2026-12-26T20:34:16.183510+00:00",
   "articles": [
+    {
+      "title": "Short news: Week 49",
+      "title_ru": "Короткие новости: неделя 49",
+      "summary": "Catch up with more Counter-Strike news in bite-sized pieces.",
+      "summary_ru": "Узнавайте больше новостей о Counter-Strike в коротких сводках.",
+      "image": "",
+      "source": "HLTV",
+      "category": "Команды",
+      "link": "https://www.hltv.org/news/46302/short-news-week-49",
+      "published": "2026-12-26T17:57:00+00:00"
+    },
     {
       "title": "Top 20 players of 2026: Introduction",
       "title_ru": "20 лучших игроков 2026 года: введение",
@@ -22,17 +33,6 @@
       "category": "Команды",
       "link": "https://www.hltv.org/news/46315/top-20-players-of-2026-latto-17",
       "published": "2026-12-26T16:00:00+00:00"
-    },
-    {
-      "title": "Short news: Week 49",
-      "title_ru": "Короткие новости: неделя 49",
-      "summary": "Catch up with more Counter-Strike news in bite-sized pieces.",
-      "summary_ru": "Узнавайте больше новостей о Counter-Strike в коротких сводках.",
-      "image": "",
-      "source": "HLTV",
-      "category": "Команды",
-      "link": "https://www.hltv.org/news/46302/short-news-week-49",
-      "published": "2026-12-25T18:59:00+00:00"
     },
     {
       "title": "Top 20 players of 2026: xertioN (18)",
