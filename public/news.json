@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-27T06:11:14.857421+00:00",
+  "updated_at": "2026-12-27T13:45:16.715143+00:00",
   "articles": [
+    {
+      "title": "syph0 promoted to main Spirit roster",
+      "title_ru": "syph0 переведен в основной состав Spirit",
+      "summary": "The Spirit Academy starlet has been promoted to the main team after impressing whilst on loan at Nemiga.",
+      "summary_ru": "Воспитанница академии Spirit перешла в основную команду после того, как произвела впечатление во время аренды в Nemiga.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/tH586-5ng7IIS1QyDouWeW.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=1013%2C380%2C4092%2C2728&w=800&s=1e9be4b575ea0cde19accfaa8fd1444d",
+      "source": "HLTV",
+      "category": "Трансферы",
+      "link": "https://www.hltv.org/news/46316/syph0-promoted-to-main-spirit-roster",
+      "published": "2026-12-27T12:11:00+00:00"
+    },
     {
       "title": "Short news: Week 49",
       "title_ru": "Короткие новости: неделя 49",
@@ -39,7 +50,7 @@
       "title_ru": "20 лучших игроков 2026 года: xertioN (18)",
       "summary": "Taking on the mantle of in-game leader did little to disrupt xertioN's individual consistency, as the Israeli rifler secures his third consecutive HLTV Top 20 appearance, brought to you by 1xBet, SkinClub and ATK Gear.",
       "summary_ru": "Взятие на себя роли внутриигрового лидера практически не повлияло на стабильность индивидуальной игры xertioN. Израильский райфлер в третий раз подряд попадает в топ-20 HLTV, представленный 1xBet, SkinClub и ATK Gear.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/JOQuZsv2gZD9-1fz82TL22.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=831%2C55%2C3454%2C2300&w=800&s=b94d386b3c66a85239fd154e06e02f2a",
+      "image": "https://img-cdn.hltv.org/gallerypicture/JOQuZsv2gZD9-1fz82TL22.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=1099%2C249%2C3260%2C2170&w=800&s=171f8bdc757139a9888fdff80af26eb6",
       "source": "HLTV",
       "category": "Команды",
       "link": "https://www.hltv.org/news/46313/top-20-players-of-2026-xertion-18",
@@ -649,17 +660,6 @@
       "category": "Команды",
       "link": "https://www.hltv.org/news/46260/1win-and-based-esports-to-run-six-100000-private-club-events-in-2027",
       "published": "2026-12-15T12:18:00+00:00"
-    },
-    {
-      "title": "New player comparison page goes live",
-      "title_ru": "Запуск новой страницы сравнения игроков",
-      "summary": "The compare page has received an overhaul in line with the new advanced tab on player profiles.",
-      "summary_ru": "Страница сравнения была обновлена в соответствии с новой вкладкой «Дополнительно» в профилях игроков.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/F5op3f_diCy5b-PB-R07h6.jpg?auto=compress&ixlib=java-2.1.0&q=75&w=800&s=b93ba545a012041b93f6eef4120ac99a",
-      "source": "HLTV",
-      "category": "Команды",
-      "link": "https://www.hltv.org/news/46257/new-player-comparison-page-goes-live",
-      "published": "2026-12-15T11:41:00+00:00"
     }
   ]
 }
