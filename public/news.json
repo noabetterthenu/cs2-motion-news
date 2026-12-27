@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-27T13:45:16.715143+00:00",
+  "updated_at": "2026-12-27T18:39:03.489848+00:00",
   "articles": [
     {
-      "title": "syph0 promoted to main Spirit roster",
-      "title_ru": "syph0 переведен в основной состав Spirit",
-      "summary": "The Spirit Academy starlet has been promoted to the main team after impressing whilst on loan at Nemiga.",
-      "summary_ru": "Воспитанница академии Spirit перешла в основную команду после того, как произвела впечатление во время аренды в Nemiga.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/tH586-5ng7IIS1QyDouWeW.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=1013%2C380%2C4092%2C2728&w=800&s=1e9be4b575ea0cde19accfaa8fd1444d",
+      "title": "HLTV Awards 2026: Community Award finalists revealed",
+      "title_ru": "HLTV Awards 2026: объявлены финалисты в номинации «Приз сообщества»",
+      "summary": "You've been busy voting in the first round for Skin, Streamer, Event, Talent and Creator of the Year.",
+      "summary_ru": "Вы активно голосовали в первом туре за скин, стримера, мероприятие, талант и создателя года.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/6lYEe96qTVL9CnN4tuqsMe.png?auto=compress&ixlib=java-2.1.0&q=75&rect=150%2C0%2C1620%2C1080&w=800&s=2a665a1149c3a8df4ae4c01ecb7b6f0b",
       "source": "HLTV",
-      "category": "Трансферы",
-      "link": "https://www.hltv.org/news/46316/syph0-promoted-to-main-spirit-roster",
-      "published": "2026-12-27T12:11:00+00:00"
+      "category": "Турниры",
+      "link": "https://www.hltv.org/news/46314/hltv-awards-2026-community-award-finalists-revealed",
+      "published": "2026-12-27T18:30:00+00:00"
     },
     {
       "title": "Short news: Week 49",
@@ -21,7 +21,7 @@
       "source": "HLTV",
       "category": "Команды",
       "link": "https://www.hltv.org/news/46302/short-news-week-49",
-      "published": "2026-12-26T17:57:00+00:00"
+      "published": "2026-12-27T17:14:00+00:00"
     },
     {
       "title": "Top 20 players of 2026: Introduction",
@@ -32,7 +32,29 @@
       "source": "HLTV",
       "category": "Команды",
       "link": "https://www.hltv.org/news/46291/top-20-players-of-2026-introduction",
-      "published": "2026-12-26T16:00:00+00:00"
+      "published": "2026-12-27T16:00:00+00:00"
+    },
+    {
+      "title": "Top 20 players of 2026: Wicadia (16)",
+      "title_ru": "20 лучших игроков 2026 года: Уикадия (16)",
+      "summary": "A year of solid performances, including four EVP awards, earns Wicadia a place in the HLTV Top 20 for the first time. This year's ranking is brought to you by 1xBet, SkinClub and ATK Gear.",
+      "summary_ru": "Благодаря году стабильных выступлений, включая четыре награды EVP, Wicadia впервые попадает в топ-20 HLTV. Рейтинг этого года представлен вам благодаря 1xBet, SkinClub и ATK Gear.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/Ddd1_2RngAaUHZMNATqFoQ.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=1645%2C211%2C4755%2C3170&w=800&s=59ad0046562fb17c4a07f9bf2ba5197e",
+      "source": "HLTV",
+      "category": "Команды",
+      "link": "https://www.hltv.org/news/46318/top-20-players-of-2026-wicadia-16",
+      "published": "2026-12-27T16:00:00+00:00"
+    },
+    {
+      "title": "syph0 promoted to main Spirit roster",
+      "title_ru": "syph0 переведен в основной состав Spirit",
+      "summary": "The Spirit Academy starlet has been promoted to the main team after impressing whilst on loan at Nemiga.",
+      "summary_ru": "Воспитанница академии Spirit перешла в основную команду после того, как произвела впечатление во время аренды в Nemiga.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/tH586-5ng7IIS1QyDouWeW.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=1013%2C380%2C4092%2C2728&w=800&s=1e9be4b575ea0cde19accfaa8fd1444d",
+      "source": "HLTV",
+      "category": "Трансферы",
+      "link": "https://www.hltv.org/news/46316/syph0-promoted-to-main-spirit-roster",
+      "published": "2026-12-27T12:11:00+00:00"
     },
     {
       "title": "Top 20 players of 2026: latto (17)",
@@ -638,28 +660,6 @@
       "category": "Трансферы",
       "link": "https://www.hltv.org/news/46262/sinners-bench-kisserek-open-to-discussing-options-for-team",
       "published": "2026-12-16T09:33:00+00:00"
-    },
-    {
-      "title": "Sources: b1t, w0nderful and makazze commit future to NAVI",
-      "title_ru": "Источники: b1t, w0nderful и makazze связывают свое будущее с NAVI",
-      "summary": "The trio penned new contracts with the Ukrainian organization earlier this year.",
-      "summary_ru": "В начале этого года это трио подписало новые контракты с украинской организацией.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/gK9rNs_v-EQh_mXj5IknfS.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=474&q=75&w=800&s=ed9117e3269bc79454a75ee85d1a2e56",
-      "source": "HLTV",
-      "category": "Команды",
-      "link": "https://www.hltv.org/news/46261/sources-b1t-w0nderful-and-makazze-commit-future-to-navi",
-      "published": "2026-12-15T14:56:00+00:00"
-    },
-    {
-      "title": "1win and BASED Esports to run six $100,000 Private Club events in 2027",
-      "title_ru": "1win и BASED Esports проведут шесть турниров Private Club с призовым фондом 100 000 $ в 2027 году",
-      "summary": "The tier-two LAN circuit continues after running two events in 2026.",
-      "summary_ru": "LAN-турниры второго уровня продолжатся после проведения двух мероприятий в 2026 году.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/nhn6Sl12ri6B1hsIsL_0wk.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&w=800&s=c31b8b52f12d556c31a23f08bed35aa8",
-      "source": "HLTV",
-      "category": "Команды",
-      "link": "https://www.hltv.org/news/46260/1win-and-based-esports-to-run-six-100000-private-club-events-in-2027",
-      "published": "2026-12-15T12:18:00+00:00"
     }
   ]
 }
