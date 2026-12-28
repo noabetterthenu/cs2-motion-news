@@ -1,6 +1,72 @@
 {
-  "updated_at": "2026-12-27T18:39:03.489848+00:00",
+  "updated_at": "2026-12-28T02:31:26.670321+00:00",
   "articles": [
+    {
+      "title": "Short news: Week 49",
+      "title_ru": "Короткие новости: неделя 49",
+      "summary": "Catch up with more Counter-Strike news in bite-sized pieces.",
+      "summary_ru": "Узнавайте больше новостей о Counter-Strike в коротких сводках.",
+      "image": "",
+      "source": "HLTV",
+      "category": "Команды",
+      "link": "https://www.hltv.org/news/46302/short-news-week-49",
+      "published": "2026-12-27T20:23:00+00:00"
+    },
+    {
+      "title": "Creator of the Year 2026 - Finalists Voting",
+      "title_ru": "Креатор года — 2026: голосование за финалистов",
+      "summary": "Welcome to the HLTV Awards Community voting.",
+      "summary_ru": "Добро пожаловать на голосование сообщества HLTV Awards.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/MLYy_4h6OCDnGsEEAzzi1N.png?auto=compress&ixlib=java-2.1.0&q=75&w=800&s=7abdd9256c2352b5527548524befd2e8",
+      "source": "HLTV",
+      "category": "Турниры",
+      "link": "https://www.hltv.org/news/46323/creator-of-the-year-2026-finalists-voting",
+      "published": "2026-12-27T19:09:00+00:00"
+    },
+    {
+      "title": "Talent of the Year 2026 - Finalists Voting",
+      "title_ru": "Талант года — 2026: голосование за финалистов",
+      "summary": "Welcome to the HLTV Awards Community voting.",
+      "summary_ru": "Добро пожаловать на голосование сообщества HLTV Awards.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/EfhOnLsD8hY5dUmEic9M1o.png?auto=compress&ixlib=java-2.1.0&q=75&w=800&s=2bf54e2d8c3925b519c33676feca58f8",
+      "source": "HLTV",
+      "category": "Турниры",
+      "link": "https://www.hltv.org/news/46322/talent-of-the-year-2026-finalists-voting",
+      "published": "2026-12-27T19:08:00+00:00"
+    },
+    {
+      "title": "Event of the Year 2026 - Finalists Voting",
+      "title_ru": "Событие года — 2026: голосование за финалистов",
+      "summary": "Welcome to the HLTV Awards Community voting.",
+      "summary_ru": "Добро пожаловать на голосование сообщества HLTV Awards.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/qg-JpIuwPpRDKKZ5CBanz3.png?auto=compress&ixlib=java-2.1.0&q=75&w=800&s=71784f2d214430f7771e11d0b83f3dcd",
+      "source": "HLTV",
+      "category": "Турниры",
+      "link": "https://www.hltv.org/news/46321/event-of-the-year-2026-finalists-voting",
+      "published": "2026-12-27T19:08:00+00:00"
+    },
+    {
+      "title": "Streamer of the Year 2026 - Finalists Voting",
+      "title_ru": "Стример года — 2026: голосование за финалистов",
+      "summary": "Welcome to the HLTV Awards Community voting.",
+      "summary_ru": "Добро пожаловать на голосование сообщества HLTV Awards.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/PcQgBs56lfe55uCYFYmxR6.png?auto=compress&ixlib=java-2.1.0&q=75&w=800&s=9addd4569e216bf6409c31d0c72b5c91",
+      "source": "HLTV",
+      "category": "Турниры",
+      "link": "https://www.hltv.org/news/46320/streamer-of-the-year-2026-finalists-voting",
+      "published": "2026-12-27T19:07:00+00:00"
+    },
+    {
+      "title": "Skin of the Year 2026 - Finalists Voting",
+      "title_ru": "Скин года 2026 — голосование за финалистов",
+      "summary": "Welcome to the HLTV Awards Community voting.",
+      "summary_ru": "Добро пожаловать на голосование сообщества HLTV Awards.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/_YMetE_Q72tkcmjjtV_47V.png?auto=compress&ixlib=java-2.1.0&q=75&w=800&s=ea945cca9884ed6ff16a6d3f8d421e05",
+      "source": "HLTV",
+      "category": "Турниры",
+      "link": "https://www.hltv.org/news/46319/skin-of-the-year-2026-finalists-voting",
+      "published": "2026-12-27T19:06:00+00:00"
+    },
     {
       "title": "HLTV Awards 2026: Community Award finalists revealed",
       "title_ru": "HLTV Awards 2026: объявлены финалисты в номинации «Приз сообщества»",
@@ -11,17 +77,6 @@
       "category": "Турниры",
       "link": "https://www.hltv.org/news/46314/hltv-awards-2026-community-award-finalists-revealed",
       "published": "2026-12-27T18:30:00+00:00"
-    },
-    {
-      "title": "Short news: Week 49",
-      "title_ru": "Короткие новости: неделя 49",
-      "summary": "Catch up with more Counter-Strike news in bite-sized pieces.",
-      "summary_ru": "Узнавайте больше новостей о Counter-Strike в коротких сводках.",
-      "image": "",
-      "source": "HLTV",
-      "category": "Команды",
-      "link": "https://www.hltv.org/news/46302/short-news-week-49",
-      "published": "2026-12-27T17:14:00+00:00"
     },
     {
       "title": "Top 20 players of 2026: Introduction",
@@ -39,7 +94,7 @@
       "title_ru": "20 лучших игроков 2026 года: Уикадия (16)",
       "summary": "A year of solid performances, including four EVP awards, earns Wicadia a place in the HLTV Top 20 for the first time. This year's ranking is brought to you by 1xBet, SkinClub and ATK Gear.",
       "summary_ru": "Благодаря году стабильных выступлений, включая четыре награды EVP, Wicadia впервые попадает в топ-20 HLTV. Рейтинг этого года представлен вам благодаря 1xBet, SkinClub и ATK Gear.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/Ddd1_2RngAaUHZMNATqFoQ.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=1645%2C211%2C4755%2C3170&w=800&s=59ad0046562fb17c4a07f9bf2ba5197e",
+      "image": "https://img-cdn.hltv.org/gallerypicture/Ddd1_2RngAaUHZMNATqFoQ.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=472&q=75&rect=2287%2C321%2C3481%2C2317&w=800&s=e5fbd5109b598aefb9422a4e5a9a737b",
       "source": "HLTV",
       "category": "Команды",
       "link": "https://www.hltv.org/news/46318/top-20-players-of-2026-wicadia-16",
@@ -605,61 +660,6 @@
       "category": "Команды",
       "link": "https://www.hltv.org/news/46266/creator-of-the-year-2026-community-voting",
       "published": "2026-12-16T19:00:00+00:00"
-    },
-    {
-      "title": "Talent of the Year 2026 - Community Voting",
-      "title_ru": "Талант года — 2026: голосование сообщества",
-      "summary": "Welcome to the HLTV Awards 2026 Community voting.",
-      "summary_ru": "Добро пожаловать на голосование сообщества HLTV Awards 2026.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/xgIT-Uz95vR1s1y6oJF72Z.png?auto=compress&ixlib=java-2.1.0&q=75&w=800&s=4295150227365facd995b87e47997164",
-      "source": "HLTV",
-      "category": "Команды",
-      "link": "https://www.hltv.org/news/46265/talent-of-the-year-2026-community-voting",
-      "published": "2026-12-16T19:00:00+00:00"
-    },
-    {
-      "title": "Skin of the Year 2026 - Community Voting",
-      "title_ru": "Скин года 2026 — голосование сообщества",
-      "summary": "Welcome to the HLTV Awards 2026 Community voting.",
-      "summary_ru": "Добро пожаловать на голосование сообщества HLTV Awards 2026.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/qLBvhICnS8GyMRZ12yWrzj.png?auto=compress&ixlib=java-2.1.0&q=75&w=800&s=2f5df29a1b8cb3709cd1d66a1274eae2",
-      "source": "HLTV",
-      "category": "Команды",
-      "link": "https://www.hltv.org/news/46264/skin-of-the-year-2026-community-voting",
-      "published": "2026-12-16T19:00:00+00:00"
-    },
-    {
-      "title": "HLTV Conference returns during Awards weekend tackling the CS economy and match-fixing",
-      "title_ru": "Конференция HLTV возвращается в рамках уикенда церемонии вручения наград, чтобы обсудить экономику CS и договорные матчи",
-      "summary": "Three discussions will be held at the second annual HLTV Conference with the aim of improving the Counter-Strike ecosystem.",
-      "summary_ru": "На второй ежегодной конференции HLTV состоятся три дискуссии, направленные на улучшение экосистемы Counter-Strike.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/p_7C0OSvr6pjllRTaKBkMr.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=0%2C0%2C6000%2C4000&w=800&s=dba7f693911c9cad158d4e90f6ac4718",
-      "source": "HLTV",
-      "category": "Команды",
-      "link": "https://www.hltv.org/news/46263/hltv-conference-returns-during-awards-weekend-tackling-the-cs-economy-and-match-fixing",
-      "published": "2026-12-16T13:55:00+00:00"
-    },
-    {
-      "title": "Lucaozy announces free agency",
-      "title_ru": "Лукаози объявляет о статусе свободного агента",
-      "summary": "The Brazilian player is no longer bound to Fluxo.",
-      "summary_ru": "Бразильский игрок больше не связан контрактом с Fluxo.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/fZt0CktaJb4v_-h8pPflaD.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&w=800&s=8bca5766834b373e1fb5ba8513ea84c8",
-      "source": "HLTV",
-      "category": "Команды",
-      "link": "https://www.hltv.org/news/46269/lucaozy-announces-free-agency",
-      "published": "2026-12-16T13:01:00+00:00"
-    },
-    {
-      "title": "SINNERS bench kisserek; open to discussing options for team",
-      "title_ru": "SINNERS: запасной игрок, который может играть в основном составе; открыт для обсуждения вариантов для команды",
-      "summary": "The Czech organization has acknowledged it may not be able to keep the team together.",
-      "summary_ru": "Чешская организация признала, что, возможно, не сможет сохранить команду в прежнем составе.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/LPiZIgSYXy5ak4WYhbFn9L.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=0%2C1428%2C4701%2C3131&w=800&s=43082c1a51d59c64519323b9bdfd6595",
-      "source": "HLTV",
-      "category": "Трансферы",
-      "link": "https://www.hltv.org/news/46262/sinners-bench-kisserek-open-to-discussing-options-for-team",
-      "published": "2026-12-16T09:33:00+00:00"
     }
   ]
 }
