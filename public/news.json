@@ -1,16 +1,27 @@
 {
-  "updated_at": "2026-12-28T10:38:01.464030+00:00",
+  "updated_at": "2026-12-28T21:15:38.828018+00:00",
   "articles": [
     {
-      "title": "PGL unveils teams invited to PGL Lodz",
-      "title_ru": "PGL объявляет команды, приглашенные на PGL Lodz",
-      "summary": "Spirit and Aurora are notable teams to have declined invites.",
-      "summary_ru": "Spirit и Aurora — известные команды, которые отказались от приглашений.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/S8S9l63LnoYJ8xU1AV3inp.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=474&q=75&w=800&s=719cf9131a39fde155aaa326fa459661",
+      "title": "Top 20 players of 2026: NiKo (15)",
+      "title_ru": "20 лучших игроков 2026 года: NiKo (15)",
+      "summary": "NiKo extends his record for most appearances on the HLTV Top 20 with his 11th consecutive placing at No. 15, becoming only the second player to make the list past the age of 29. The list is brought to you by 1xBet, SkinClub and ATK Gear.",
+      "summary_ru": "NiKo продлевает свой рекорд по количеству появлений в рейтинге HLTV Top 20, заняв 15-е место в 11-й раз подряд и став всего лишь вторым игроком, попавшим в список после 29 лет. Список представлен 1xBet, SkinClub и ATK Gear.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/gZAUbmg4DHI0QZVwGvP0nY.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=0%2C0%2C6720%2C4476&w=800&s=cfbbc9627ef8bb99082fcf928938c7c1",
       "source": "HLTV",
       "category": "Команды",
-      "link": "https://www.hltv.org/news/46324/pgl-unveils-teams-invited-to-pgl-lodz",
-      "published": "2026-12-28T09:30:00+00:00"
+      "link": "https://www.hltv.org/news/46326/top-20-players-of-2026-niko-15",
+      "published": "2026-12-28T16:00:00+00:00"
+    },
+    {
+      "title": "Short news: Week 50",
+      "title_ru": "Короткие новости: неделя 50",
+      "summary": "Catch up with more Counter-Strike news in bite-sized pieces.",
+      "summary_ru": "Узнавайте больше новостей о Counter-Strike в коротких сводках.",
+      "image": "",
+      "source": "HLTV",
+      "category": "Команды",
+      "link": "https://www.hltv.org/news/46325/short-news-week-50",
+      "published": "2026-12-28T15:07:00+00:00"
     },
     {
       "title": "Short news: Week 49",
@@ -21,7 +32,29 @@
       "source": "HLTV",
       "category": "Команды",
       "link": "https://www.hltv.org/news/46302/short-news-week-49",
-      "published": "2026-12-27T20:23:00+00:00"
+      "published": "2026-12-28T12:35:00+00:00"
+    },
+    {
+      "title": "HLTV Prospects spotlight: syph0",
+      "title_ru": "В центре внимания HLTV Prospects: syph0",
+      "summary": "The top prospect in our ranking got the call-up after a breakout season on loan to Nemiga and will start for Spirit in the new year.",
+      "summary_ru": "Лучший перспективный игрок в нашем рейтинге получил вызов после прорывного сезона в аренде в Nemiga и начнет играть за Spirit в новом году.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/tH586-5ng7IIS1QyDouWeW.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=0%2C1%2C6216%2C4144&w=800&s=f4f17334217b8b2aa56e786cd8a0ff33",
+      "source": "HLTV",
+      "category": "Команды",
+      "link": "https://www.hltv.org/news/46317/hltv-prospects-spotlight-syph0",
+      "published": "2026-12-28T11:01:00+00:00"
+    },
+    {
+      "title": "PGL unveils teams invited to PGL Lodz",
+      "title_ru": "PGL объявляет команды, приглашенные на PGL Lodz",
+      "summary": "Spirit and Aurora are notable teams to have declined invites.",
+      "summary_ru": "Spirit и Aurora — известные команды, которые отказались от приглашений.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/S8S9l63LnoYJ8xU1AV3inp.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=474&q=75&w=800&s=719cf9131a39fde155aaa326fa459661",
+      "source": "HLTV",
+      "category": "Команды",
+      "link": "https://www.hltv.org/news/46324/pgl-unveils-teams-invited-to-pgl-lodz",
+      "published": "2026-12-28T09:30:00+00:00"
     },
     {
       "title": "Creator of the Year 2026 - Finalists Voting",
@@ -627,39 +660,6 @@
       "category": "Команды",
       "link": "https://www.hltv.org/news/46271/fl0m-bumps-prize-pool-to-50000-for-2027-mythical-lan",
       "published": "2026-12-16T20:56:00+00:00"
-    },
-    {
-      "title": "HLTV Prospects ranking: December 2026",
-      "title_ru": "Рейтинг HLTV Prospects: декабрь 2026 г.",
-      "summary": "tired73 breaks into the top 20 after his first games against high-ranked opposition.",
-      "summary_ru": "tired73 попадает в топ-20 после своих первых игр против высокорейтинговых соперников.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/tH586-5ng7IIS1QyDouWeW.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=472&q=75&rect=945%2C224%2C3897%2C2592&w=800&s=cab14649157c97616be09aad566c9995",
-      "source": "HLTV",
-      "category": "Команды",
-      "link": "https://www.hltv.org/news/46250/hltv-prospects-ranking-december-2026",
-      "published": "2026-12-16T19:30:00+00:00"
-    },
-    {
-      "title": "Streamer of the Year 2026 - Community Voting",
-      "title_ru": "Стример года — 2026: голосование сообщества",
-      "summary": "Welcome to the HLTV Awards 2026 Community voting.",
-      "summary_ru": "Добро пожаловать на голосование сообщества HLTV Awards 2026.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/-D4bI3xgQ4SdQ_wqIG13Qw.png?auto=compress&ixlib=java-2.1.0&q=75&w=800&s=7523fc89097537026b0e241a792d1bec",
-      "source": "HLTV",
-      "category": "Команды",
-      "link": "https://www.hltv.org/news/46268/streamer-of-the-year-2026-community-voting",
-      "published": "2026-12-16T19:00:00+00:00"
-    },
-    {
-      "title": "Event of the Year 2026 - Community Voting",
-      "title_ru": "Событие года — 2026 — Голосование сообщества",
-      "summary": "Welcome to the HLTV Awards 2026 Community voting.",
-      "summary_ru": "Добро пожаловать на голосование сообщества HLTV Awards 2026.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/eDYHHPFfzrkN0u9WoDIdy9.png?auto=compress&ixlib=java-2.1.0&q=75&w=800&s=0519443dbb1be5b082308e47f9e3dd05",
-      "source": "HLTV",
-      "category": "Команды",
-      "link": "https://www.hltv.org/news/46267/event-of-the-year-2026-community-voting",
-      "published": "2026-12-16T19:00:00+00:00"
     }
   ]
 }
