@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-28T02:31:26.670321+00:00",
+  "updated_at": "2026-12-28T10:38:01.464030+00:00",
   "articles": [
+    {
+      "title": "PGL unveils teams invited to PGL Lodz",
+      "title_ru": "PGL объявляет команды, приглашенные на PGL Lodz",
+      "summary": "Spirit and Aurora are notable teams to have declined invites.",
+      "summary_ru": "Spirit и Aurora — известные команды, которые отказались от приглашений.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/S8S9l63LnoYJ8xU1AV3inp.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=474&q=75&w=800&s=719cf9131a39fde155aaa326fa459661",
+      "source": "HLTV",
+      "category": "Команды",
+      "link": "https://www.hltv.org/news/46324/pgl-unveils-teams-invited-to-pgl-lodz",
+      "published": "2026-12-28T09:30:00+00:00"
+    },
     {
       "title": "Short news: Week 49",
       "title_ru": "Короткие новости: неделя 49",
@@ -648,17 +659,6 @@
       "source": "HLTV",
       "category": "Команды",
       "link": "https://www.hltv.org/news/46267/event-of-the-year-2026-community-voting",
-      "published": "2026-12-16T19:00:00+00:00"
-    },
-    {
-      "title": "Creator of the Year 2026 - Community Voting",
-      "title_ru": "Креатор года — 2026: голосование сообщества",
-      "summary": "Welcome to the HLTV Awards 2026 Community voting.",
-      "summary_ru": "Добро пожаловать на голосование сообщества HLTV Awards 2026.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/mJ3K-2iktXWgyAhZtKfV4-.png?auto=compress&ixlib=java-2.1.0&q=75&w=800&s=29ffd2ce6e959024e4089b15d16ffd9f",
-      "source": "HLTV",
-      "category": "Команды",
-      "link": "https://www.hltv.org/news/46266/creator-of-the-year-2026-community-voting",
       "published": "2026-12-16T19:00:00+00:00"
     }
   ]
