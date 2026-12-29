@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-29T11:50:37.609128+00:00",
+  "updated_at": "2026-12-29T19:24:08.925547+00:00",
   "articles": [
     {
-      "title": "Top 20 players of 2026: NiKo (15)",
-      "title_ru": "20 лучших игроков 2026 года: NiKo (15)",
-      "summary": "NiKo extends his record for most appearances on the HLTV Top 20 with his 11th consecutive placing at No. 15, becoming only the second player to make the list past the age of 29. The list is brought to you by 1xBet, SkinClub and ATK Gear.",
-      "summary_ru": "NiKo продлевает свой рекорд по количеству появлений в рейтинге HLTV Top 20, заняв 15-е место в 11-й раз подряд и став всего лишь вторым игроком, попавшим в список после 29 лет. Список представлен 1xBet, SkinClub и ATK Gear.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/gZAUbmg4DHI0QZVwGvP0nY.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=0%2C0%2C6720%2C4476&w=800&s=cfbbc9627ef8bb99082fcf928938c7c1",
+      "title": "Top 20 players of 2026: HeavyGod (14)",
+      "title_ru": "20 лучших игроков 2026 года: HeavyGod (14)",
+      "summary": "After narrowly missing out on the list in 2025, HeavyGod makes his debut on the Top 20 players by putting up impressive resistance in a tough year for G2. The list is brought to you by 1xBet, SkinClub and ATK Gear.",
+      "summary_ru": "После того как в 2025 году HeavyGod едва не попал в список, он впервые вошел в топ-20 игроков, продемонстрировав впечатляющую стойкость в непростой для G2 год. Список представлен 1xBet, SkinClub и ATK Gear.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/5jqWsEsy5coTfFwz_5xQlB.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=472&q=75&rect=1739%2C94%2C2511%2C1669&w=800&s=cd4469fb83680b47716a1269e9515434",
       "source": "HLTV",
       "category": "Команды",
-      "link": "https://www.hltv.org/news/46326/top-20-players-of-2026-niko-15",
-      "published": "2026-12-28T16:00:00+00:00"
+      "link": "https://www.hltv.org/news/46328/top-20-players-of-2026-heavygod-14",
+      "published": "2026-12-29T16:00:00+00:00"
     },
     {
       "title": "Short news: Week 50",
@@ -21,7 +21,29 @@
       "source": "HLTV",
       "category": "Команды",
       "link": "https://www.hltv.org/news/46325/short-news-week-50",
-      "published": "2026-12-28T15:07:00+00:00"
+      "published": "2026-12-29T14:37:00+00:00"
+    },
+    {
+      "title": "Dawy departs Inner Circle",
+      "title_ru": "Доуи покидает «Внутренний круг»",
+      "summary": "The Ukrainian rifler leaves the team ahead of his expected move to Astralis.",
+      "summary_ru": "Украинский райфлер покидает команду перед ожидаемым переходом в Astralis.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/drhuwwkNZMBzpRcQUc9bDj.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=472&q=75&rect=1348%2C0%2C5675%2C3775&w=800&s=a66970d6839fdc8f220662538db9865a",
+      "source": "HLTV",
+      "category": "Команды",
+      "link": "https://www.hltv.org/news/46327/dawy-departs-inner-circle",
+      "published": "2026-12-29T14:25:00+00:00"
+    },
+    {
+      "title": "Top 20 players of 2026: NiKo (15)",
+      "title_ru": "20 лучших игроков 2026 года: NiKo (15)",
+      "summary": "NiKo extends his record for most appearances on the HLTV Top 20 with his 11th consecutive placing at No. 15, becoming only the second player to make the list past the age of 29. The list is brought to you by 1xBet, SkinClub and ATK Gear.",
+      "summary_ru": "NiKo продлевает свой рекорд по количеству появлений в рейтинге HLTV Top 20, заняв 15-е место в 11-й раз подряд и став всего лишь вторым игроком, попавшим в список после 29 лет. Список представлен 1xBet, SkinClub и ATK Gear.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/gZAUbmg4DHI0QZVwGvP0nY.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=0%2C0%2C6720%2C4476&w=800&s=cfbbc9627ef8bb99082fcf928938c7c1",
+      "source": "HLTV",
+      "category": "Команды",
+      "link": "https://www.hltv.org/news/46326/top-20-players-of-2026-niko-15",
+      "published": "2026-12-28T16:00:00+00:00"
     },
     {
       "title": "Short news: Week 49",
@@ -638,28 +660,6 @@
       "category": "Команды",
       "link": "https://www.hltv.org/news/46273/sources-fokus-open-to-offers-for-players",
       "published": "2026-12-17T12:58:00+00:00"
-    },
-    {
-      "title": "The EVPs and All-Stars of PGL Major Singapore 2026",
-      "title_ru": "Самые ценные игроки и звезды турнира PGL Major Singapore 2026",
-      "summary": "KSCERATO takes top spot in the final EVP list of the year.",
-      "summary_ru": "KSCERATO занимает первое место в итоговом списке EVP года.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/9cAlvpLaoe-jYERYFumN0a.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=711%2C196%2C1051%2C700&w=800&s=3359ef53c8f938f058a9e36d89438bbf",
-      "source": "HLTV",
-      "category": "Турниры",
-      "link": "https://www.hltv.org/news/46252/the-evps-and-all-stars-of-pgl-major-singapore-2026",
-      "published": "2026-12-17T11:04:00+00:00"
-    },
-    {
-      "title": "fl0m bumps prize pool to $50,000 for 2027 Mythical LAN",
-      "title_ru": "fl0m увеличивает призовой фонд Mythical LAN 2027 до 50 000 $",
-      "summary": "The North American streamer has revealed more details about his next LAN event.",
-      "summary_ru": "Североамериканский стример раскрыл больше подробностей о своем следующем LAN-турнире.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/34kX0clFiiDIegf24WzbyL.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&w=800&s=cffd0f47187def054db22c3c37dda431",
-      "source": "HLTV",
-      "category": "Команды",
-      "link": "https://www.hltv.org/news/46271/fl0m-bumps-prize-pool-to-50000-for-2027-mythical-lan",
-      "published": "2026-12-16T20:56:00+00:00"
     }
   ]
 }
