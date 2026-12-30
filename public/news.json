@@ -1,6 +1,39 @@
 {
-  "updated_at": "2026-12-30T07:29:48.869214+00:00",
+  "updated_at": "2026-12-30T15:27:57.401638+00:00",
   "articles": [
+    {
+      "title": "Short news: Week 50",
+      "title_ru": "Короткие новости: неделя 50",
+      "summary": "Catch up with more Counter-Strike news in bite-sized pieces.",
+      "summary_ru": "Узнавайте больше новостей о Counter-Strike в коротких сводках.",
+      "image": "",
+      "source": "HLTV",
+      "category": "Команды",
+      "link": "https://www.hltv.org/news/46325/short-news-week-50",
+      "published": "2026-12-30T15:08:00+00:00"
+    },
+    {
+      "title": "n1ssim returns to paiN as IGL as biguzera takes up AWP",
+      "title_ru": "n1ssim возвращается в paiN в качестве IGL, а biguzera берет на себя роль снайпера",
+      "summary": "The Brazilian roster's overhaul continues heading into the new season.",
+      "summary_ru": "Обновление бразильского состава продолжается и в новом сезоне.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/-4staxIHTU0KqgSxZYANZ6.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=474&q=75&w=800&s=d8edd9beeb35f787f3c287175823a95e",
+      "source": "HLTV",
+      "category": "Команды",
+      "link": "https://www.hltv.org/news/46331/n1ssim-returns-to-pain-as-igl-as-biguzera-takes-up-awp",
+      "published": "2026-12-30T15:00:00+00:00"
+    },
+    {
+      "title": "GamerLegion bid REZ farewell",
+      "title_ru": "GamerLegion прощается с REZ",
+      "summary": "The Swede is rumored to be heading to Luminosity.",
+      "summary_ru": "По слухам, швед переходит в Luminosity.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/6xdD-Z92IJCahJa6WepbXJ.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&w=800&s=3ec6f7520eef96774b8489716adcb043",
+      "source": "HLTV",
+      "category": "Команды",
+      "link": "https://www.hltv.org/news/46330/gamerlegion-bid-rez-farewell",
+      "published": "2026-12-30T14:33:00+00:00"
+    },
     {
       "title": "Media: Imperial to sign felps and tomate to replace noway and chelo",
       "title_ru": "СМИ: Imperial подпишет felps и tomate вместо noway и chelo",
@@ -22,17 +55,6 @@
       "category": "Команды",
       "link": "https://www.hltv.org/news/46328/top-20-players-of-2026-heavygod-14",
       "published": "2026-12-29T16:00:00+00:00"
-    },
-    {
-      "title": "Short news: Week 50",
-      "title_ru": "Короткие новости: неделя 50",
-      "summary": "Catch up with more Counter-Strike news in bite-sized pieces.",
-      "summary_ru": "Узнавайте больше новостей о Counter-Strike в коротких сводках.",
-      "image": "",
-      "source": "HLTV",
-      "category": "Команды",
-      "link": "https://www.hltv.org/news/46325/short-news-week-50",
-      "published": "2026-12-29T14:37:00+00:00"
     },
     {
       "title": "Dawy departs Inner Circle",
@@ -638,28 +660,6 @@
       "category": "Команды",
       "link": "https://www.hltv.org/news/46275/gamerlegion-bid-farewell-to-snax",
       "published": "2026-12-17T18:50:00+00:00"
-    },
-    {
-      "title": "Rostermania tracker: Winter 2026",
-      "title_ru": "Отслеживание изменений в составах: зима 2026 года",
-      "summary": "Find all of the transfers and reports from the winter player break in one place.",
-      "summary_ru": "Все трансферы и отчеты о зимнем перерыве в одном месте.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/zJJJQPa9nJn6sOyW0S-kNE.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=474&q=75&w=800&s=e98a2d313828f9c5168db247188831ab",
-      "source": "HLTV",
-      "category": "Трансферы",
-      "link": "https://www.hltv.org/news/46270/rostermania-tracker-winter-2026",
-      "published": "2026-12-17T17:51:00+00:00"
-    },
-    {
-      "title": "ksloks' stand-in stint with Legacy concludes",
-      "title_ru": "Завершилось временное участие ksloks в команде Legacy",
-      "summary": "The Brazilian youngster's time with Legacy is over as the team continues to look for a permanent fifth.",
-      "summary_ru": "Время бразильского юноши в Legacy закончилось, и команда продолжает поиски постоянного пятого игрока.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/QXfdETZWeA9BmupbfRU76k.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&w=800&s=12c4bf75a19d36e43e38e840a8476f00",
-      "source": "HLTV",
-      "category": "Команды",
-      "link": "https://www.hltv.org/news/46274/ksloks-stand-in-stint-with-legacy-concludes",
-      "published": "2026-12-17T16:23:00+00:00"
     }
   ]
 }
