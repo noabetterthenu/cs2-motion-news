@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-29T19:24:08.925547+00:00",
+  "updated_at": "2026-12-30T00:53:03.162804+00:00",
   "articles": [
+    {
+      "title": "Media: Imperial to sign felps and tomate to replace noway and chelo",
+      "title_ru": "СМИ: Imperial подпишет felps и tomate вместо noway и chelo",
+      "summary": "The Brazilian side are reported to be on the verge of a significant overhaul.",
+      "summary_ru": "Сообщается, что бразильская команда находится на пороге серьезных изменений.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/cTUe-ctal_tA8HuLdeTzK1.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&w=800&s=7b6800576739426cf2f47eab15cea432",
+      "source": "HLTV",
+      "category": "Трансферы",
+      "link": "https://www.hltv.org/news/46329/media-imperial-to-sign-felps-and-tomate-to-replace-noway-and-chelo",
+      "published": "2026-12-29T20:45:00+00:00"
+    },
     {
       "title": "Top 20 players of 2026: HeavyGod (14)",
       "title_ru": "20 лучших игроков 2026 года: HeavyGod (14)",
@@ -649,17 +660,6 @@
       "category": "Команды",
       "link": "https://www.hltv.org/news/46274/ksloks-stand-in-stint-with-legacy-concludes",
       "published": "2026-12-17T16:23:00+00:00"
-    },
-    {
-      "title": "Sources: FOKUS open to offers for players",
-      "title_ru": "Источники: FOKUS открыт для предложений по игрокам",
-      "summary": "Uncertainty surrounds the German organization's team going into 2027.",
-      "summary_ru": "Существует неопределенность в отношении состава команды немецкой организации на 2027 год.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/7uYcMkP5WNPXSr3fpcG8h7.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=474&q=75&w=800&s=12011560ae3a86ecc3bc897ff12a2f52",
-      "source": "HLTV",
-      "category": "Команды",
-      "link": "https://www.hltv.org/news/46273/sources-fokus-open-to-offers-for-players",
-      "published": "2026-12-17T12:58:00+00:00"
     }
   ]
 }
