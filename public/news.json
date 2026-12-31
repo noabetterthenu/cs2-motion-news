@@ -1,17 +1,6 @@
 {
-  "updated_at": "2026-12-30T21:33:20.399432+00:00",
+  "updated_at": "2026-12-31T02:02:07.574425+00:00",
   "articles": [
-    {
-      "title": "B8 bench alex666",
-      "title_ru": "",
-      "summary": "The team's captain is out of the roster after taking over leadership duties last year.",
-      "summary_ru": "",
-      "image": "https://img-cdn.hltv.org/gallerypicture/rHyiWugKxDMzGEDE52kxhq.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=0%2C0%2C8192%2C5457&w=800&s=35e63eb0c8922cba683e39866a96e841",
-      "source": "HLTV",
-      "category": "Трансферы",
-      "link": "https://www.hltv.org/news/46333/b8-bench-alex666",
-      "published": "2026-12-30T19:47:00+00:00"
-    },
     {
       "title": "Short news: Week 50",
       "title_ru": "Короткие новости: неделя 50",
@@ -21,13 +10,24 @@
       "source": "HLTV",
       "category": "Команды",
       "link": "https://www.hltv.org/news/46325/short-news-week-50",
-      "published": "2026-12-30T18:24:00+00:00"
+      "published": "2026-12-30T22:17:00+00:00"
+    },
+    {
+      "title": "B8 bench alex666",
+      "title_ru": "Скамейка B8 alex666",
+      "summary": "The team's captain is out of the roster after taking over leadership duties last year.",
+      "summary_ru": "Капитан команды выбыл из состава после того, как в прошлом году взял на себя обязанности лидера.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/rHyiWugKxDMzGEDE52kxhq.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=0%2C0%2C8192%2C5457&w=800&s=35e63eb0c8922cba683e39866a96e841",
+      "source": "HLTV",
+      "category": "Трансферы",
+      "link": "https://www.hltv.org/news/46333/b8-bench-alex666",
+      "published": "2026-12-30T19:47:00+00:00"
     },
     {
       "title": "Top 20 players of 2026: makazze (13)",
-      "title_ru": "",
+      "title_ru": "20 лучших игроков 2026 года: makazze (13)",
       "summary": "The Kosovan player makes his first incursion into the Top 20 Players of the Year ranking after maintaining a superb floor and hitting extraordinary peaks in his first full year at tier one. The list is brought to you by 1xBet, SkinClub and ATK Gear.",
-      "summary_ru": "",
+      "summary_ru": "Игрок из Косово впервые вошел в рейтинг 20 лучших игроков года, продемонстрировав стабильно высокий уровень и достигнув выдающихся результатов в свой первый полный год в высшем дивизионе. Список представлен 1xBet, SkinClub и ATK Gear.",
       "image": "https://img-cdn.hltv.org/gallerypicture/RV6YQV9PWidPzlcbS3gXjs.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=0%2C0%2C5850%2C3897&w=800&s=f54589d66d287ef7d294fed472369fed",
       "source": "HLTV",
       "category": "Команды",
