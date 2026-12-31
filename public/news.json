@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-31T02:02:07.574425+00:00",
+  "updated_at": "2026-12-31T09:39:48.755062+00:00",
   "articles": [
+    {
+      "title": "TYLOO confirm z4KR signing",
+      "title_ru": "TYLOO подтверждают подписание контракта с z4KR",
+      "summary": "The Chinese AWPer embarks on a new challenge after over seven years with Lynn Vision.",
+      "summary_ru": "Китайский AWP-игрок принимает новый вызов после более чем семи лет, проведенных в Lynn Vision.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/_AZBu6UaVP2ZZiOz6Vxvp0.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&w=800&s=a900a0b12b193a736901209fb0fcfdfe",
+      "source": "HLTV",
+      "category": "Команды",
+      "link": "https://www.hltv.org/news/46334/tyloo-confirm-z4kr-signing",
+      "published": "2026-12-31T09:04:00+00:00"
+    },
     {
       "title": "Short news: Week 50",
       "title_ru": "Короткие новости: неделя 50",
@@ -649,17 +660,6 @@
       "category": "Команды",
       "link": "https://www.hltv.org/news/46277/sources-legacy-set-to-unveil-huasopeek",
       "published": "2026-12-18T12:23:00+00:00"
-    },
-    {
-      "title": "OG CS' legal entity files for bankruptcy",
-      "title_ru": "Юридическое лицо OG CS подает заявление о банкротстве",
-      "summary": "The organization's time in the game appears to be coming to an end.",
-      "summary_ru": "Похоже, что время организации в игре подходит к концу.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/ruCCFWzDVm__8u-zWW3gUU.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&w=800&s=78a83d42942184f2e31fd7f2ccf025f2",
-      "source": "HLTV",
-      "category": "Команды",
-      "link": "https://www.hltv.org/news/46276/og-cs-legal-entity-files-for-bankruptcy",
-      "published": "2026-12-18T09:15:00+00:00"
     }
   ]
 }
