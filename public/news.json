@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T11:58:48.677097+00:00",
+  "updated_at": "2027-01-01T19:30:51.526765+00:00",
   "articles": [
     {
       "title": "Short news: Week 50",
@@ -10,7 +10,51 @@
       "source": "HLTV",
       "category": "Команды",
       "link": "https://www.hltv.org/news/46325/short-news-week-50",
-      "published": "2027-01-01T10:20:00+00:00"
+      "published": "2027-01-01T17:50:00+00:00"
+    },
+    {
+      "title": "Top 20 players of 2026: Introduction",
+      "title_ru": "20 лучших игроков 2026 года: введение",
+      "summary": "The countdown of the top 20 players of the year is underway. The list is brought to you by 1xBet, SkinClub and ATK Gear.",
+      "summary_ru": "Обратный отсчет начнется немного раньше обычного — 23 декабря в  17:00 .",
+      "image": "https://img-cdn.hltv.org/gallerypicture/Tu6_RX4bJxrjMdthPYHSHP.png?auto=compress&ixlib=java-2.1.0&q=75&rect=150%2C0%2C1620%2C1080&w=800&s=1fdd5ea499213513f9e9da995718ffdb",
+      "source": "HLTV",
+      "category": "Команды",
+      "link": "https://www.hltv.org/news/46291/top-20-players-of-2026-introduction",
+      "published": "2027-01-01T16:00:00+00:00"
+    },
+    {
+      "title": "Top 20 players of 2026: b1t (11)",
+      "title_ru": "20 лучших игроков 2026 года: b1t (11)",
+      "summary": "The Ukrainian rifler makes the Top 20 Players of the Year ranking for the fifth time in his career after a year of incredible event-to-event consistency. The list is brought to you by 1xBet, SkinClub and ATK Gear.",
+      "summary_ru": "Украинский райфлер пятый раз в своей карьере входит в рейтинг 20 лучших игроков года после года невероятной стабильности от турнира к турниру. Список представлен 1xBet, SkinClub и ATK Gear.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/0QfHOlRNHVHYaZ7aXh7weR.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=472&q=75&rect=1514%2C245%2C2661%2C1768&w=800&s=9c40738a4a7e39a4f9ffe6bc3edd84f6",
+      "source": "HLTV",
+      "category": "Команды",
+      "link": "https://www.hltv.org/news/46341/top-20-players-of-2026-b1t-11",
+      "published": "2027-01-01T16:00:00+00:00"
+    },
+    {
+      "title": "JBOEN returns to BIG to replace gr1ks*",
+      "title_ru": "JBOEN возвращается в BIG, чтобы заменить gr1ks*",
+      "summary": "The Dane has been promoted to the main roster after a successful stint at FaZe.",
+      "summary_ru": "Датчанин был переведен в основной состав после успешного выступления в FaZe.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/dZfHOnoF9QsFz9mFXYJsA-.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=472&q=75&rect=1313%2C0%2C6167%2C4103&w=800&s=491ed743dc99f6fd951a35950a0fd23b",
+      "source": "HLTV",
+      "category": "Команды",
+      "link": "https://www.hltv.org/news/46340/jboen-returns-to-big-to-replace-gr1ks",
+      "published": "2027-01-01T14:35:00+00:00"
+    },
+    {
+      "title": "fear renews deal at fnatic",
+      "title_ru": "Fear продлевает контракт с Fnatic",
+      "summary": "The new ownership have moved swiftly to secure their skipper's future.",
+      "summary_ru": "Новые владельцы быстро приняли меры, чтобы обеспечить будущее своего капитана.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/UJ1rKFl4XKUA_WPUdhTzri.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=472&q=75&rect=1527%2C0%2C4526%2C3010&w=800&s=534194e1f3f621a480d1eed657c43f1f",
+      "source": "HLTV",
+      "category": "Команды",
+      "link": "https://www.hltv.org/news/46339/fear-renews-deal-at-fnatic",
+      "published": "2027-01-01T13:40:00+00:00"
     },
     {
       "title": "Top 20 players of 2026: Spinx (12)",
@@ -253,17 +297,6 @@
       "category": "Турниры",
       "link": "https://www.hltv.org/news/46314/hltv-awards-2026-community-award-finalists-revealed",
       "published": "2026-12-27T18:30:00+00:00"
-    },
-    {
-      "title": "Top 20 players of 2026: Introduction",
-      "title_ru": "20 лучших игроков 2026 года: введение",
-      "summary": "The countdown of the top 20 players of the year is underway. The list is brought to you by 1xBet, SkinClub and ATK Gear.",
-      "summary_ru": "Обратный отсчет начнется немного раньше обычного — 23 декабря в  17:00 .",
-      "image": "https://img-cdn.hltv.org/gallerypicture/Tu6_RX4bJxrjMdthPYHSHP.png?auto=compress&ixlib=java-2.1.0&q=75&rect=150%2C0%2C1620%2C1080&w=800&s=1fdd5ea499213513f9e9da995718ffdb",
-      "source": "HLTV",
-      "category": "Команды",
-      "link": "https://www.hltv.org/news/46291/top-20-players-of-2026-introduction",
-      "published": "2026-12-27T16:00:00+00:00"
     },
     {
       "title": "Top 20 players of 2026: Wicadia (16)",
@@ -627,39 +660,6 @@
       "category": "Трансферы",
       "link": "https://www.hltv.org/news/46284/media-wildcard-bench-team-amid-contract-renegotiation",
       "published": "2026-12-18T22:00:00+00:00"
-    },
-    {
-      "title": "Sources: NAVI in talks over Twistzz transfer",
-      "title_ru": "Источники: NAVI ведут переговоры о трансфере Twistzz",
-      "summary": "The Canadian player's second FaZe stint could be coming to an end.",
-      "summary_ru": "Второй этап карьеры канадского игрока в FaZe может подойти к концу.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/TD8Hoim7PBXyuTA0vZk1Zt.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=474&q=75&w=800&s=fd0ee6d305230c77ffaaf1dea2e0f2b6",
-      "source": "HLTV",
-      "category": "Трансферы",
-      "link": "https://www.hltv.org/news/46283/sources-navi-in-talks-over-twistzz-transfer",
-      "published": "2026-12-18T21:27:00+00:00"
-    },
-    {
-      "title": "marcelolsm2 takes $5,000 Fantasy Fall Season grand prize; NartOutHere wins Celebrity League",
-      "title_ru": "marcelolsm2 получает главный приз осеннего сезона фэнтези-лиг в размере 5000 $; NartOutHere побеждает в лиге знаменитостей",
-      "summary": "Another $10,000 has been awarded to the best Fantasy players across the Fall Season.",
-      "summary_ru": "Еще 10 000 $ были присуждены лучшим игрокам Fantasy в осеннем сезоне.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/zOWkGhSu4jic_WS6wNTBoQ.png?auto=compress&ixlib=java-2.1.0&q=75&rect=159%2C0%2C1514%2C1008&w=800&s=2919a9e068c6ebe2d4dee3e52e2c6bc4",
-      "source": "HLTV",
-      "category": "Команды",
-      "link": "https://www.hltv.org/news/46282/marcelolsm2-takes-5000-fantasy-fall-season-grand-prize-nartouthere-wins-celebrity-league",
-      "published": "2026-12-18T21:00:00+00:00"
-    },
-    {
-      "title": "Why Falcons failed to recapture the Cologne magic in Singapore",
-      "title_ru": "Почему Falcons не удалось повторить свой успех в Кёльне в Сингапуре",
-      "summary": "Lighting up the path to a Major trophy takes more than one star burning bright.",
-      "summary_ru": "Чтобы осветить путь к главному трофею, одной ярко горящей звезды недостаточно.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/p3Eg2zhG-cD21iSntcSIDQ.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&w=800&s=63b48eb596899af56bc7d72a74b2591a",
-      "source": "HLTV",
-      "category": "Команды",
-      "link": "https://www.hltv.org/news/46217/why-falcons-failed-to-recapture-the-cologne-magic-in-singapore",
-      "published": "2026-12-18T19:00:00+00:00"
     }
   ]
 }
