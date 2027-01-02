@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T07:35:33.742347+00:00",
+  "updated_at": "2027-01-02T14:57:19.245867+00:00",
   "articles": [
     {
       "title": "Short news: Week 50",
@@ -10,7 +10,18 @@
       "source": "HLTV",
       "category": "Команды",
       "link": "https://www.hltv.org/news/46325/short-news-week-50",
-      "published": "2027-01-01T21:33:00+00:00"
+      "published": "2027-01-02T10:08:00+00:00"
+    },
+    {
+      "title": "Luminosity bench AZUWU",
+      "title_ru": "Стенд для измерения яркости AZUWU",
+      "summary": "The British rifler moves to inactivity ahead of the 2027 season.",
+      "summary_ru": "Британский стрелок переходит в статус неактивного игрока перед сезоном 2027 года.",
+      "image": "https://img-cdn.hltv.org/gallerypicture/-M1PDvLOFcLYkXGch_ogEZ.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&rect=1900%2C0%2C3680%2C2450&w=800&s=fc72b0f3b7c2074826818ef1d49218fa",
+      "source": "HLTV",
+      "category": "Трансферы",
+      "link": "https://www.hltv.org/news/46343/luminosity-bench-azuwu",
+      "published": "2027-01-02T09:27:00+00:00"
     },
     {
       "title": "splawik departs Wildcard",
@@ -649,17 +660,6 @@
       "category": "Команды",
       "link": "https://www.hltv.org/news/46286/media-mibr-target-nikodeon",
       "published": "2026-12-19T17:37:00+00:00"
-    },
-    {
-      "title": "HLTV Awards 2026 panel: Who votes and how it works",
-      "title_ru": "Жюри HLTV Awards 2026: кто голосует и как это работает",
-      "summary": "Thirty-five experts have been assembled to decide on seven awards.",
-      "summary_ru": "Для определения семи победителей было собрано тридцать пять экспертов.",
-      "image": "https://img-cdn.hltv.org/gallerypicture/cKK1LPfJjAqo1mXyHU6O3J.png?auto=compress&ixlib=java-2.1.0&q=75&rect=283%2C0%2C1619%2C1080&w=800&s=4df680d5c7e22cb06f827cb854dc2283",
-      "source": "HLTV",
-      "category": "Команды",
-      "link": "https://www.hltv.org/news/46258/hltv-awards-2026-panel-who-votes-and-how-it-works",
-      "published": "2026-12-19T11:02:00+00:00"
     }
   ]
 }
