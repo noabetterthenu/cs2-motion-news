@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T20:39:54.973907+00:00",
+  "updatedAt": "2027-01-02T01:41:59.554266+00:00",
   "live": [],
   "upcoming": [
     {
@@ -56,8 +56,8 @@
       ],
       "vodLinks": [],
       "source": "cito",
-      "lastSyncedAt": "2027-01-01T20:22:48.937Z",
-      "lastVerified": "2027-01-01T20:22:48.937Z",
+      "lastSyncedAt": "2027-01-02T01:17:05.463Z",
+      "lastVerified": "2027-01-02T01:17:05.463Z",
       "confidence": "high",
       "event": {
         "id": "cs2-event-9580",
@@ -201,7 +201,7 @@
         ],
         "startsAt": "2027-01-02T00:00:00.000Z",
         "endsAt": "2027-01-04T23:59:59.000Z",
-        "status": "upcoming",
+        "status": "live",
         "tier": "B",
         "prestigeScore": 55,
         "region": "Asia",
@@ -210,8 +210,8 @@
         "streamLinks": null,
         "vodLinks": null,
         "source": "cito",
-        "lastSyncedAt": "2027-01-01T20:35:07.939Z",
-        "lastVerified": "2027-01-01T20:35:07.939Z",
+        "lastSyncedAt": "2027-01-02T01:40:04.927Z",
+        "lastVerified": "2027-01-02T01:40:04.927Z",
         "confidence": "high",
         "eventId": "cs2-event-9580",
         "logoUrl": "https://api.citoapi.com/api/v1/public/images/cs2/logos/0e00740526f92178cba6c1cd5d04d9cd.avif",
@@ -228,8 +228,8 @@
         "region": "Asia",
         "worldRanking": 58,
         "source": "cito",
-        "lastSyncedAt": "2027-01-01T20:22:48.689Z",
-        "lastVerified": "2027-01-01T20:22:48.689Z",
+        "lastSyncedAt": "2027-01-02T01:17:05.193Z",
+        "lastVerified": "2027-01-02T01:17:05.193Z",
         "confidence": "high",
         "worldRankingStatus": "ranked",
         "vrsRanking": 54,
@@ -248,8 +248,8 @@
         "region": "Asia",
         "worldRanking": 106,
         "source": "cito",
-        "lastSyncedAt": "2027-01-01T20:22:48.801Z",
-        "lastVerified": "2027-01-01T20:22:48.801Z",
+        "lastSyncedAt": "2027-01-02T01:17:05.307Z",
+        "lastVerified": "2027-01-02T01:17:05.307Z",
         "confidence": "high",
         "worldRankingStatus": "ranked",
         "vrsRanking": 141,
@@ -270,7 +270,7 @@
           "team2Halves": null,
           "winnerTeamId": null,
           "durationRounds": null,
-          "lastSyncedAt": "2027-01-01T20:22:49.075Z",
+          "lastSyncedAt": "2027-01-02T01:17:05.602Z",
           "playerStats": [],
           "bombEvents": [],
           "bombStats": [],
@@ -305,7 +305,8 @@
             "playerStats": {
               "dataAvailable": false,
               "unavailableReason": "map_not_played",
-              "message": "This map was listed as a placeholder or was not played, so player stat rows are not expected."
+              "message": "This map was listed as a placeholder or was not played, so player stat rows are not expected.",
+              "availabilityStatus": "not_played"
             }
           }
         },
@@ -321,7 +322,7 @@
           "team2Halves": null,
           "winnerTeamId": null,
           "durationRounds": null,
-          "lastSyncedAt": "2027-01-01T20:22:49.135Z",
+          "lastSyncedAt": "2027-01-02T01:17:05.666Z",
           "playerStats": [],
           "bombEvents": [],
           "bombStats": [],
@@ -356,7 +357,8 @@
             "playerStats": {
               "dataAvailable": false,
               "unavailableReason": "map_not_played",
-              "message": "This map was listed as a placeholder or was not played, so player stat rows are not expected."
+              "message": "This map was listed as a placeholder or was not played, so player stat rows are not expected.",
+              "availabilityStatus": "not_played"
             }
           }
         },
@@ -372,7 +374,7 @@
           "team2Halves": null,
           "winnerTeamId": null,
           "durationRounds": null,
-          "lastSyncedAt": "2027-01-01T20:22:49.169Z",
+          "lastSyncedAt": "2027-01-02T01:17:05.703Z",
           "playerStats": [],
           "bombEvents": [],
           "bombStats": [],
@@ -407,7 +409,8 @@
             "playerStats": {
               "dataAvailable": false,
               "unavailableReason": "map_not_played",
-              "message": "This map was listed as a placeholder or was not played, so player stat rows are not expected."
+              "message": "This map was listed as a placeholder or was not played, so player stat rows are not expected.",
+              "availabilityStatus": "not_played"
             }
           }
         }
@@ -435,7 +438,9 @@
       "dataAvailability": {
         "playerStats": {
           "dataAvailable": false,
-          "unavailableReason": "not_played"
+          "unavailableReason": "not_played",
+          "availabilityStatus": "not_played",
+          "retryable": true
         }
       },
       "vetoStatus": "pending",
@@ -497,8 +502,8 @@
       ],
       "vodLinks": [],
       "source": "cito",
-      "lastSyncedAt": "2027-01-01T20:22:52.017Z",
-      "lastVerified": "2027-01-01T20:22:52.017Z",
+      "lastSyncedAt": "2027-01-02T01:17:08.430Z",
+      "lastVerified": "2027-01-02T01:17:08.430Z",
       "confidence": "high",
       "event": {
         "id": "cs2-event-9580",
@@ -642,7 +647,7 @@
         ],
         "startsAt": "2027-01-02T00:00:00.000Z",
         "endsAt": "2027-01-04T23:59:59.000Z",
-        "status": "upcoming",
+        "status": "live",
         "tier": "B",
         "prestigeScore": 55,
         "region": "Asia",
@@ -651,8 +656,8 @@
         "streamLinks": null,
         "vodLinks": null,
         "source": "cito",
-        "lastSyncedAt": "2027-01-01T20:35:07.939Z",
-        "lastVerified": "2027-01-01T20:35:07.939Z",
+        "lastSyncedAt": "2027-01-02T01:40:04.927Z",
+        "lastVerified": "2027-01-02T01:40:04.927Z",
         "confidence": "high",
         "eventId": "cs2-event-9580",
         "logoUrl": "https://api.citoapi.com/api/v1/public/images/cs2/logos/0e00740526f92178cba6c1cd5d04d9cd.avif",
@@ -669,8 +674,8 @@
         "region": "Asia",
         "worldRanking": 84,
         "source": "cito",
-        "lastSyncedAt": "2027-01-01T20:33:11.954Z",
-        "lastVerified": "2027-01-01T20:33:11.954Z",
+        "lastSyncedAt": "2027-01-02T01:39:24.031Z",
+        "lastVerified": "2027-01-02T01:39:24.031Z",
         "confidence": "high",
         "worldRankingStatus": "ranked",
         "vrsRanking": 56,
@@ -691,8 +696,8 @@
         "region": "Asia",
         "worldRanking": 124,
         "source": "cito",
-        "lastSyncedAt": "2027-01-01T20:32:47.854Z",
-        "lastVerified": "2027-01-01T20:32:47.854Z",
+        "lastSyncedAt": "2027-01-02T01:32:15.303Z",
+        "lastVerified": "2027-01-02T01:32:15.303Z",
         "confidence": "high",
         "worldRankingStatus": "ranked",
         "vrsRanking": 146,
@@ -713,7 +718,7 @@
           "team2Halves": null,
           "winnerTeamId": null,
           "durationRounds": null,
-          "lastSyncedAt": "2027-01-01T20:22:52.127Z",
+          "lastSyncedAt": "2027-01-02T01:17:08.540Z",
           "playerStats": [],
           "bombEvents": [],
           "bombStats": [],
@@ -748,7 +753,8 @@
             "playerStats": {
               "dataAvailable": false,
               "unavailableReason": "map_not_played",
-              "message": "This map was listed as a placeholder or was not played, so player stat rows are not expected."
+              "message": "This map was listed as a placeholder or was not played, so player stat rows are not expected.",
+              "availabilityStatus": "not_played"
             }
           }
         },
@@ -764,7 +770,7 @@
           "team2Halves": null,
           "winnerTeamId": null,
           "durationRounds": null,
-          "lastSyncedAt": "2027-01-01T20:22:52.160Z",
+          "lastSyncedAt": "2027-01-02T01:17:08.571Z",
           "playerStats": [],
           "bombEvents": [],
           "bombStats": [],
@@ -799,7 +805,8 @@
             "playerStats": {
               "dataAvailable": false,
               "unavailableReason": "map_not_played",
-              "message": "This map was listed as a placeholder or was not played, so player stat rows are not expected."
+              "message": "This map was listed as a placeholder or was not played, so player stat rows are not expected.",
+              "availabilityStatus": "not_played"
             }
           }
         },
@@ -815,7 +822,7 @@
           "team2Halves": null,
           "winnerTeamId": null,
           "durationRounds": null,
-          "lastSyncedAt": "2027-01-01T20:22:52.191Z",
+          "lastSyncedAt": "2027-01-02T01:17:08.602Z",
           "playerStats": [],
           "bombEvents": [],
           "bombStats": [],
@@ -850,7 +857,8 @@
             "playerStats": {
               "dataAvailable": false,
               "unavailableReason": "map_not_played",
-              "message": "This map was listed as a placeholder or was not played, so player stat rows are not expected."
+              "message": "This map was listed as a placeholder or was not played, so player stat rows are not expected.",
+              "availabilityStatus": "not_played"
             }
           }
         }
@@ -878,7 +886,9 @@
       "dataAvailability": {
         "playerStats": {
           "dataAvailable": false,
-          "unavailableReason": "not_played"
+          "unavailableReason": "not_played",
+          "availabilityStatus": "not_played",
+          "retryable": true
         }
       },
       "vetoStatus": "pending",
@@ -952,8 +962,8 @@
       ],
       "vodLinks": [],
       "source": "cito",
-      "lastSyncedAt": "2027-01-01T20:22:53.885Z",
-      "lastVerified": "2027-01-01T20:22:53.885Z",
+      "lastSyncedAt": "2027-01-02T01:17:10.579Z",
+      "lastVerified": "2027-01-02T01:17:10.579Z",
       "confidence": "high",
       "event": {
         "id": "cs2-event-9580",
@@ -1097,7 +1107,7 @@
         ],
         "startsAt": "2027-01-02T00:00:00.000Z",
         "endsAt": "2027-01-04T23:59:59.000Z",
-        "status": "upcoming",
+        "status": "live",
         "tier": "B",
         "prestigeScore": 55,
         "region": "Asia",
@@ -1106,8 +1116,8 @@
         "streamLinks": null,
         "vodLinks": null,
         "source": "cito",
-        "lastSyncedAt": "2027-01-01T20:35:07.939Z",
-        "lastVerified": "2027-01-01T20:35:07.939Z",
+        "lastSyncedAt": "2027-01-02T01:40:04.927Z",
+        "lastVerified": "2027-01-02T01:40:04.927Z",
         "confidence": "high",
         "eventId": "cs2-event-9580",
         "logoUrl": "https://api.citoapi.com/api/v1/public/images/cs2/logos/0e00740526f92178cba6c1cd5d04d9cd.avif",
@@ -1124,8 +1134,8 @@
         "region": "Asia",
         "worldRanking": 34,
         "source": "cito",
-        "lastSyncedAt": "2027-01-01T20:30:56.148Z",
-        "lastVerified": "2027-01-01T20:30:56.148Z",
+        "lastSyncedAt": "2027-01-02T01:40:48.559Z",
+        "lastVerified": "2027-01-02T01:40:48.559Z",
         "confidence": "high",
         "worldRankingStatus": "ranked",
         "vrsRanking": 48,
@@ -1144,8 +1154,8 @@
         "region": "Oceania",
         "worldRanking": null,
         "source": "cito",
-        "lastSyncedAt": "2027-01-01T20:22:53.750Z",
-        "lastVerified": "2027-01-01T20:22:53.750Z",
+        "lastSyncedAt": "2027-01-02T01:17:10.438Z",
+        "lastVerified": "2027-01-02T01:17:10.438Z",
         "confidence": "high",
         "worldRankingStatus": "not_ranked",
         "vrsRanking": 350,
@@ -1166,7 +1176,7 @@
           "team2Halves": null,
           "winnerTeamId": null,
           "durationRounds": null,
-          "lastSyncedAt": "2027-01-01T20:22:53.996Z",
+          "lastSyncedAt": "2027-01-02T01:17:10.689Z",
           "playerStats": [],
           "bombEvents": [],
           "bombStats": [],
@@ -1201,7 +1211,8 @@
             "playerStats": {
               "dataAvailable": false,
               "unavailableReason": "map_not_played",
-              "message": "This map was listed as a placeholder or was not played, so player stat rows are not expected."
+              "message": "This map was listed as a placeholder or was not played, so player stat rows are not expected.",
+              "availabilityStatus": "not_played"
             }
           }
         },
@@ -1217,7 +1228,7 @@
           "team2Halves": null,
           "winnerTeamId": null,
           "durationRounds": null,
-          "lastSyncedAt": "2027-01-01T20:22:54.029Z",
+          "lastSyncedAt": "2027-01-02T01:17:10.719Z",
           "playerStats": [],
           "bombEvents": [],
           "bombStats": [],
@@ -1252,7 +1263,8 @@
             "playerStats": {
               "dataAvailable": false,
               "unavailableReason": "map_not_played",
-              "message": "This map was listed as a placeholder or was not played, so player stat rows are not expected."
+              "message": "This map was listed as a placeholder or was not played, so player stat rows are not expected.",
+              "availabilityStatus": "not_played"
             }
           }
         },
@@ -1268,7 +1280,7 @@
           "team2Halves": null,
           "winnerTeamId": null,
           "durationRounds": null,
-          "lastSyncedAt": "2027-01-01T20:22:54.060Z",
+          "lastSyncedAt": "2027-01-02T01:17:10.750Z",
           "playerStats": [],
           "bombEvents": [],
           "bombStats": [],
@@ -1303,7 +1315,8 @@
             "playerStats": {
               "dataAvailable": false,
               "unavailableReason": "map_not_played",
-              "message": "This map was listed as a placeholder or was not played, so player stat rows are not expected."
+              "message": "This map was listed as a placeholder or was not played, so player stat rows are not expected.",
+              "availabilityStatus": "not_played"
             }
           }
         }
@@ -1331,7 +1344,9 @@
       "dataAvailability": {
         "playerStats": {
           "dataAvailable": false,
-          "unavailableReason": "not_played"
+          "unavailableReason": "not_played",
+          "availabilityStatus": "not_played",
+          "retryable": true
         }
       },
       "vetoStatus": "pending",
@@ -1367,12 +1382,6 @@
       "vetoOrder": [],
       "streamLinks": [
         {
-          "url": "https://www.twitch.tv/redcs",
-          "label": null,
-          "language": null,
-          "platform": "twitch"
-        },
-        {
           "url": "https://www.twitch.tv/zonixxcs",
           "label": null,
           "language": null,
@@ -1385,6 +1394,12 @@
           "platform": "twitch"
         },
         {
+          "url": "https://www.twitch.tv/CS2_maincast",
+          "label": null,
+          "language": null,
+          "platform": "twitch"
+        },
+        {
           "url": "https://www.twitch.tv/97zoner",
           "label": null,
           "language": null,
@@ -1392,6 +1407,18 @@
         },
         {
           "url": "https://www.twitch.tv/i_am_handy",
+          "label": null,
+          "language": null,
+          "platform": "twitch"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=6d6PqN1uFgo",
+          "label": null,
+          "language": null,
+          "platform": "youtube"
+        },
+        {
+          "url": "https://www.twitch.tv/redcs",
           "label": null,
           "language": null,
           "platform": "twitch"
@@ -1441,8 +1468,8 @@
       ],
       "vodLinks": [],
       "source": "cito",
-      "lastSyncedAt": "2027-01-01T20:22:55.789Z",
-      "lastVerified": "2027-01-01T20:22:55.789Z",
+      "lastSyncedAt": "2027-01-02T01:17:12.636Z",
+      "lastVerified": "2027-01-02T01:17:12.636Z",
       "confidence": "high",
       "event": {
         "id": "cs2-event-9601",
@@ -1586,7 +1613,7 @@
         ],
         "startsAt": "2027-01-02T00:00:00.000Z",
         "endsAt": "2027-01-04T23:59:59.000Z",
-        "status": "upcoming",
+        "status": "live",
         "tier": "B",
         "prestigeScore": 55,
         "region": "Europe",
@@ -1595,8 +1622,8 @@
         "streamLinks": null,
         "vodLinks": null,
         "source": "cito",
-        "lastSyncedAt": "2027-01-01T20:35:07.325Z",
-        "lastVerified": "2027-01-01T20:35:07.325Z",
+        "lastSyncedAt": "2027-01-02T01:40:02.922Z",
+        "lastVerified": "2027-01-02T01:40:02.922Z",
         "confidence": "high",
         "eventId": "cs2-event-9601",
         "logoUrl": "https://api.citoapi.com/api/v1/public/images/cs2/logos/b5210ee661808d6f25a5ff8acec72743.webp",
@@ -1613,8 +1640,8 @@
         "region": "Europe",
         "worldRanking": 24,
         "source": "cito",
-        "lastSyncedAt": "2027-01-01T20:22:55.488Z",
-        "lastVerified": "2027-01-01T20:22:55.488Z",
+        "lastSyncedAt": "2027-01-02T01:17:12.321Z",
+        "lastVerified": "2027-01-02T01:17:12.321Z",
         "confidence": "high",
         "worldRankingStatus": "ranked",
         "vrsRanking": 22,
@@ -1635,8 +1662,8 @@
         "region": null,
         "worldRanking": null,
         "source": "cito",
-        "lastSyncedAt": "2027-01-01T20:22:55.655Z",
-        "lastVerified": "2027-01-01T20:22:55.655Z",
+        "lastSyncedAt": "2027-01-02T01:17:12.495Z",
+        "lastVerified": "2027-01-02T01:17:12.495Z",
         "confidence": "high",
         "worldRankingStatus": "not_ranked",
         "vrsRanking": null,
@@ -1657,7 +1684,7 @@
           "team2Halves": null,
           "winnerTeamId": null,
           "durationRounds": null,
-          "lastSyncedAt": "2027-01-01T20:22:55.928Z",
+          "lastSyncedAt": "2027-01-02T01:17:12.745Z",
           "playerStats": [],
           "bombEvents": [],
           "bombStats": [],
@@ -1692,7 +1719,8 @@
             "playerStats": {
               "dataAvailable": false,
               "unavailableReason": "map_not_played",
-              "message": "This map was listed as a placeholder or was not played, so player stat rows are not expected."
+              "message": "This map was listed as a placeholder or was not played, so player stat rows are not expected.",
+              "availabilityStatus": "not_played"
             }
           }
         },
@@ -1708,7 +1736,7 @@
           "team2Halves": null,
           "winnerTeamId": null,
           "durationRounds": null,
-          "lastSyncedAt": "2027-01-01T20:22:55.958Z",
+          "lastSyncedAt": "2027-01-02T01:17:12.776Z",
           "playerStats": [],
           "bombEvents": [],
           "bombStats": [],
@@ -1743,7 +1771,8 @@
             "playerStats": {
               "dataAvailable": false,
               "unavailableReason": "map_not_played",
-              "message": "This map was listed as a placeholder or was not played, so player stat rows are not expected."
+              "message": "This map was listed as a placeholder or was not played, so player stat rows are not expected.",
+              "availabilityStatus": "not_played"
             }
           }
         },
@@ -1759,7 +1788,7 @@
           "team2Halves": null,
           "winnerTeamId": null,
           "durationRounds": null,
-          "lastSyncedAt": "2027-01-01T20:22:55.988Z",
+          "lastSyncedAt": "2027-01-02T01:17:12.805Z",
           "playerStats": [],
           "bombEvents": [],
           "bombStats": [],
@@ -1794,7 +1823,8 @@
             "playerStats": {
               "dataAvailable": false,
               "unavailableReason": "map_not_played",
-              "message": "This map was listed as a placeholder or was not played, so player stat rows are not expected."
+              "message": "This map was listed as a placeholder or was not played, so player stat rows are not expected.",
+              "availabilityStatus": "not_played"
             }
           }
         }
@@ -1822,7 +1852,9 @@
       "dataAvailability": {
         "playerStats": {
           "dataAvailable": false,
-          "unavailableReason": "not_played"
+          "unavailableReason": "not_played",
+          "availabilityStatus": "not_played",
+          "retryable": true
         }
       },
       "vetoStatus": "pending",
@@ -1866,8 +1898,8 @@
       ],
       "vodLinks": [],
       "source": "cito",
-      "lastSyncedAt": "2027-01-01T20:22:58.331Z",
-      "lastVerified": "2027-01-01T20:22:58.331Z",
+      "lastSyncedAt": "2027-01-02T01:17:14.859Z",
+      "lastVerified": "2027-01-02T01:17:14.859Z",
       "confidence": "high",
       "event": {
         "id": "cs2-event-9580",
@@ -2011,7 +2043,7 @@
         ],
         "startsAt": "2027-01-02T00:00:00.000Z",
         "endsAt": "2027-01-04T23:59:59.000Z",
-        "status": "upcoming",
+        "status": "live",
         "tier": "B",
         "prestigeScore": 55,
         "region": "Asia",
@@ -2020,8 +2052,8 @@
         "streamLinks": null,
         "vodLinks": null,
         "source": "cito",
-        "lastSyncedAt": "2027-01-01T20:35:07.939Z",
-        "lastVerified": "2027-01-01T20:35:07.939Z",
+        "lastSyncedAt": "2027-01-02T01:40:04.927Z",
+        "lastVerified": "2027-01-02T01:40:04.927Z",
         "confidence": "high",
         "eventId": "cs2-event-9580",
         "logoUrl": "https://api.citoapi.com/api/v1/public/images/cs2/logos/0e00740526f92178cba6c1cd5d04d9cd.avif",
@@ -2038,8 +2070,8 @@
         "region": "Asia",
         "worldRanking": 95,
         "source": "cito",
-        "lastSyncedAt": "2027-01-01T20:30:27.874Z",
-        "lastVerified": "2027-01-01T20:30:27.874Z",
+        "lastSyncedAt": "2027-01-02T01:40:27.705Z",
+        "lastVerified": "2027-01-02T01:40:27.705Z",
         "confidence": "high",
         "worldRankingStatus": "ranked",
         "vrsRanking": 81,
@@ -2058,8 +2090,8 @@
         "region": "Asia",
         "worldRanking": 136,
         "source": "cito",
-        "lastSyncedAt": "2027-01-01T20:31:31.843Z",
-        "lastVerified": "2027-01-01T20:31:31.843Z",
+        "lastSyncedAt": "2027-01-02T01:31:38.060Z",
+        "lastVerified": "2027-01-02T01:31:38.060Z",
         "confidence": "high",
         "worldRankingStatus": "ranked",
         "vrsRanking": 162,
@@ -2080,7 +2112,7 @@
           "team2Halves": null,
           "winnerTeamId": null,
           "durationRounds": null,
-          "lastSyncedAt": "2027-01-01T20:22:58.441Z",
+          "lastSyncedAt": "2027-01-02T01:17:14.975Z",
           "playerStats": [],
           "bombEvents": [],
           "bombStats": [],
@@ -2115,7 +2147,8 @@
             "playerStats": {
               "dataAvailable": false,
               "unavailableReason": "map_not_played",
-              "message": "This map was listed as a placeholder or was not played, so player stat rows are not expected."
+              "message": "This map was listed as a placeholder or was not played, so player stat rows are not expected.",
+              "availabilityStatus": "not_played"
             }
           }
         },
@@ -2131,7 +2164,7 @@
           "team2Halves": null,
           "winnerTeamId": null,
           "durationRounds": null,
-          "lastSyncedAt": "2027-01-01T20:22:58.472Z",
+          "lastSyncedAt": "2027-01-02T01:17:15.028Z",
           "playerStats": [],
           "bombEvents": [],
           "bombStats": [],
@@ -2166,7 +2199,8 @@
             "playerStats": {
               "dataAvailable": false,
               "unavailableReason": "map_not_played",
-              "message": "This map was listed as a placeholder or was not played, so player stat rows are not expected."
+              "message": "This map was listed as a placeholder or was not played, so player stat rows are not expected.",
+              "availabilityStatus": "not_played"
             }
           }
         },
@@ -2182,7 +2216,7 @@
           "team2Halves": null,
           "winnerTeamId": null,
           "durationRounds": null,
-          "lastSyncedAt": "2027-01-01T20:22:58.503Z",
+          "lastSyncedAt": "2027-01-02T01:17:15.079Z",
           "playerStats": [],
           "bombEvents": [],
           "bombStats": [],
@@ -2217,7 +2251,8 @@
             "playerStats": {
               "dataAvailable": false,
               "unavailableReason": "map_not_played",
-              "message": "This map was listed as a placeholder or was not played, so player stat rows are not expected."
+              "message": "This map was listed as a placeholder or was not played, so player stat rows are not expected.",
+              "availabilityStatus": "not_played"
             }
           }
         }
@@ -2245,7 +2280,9 @@
       "dataAvailability": {
         "playerStats": {
           "dataAvailable": false,
-          "unavailableReason": "not_played"
+          "unavailableReason": "not_played",
+          "availabilityStatus": "not_played",
+          "retryable": true
         }
       },
       "vetoStatus": "pending",
@@ -2281,6 +2318,12 @@
       "vetoOrder": [],
       "streamLinks": [
         {
+          "url": "https://www.twitch.tv/CS2_maincast",
+          "label": null,
+          "language": null,
+          "platform": "twitch"
+        },
+        {
           "url": "https://www.twitch.tv/97zoner",
           "label": null,
           "language": null,
@@ -2297,6 +2340,12 @@
           "label": null,
           "language": null,
           "platform": "twitch"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=6d6PqN1uFgo",
+          "label": null,
+          "language": null,
+          "platform": "youtube"
         },
         {
           "url": "https://www.twitch.tv/tavarescs2",
@@ -2355,8 +2404,8 @@
       ],
       "vodLinks": [],
       "source": "cito",
-      "lastSyncedAt": "2027-01-01T20:23:00.394Z",
-      "lastVerified": "2027-01-01T20:23:00.394Z",
+      "lastSyncedAt": "2027-01-02T01:17:16.894Z",
+      "lastVerified": "2027-01-02T01:17:16.894Z",
       "confidence": "high",
       "event": {
         "id": "cs2-event-9601",
@@ -2500,7 +2549,7 @@
         ],
         "startsAt": "2027-01-02T00:00:00.000Z",
         "endsAt": "2027-01-04T23:59:59.000Z",
-        "status": "upcoming",
+        "status": "live",
         "tier": "B",
         "prestigeScore": 55,
         "region": "Europe",
@@ -2509,8 +2558,8 @@
         "streamLinks": null,
         "vodLinks": null,
         "source": "cito",
-        "lastSyncedAt": "2027-01-01T20:35:07.325Z",
-        "lastVerified": "2027-01-01T20:35:07.325Z",
+        "lastSyncedAt": "2027-01-02T01:40:02.922Z",
+        "lastVerified": "2027-01-02T01:40:02.922Z",
         "confidence": "high",
         "eventId": "cs2-event-9601",
         "logoUrl": "https://api.citoapi.com/api/v1/public/images/cs2/logos/b5210ee661808d6f25a5ff8acec72743.webp",
@@ -2527,8 +2576,8 @@
         "region": "Europe",
         "worldRanking": 41,
         "source": "cito",
-        "lastSyncedAt": "2027-01-01T20:23:00.045Z",
-        "lastVerified": "2027-01-01T20:23:00.045Z",
+        "lastSyncedAt": "2027-01-02T01:36:08.807Z",
+        "lastVerified": "2027-01-02T01:36:08.807Z",
         "confidence": "high",
         "worldRankingStatus": "ranked",
         "vrsRanking": 35,
@@ -2547,8 +2596,8 @@
         "region": "Europe",
         "worldRanking": 55,
         "source": "cito",
-        "lastSyncedAt": "2027-01-01T20:23:00.219Z",
-        "lastVerified": "2027-01-01T20:23:00.219Z",
+        "lastSyncedAt": "2027-01-02T01:17:16.745Z",
+        "lastVerified": "2027-01-02T01:17:16.745Z",
         "confidence": "high",
         "worldRankingStatus": "ranked",
         "vrsRanking": 57,
@@ -2569,7 +2618,7 @@
           "team2Halves": null,
           "winnerTeamId": null,
           "durationRounds": null,
-          "lastSyncedAt": "2027-01-01T20:23:00.509Z",
+          "lastSyncedAt": "2027-01-02T01:17:17.018Z",
           "playerStats": [],
           "bombEvents": [],
           "bombStats": [],
@@ -2604,7 +2653,8 @@
             "playerStats": {
               "dataAvailable": false,
               "unavailableReason": "map_not_played",
-              "message": "This map was listed as a placeholder or was not played, so player stat rows are not expected."
+              "message": "This map was listed as a placeholder or was not played, so player stat rows are not expected.",
+              "availabilityStatus": "not_played"
             }
           }
         },
@@ -2620,7 +2670,7 @@
           "team2Halves": null,
           "winnerTeamId": null,
           "durationRounds": null,
-          "lastSyncedAt": "2027-01-01T20:23:00.541Z",
+          "lastSyncedAt": "2027-01-02T01:17:17.050Z",
           "playerStats": [],
           "bombEvents": [],
           "bombStats": [],
@@ -2655,7 +2705,8 @@
             "playerStats": {
               "dataAvailable": false,
               "unavailableReason": "map_not_played",
-              "message": "This map was listed as a placeholder or was not played, so player stat rows are not expected."
+              "message": "This map was listed as a placeholder or was not played, so player stat rows are not expected.",
+              "availabilityStatus": "not_played"
             }
           }
         },
@@ -2671,7 +2722,7 @@
           "team2Halves": null,
           "winnerTeamId": null,
           "durationRounds": null,
-          "lastSyncedAt": "2027-01-01T20:23:00.572Z",
+          "lastSyncedAt": "2027-01-02T01:17:17.099Z",
           "playerStats": [],
           "bombEvents": [],
           "bombStats": [],
@@ -2706,7 +2757,8 @@
             "playerStats": {
               "dataAvailable": false,
               "unavailableReason": "map_not_played",
-              "message": "This map was listed as a placeholder or was not played, so player stat rows are not expected."
+              "message": "This map was listed as a placeholder or was not played, so player stat rows are not expected.",
+              "availabilityStatus": "not_played"
             }
           }
         }
@@ -2734,7 +2786,9 @@
       "dataAvailability": {
         "playerStats": {
           "dataAvailable": false,
-          "unavailableReason": "not_played"
+          "unavailableReason": "not_played",
+          "availabilityStatus": "not_played",
+          "retryable": true
         }
       },
       "vetoStatus": "pending",
@@ -2770,12 +2824,6 @@
       "vetoOrder": [],
       "streamLinks": [
         {
-          "url": "https://kick.com/kabrafps",
-          "label": null,
-          "language": null,
-          "platform": "kick"
-        },
-        {
           "url": "https://www.twitch.tv/mariomax11",
           "label": null,
           "language": null,
@@ -2796,8 +2844,8 @@
       ],
       "vodLinks": [],
       "source": "cito",
-      "lastSyncedAt": "2027-01-01T20:23:02.212Z",
-      "lastVerified": "2027-01-01T20:23:02.212Z",
+      "lastSyncedAt": "2027-01-02T01:17:19.869Z",
+      "lastVerified": "2027-01-02T01:17:19.869Z",
       "confidence": "high",
       "event": {
         "id": "cs2-event-9602",
@@ -2941,7 +2989,7 @@
         ],
         "startsAt": "2027-01-02T00:00:00.000Z",
         "endsAt": "2027-01-04T23:59:59.000Z",
-        "status": "upcoming",
+        "status": "live",
         "tier": "B",
         "prestigeScore": 55,
         "region": "South America",
@@ -2950,8 +2998,8 @@
         "streamLinks": null,
         "vodLinks": null,
         "source": "cito",
-        "lastSyncedAt": "2027-01-01T20:35:06.791Z",
-        "lastVerified": "2027-01-01T20:35:06.791Z",
+        "lastSyncedAt": "2027-01-02T01:40:03.870Z",
+        "lastVerified": "2027-01-02T01:40:03.870Z",
         "confidence": "high",
         "eventId": "cs2-event-9602",
         "logoUrl": "https://api.citoapi.com/api/v1/public/images/cs2/logos/b5210ee661808d6f25a5ff8acec72743.webp",
@@ -2968,8 +3016,8 @@
         "region": "South America",
         "worldRanking": 35,
         "source": "cito",
-        "lastSyncedAt": "2027-01-01T20:23:01.891Z",
-        "lastVerified": "2027-01-01T20:23:01.891Z",
+        "lastSyncedAt": "2027-01-02T01:37:19.764Z",
+        "lastVerified": "2027-01-02T01:37:19.764Z",
         "confidence": "high",
         "worldRankingStatus": "ranked",
         "vrsRanking": 36,
@@ -2988,8 +3036,8 @@
         "region": null,
         "worldRanking": null,
         "source": "cito",
-        "lastSyncedAt": "2027-01-01T20:23:02.071Z",
-        "lastVerified": "2027-01-01T20:23:02.071Z",
+        "lastSyncedAt": "2027-01-02T01:17:19.731Z",
+        "lastVerified": "2027-01-02T01:17:19.731Z",
         "confidence": "high",
         "worldRankingStatus": "not_ranked",
         "vrsRanking": null,
@@ -3010,7 +3058,7 @@
           "team2Halves": null,
           "winnerTeamId": null,
           "durationRounds": null,
-          "lastSyncedAt": "2027-01-01T20:23:02.324Z",
+          "lastSyncedAt": "2027-01-02T01:17:19.980Z",
           "playerStats": [],
           "bombEvents": [],
           "bombStats": [],
@@ -3045,7 +3093,8 @@
             "playerStats": {
               "dataAvailable": false,
               "unavailableReason": "map_not_played",
-              "message": "This map was listed as a placeholder or was not played, so player stat rows are not expected."
+              "message": "This map was listed as a placeholder or was not played, so player stat rows are not expected.",
+              "availabilityStatus": "not_played"
             }
           }
         },
@@ -3061,7 +3110,7 @@
           "team2Halves": null,
           "winnerTeamId": null,
           "durationRounds": null,
-          "lastSyncedAt": "2027-01-01T20:23:02.370Z",
+          "lastSyncedAt": "2027-01-02T01:17:20.016Z",
           "playerStats": [],
           "bombEvents": [],
           "bombStats": [],
@@ -3096,7 +3145,8 @@
             "playerStats": {
               "dataAvailable": false,
               "unavailableReason": "map_not_played",
-              "message": "This map was listed as a placeholder or was not played, so player stat rows are not expected."
+              "message": "This map was listed as a placeholder or was not played, so player stat rows are not expected.",
+              "availabilityStatus": "not_played"
             }
           }
         },
@@ -3112,7 +3162,7 @@
           "team2Halves": null,
           "winnerTeamId": null,
           "durationRounds": null,
-          "lastSyncedAt": "2027-01-01T20:23:02.402Z",
+          "lastSyncedAt": "2027-01-02T01:17:20.059Z",
           "playerStats": [],
           "bombEvents": [],
           "bombStats": [],
@@ -3147,7 +3197,8 @@
             "playerStats": {
               "dataAvailable": false,
               "unavailableReason": "map_not_played",
-              "message": "This map was listed as a placeholder or was not played, so player stat rows are not expected."
+              "message": "This map was listed as a placeholder or was not played, so player stat rows are not expected.",
+              "availabilityStatus": "not_played"
             }
           }
         }
@@ -3175,7 +3226,9 @@
       "dataAvailability": {
         "playerStats": {
           "dataAvailable": false,
-          "unavailableReason": "not_played"
+          "unavailableReason": "not_played",
+          "availabilityStatus": "not_played",
+          "retryable": true
         }
       },
       "vetoStatus": "pending",
@@ -3211,6 +3264,12 @@
       "vetoOrder": [],
       "streamLinks": [
         {
+          "url": "https://www.twitch.tv/CS2_maincast",
+          "label": null,
+          "language": null,
+          "platform": "twitch"
+        },
+        {
           "url": "https://www.twitch.tv/97zoner",
           "label": null,
           "language": null,
@@ -3221,6 +3280,12 @@
           "label": null,
           "language": null,
           "platform": "twitch"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=6d6PqN1uFgo",
+          "label": null,
+          "language": null,
+          "platform": "youtube"
         },
         {
           "url": "https://www.twitch.tv/krat0ntv",
@@ -3249,8 +3314,8 @@
       ],
       "vodLinks": [],
       "source": "cito",
-      "lastSyncedAt": "2027-01-01T20:23:04.117Z",
-      "lastVerified": "2027-01-01T20:23:04.117Z",
+      "lastSyncedAt": "2027-01-02T01:17:22.832Z",
+      "lastVerified": "2027-01-02T01:17:22.832Z",
       "confidence": "high",
       "event": {
         "id": "cs2-event-9601",
@@ -3394,7 +3459,7 @@
         ],
         "startsAt": "2027-01-02T00:00:00.000Z",
         "endsAt": "2027-01-04T23:59:59.000Z",
-        "status": "upcoming",
+        "status": "live",
         "tier": "B",
         "prestigeScore": 55,
         "region": "Europe",
@@ -3403,8 +3468,8 @@
         "streamLinks": null,
         "vodLinks": null,
         "source": "cito",
-        "lastSyncedAt": "2027-01-01T20:35:07.325Z",
-        "lastVerified": "2027-01-01T20:35:07.325Z",
+        "lastSyncedAt": "2027-01-02T01:40:02.922Z",
+        "lastVerified": "2027-01-02T01:40:02.922Z",
         "confidence": "high",
         "eventId": "cs2-event-9601",
         "logoUrl": "https://api.citoapi.com/api/v1/public/images/cs2/logos/b5210ee661808d6f25a5ff8acec72743.webp",
@@ -3421,8 +3486,8 @@
         "region": "Europe",
         "worldRanking": 25,
         "source": "cito",
-        "lastSyncedAt": "2027-01-01T20:39:48.177Z",
-        "lastVerified": "2027-01-01T20:39:48.177Z",
+        "lastSyncedAt": "2027-01-02T01:38:05.184Z",
+        "lastVerified": "2027-01-02T01:38:05.184Z",
         "confidence": "high",
         "worldRankingStatus": "ranked",
         "vrsRanking": 25,
@@ -3441,8 +3506,8 @@
         "region": "Europe",
         "worldRanking": 92,
         "source": "cito",
-        "lastSyncedAt": "2027-01-01T20:23:03.972Z",
-        "lastVerified": "2027-01-01T20:23:03.972Z",
+        "lastSyncedAt": "2027-01-02T01:38:15.509Z",
+        "lastVerified": "2027-01-02T01:38:15.509Z",
         "confidence": "high",
         "worldRankingStatus": "ranked",
         "vrsRanking": 88,
@@ -3463,7 +3528,7 @@
           "team2Halves": null,
           "winnerTeamId": null,
           "durationRounds": null,
-          "lastSyncedAt": "2027-01-01T20:23:04.230Z",
+          "lastSyncedAt": "2027-01-02T01:17:22.943Z",
           "playerStats": [],
           "bombEvents": [],
           "bombStats": [],
@@ -3498,7 +3563,8 @@
             "playerStats": {
               "dataAvailable": false,
               "unavailableReason": "map_not_played",
-              "message": "This map was listed as a placeholder or was not played, so player stat rows are not expected."
+              "message": "This map was listed as a placeholder or was not played, so player stat rows are not expected.",
+              "availabilityStatus": "not_played"
             }
           }
         },
@@ -3514,7 +3580,7 @@
           "team2Halves": null,
           "winnerTeamId": null,
           "durationRounds": null,
-          "lastSyncedAt": "2027-01-01T20:23:04.262Z",
+          "lastSyncedAt": "2027-01-02T01:17:22.974Z",
           "playerStats": [],
           "bombEvents": [],
           "bombStats": [],
@@ -3549,7 +3615,8 @@
             "playerStats": {
               "dataAvailable": false,
               "unavailableReason": "map_not_played",
-              "message": "This map was listed as a placeholder or was not played, so player stat rows are not expected."
+              "message": "This map was listed as a placeholder or was not played, so player stat rows are not expected.",
+              "availabilityStatus": "not_played"
             }
           }
         },
@@ -3565,7 +3632,7 @@
           "team2Halves": null,
           "winnerTeamId": null,
           "durationRounds": null,
-          "lastSyncedAt": "2027-01-01T20:23:04.297Z",
+          "lastSyncedAt": "2027-01-02T01:17:23.007Z",
           "playerStats": [],
           "bombEvents": [],
           "bombStats": [],
@@ -3600,7 +3667,8 @@
             "playerStats": {
               "dataAvailable": false,
               "unavailableReason": "map_not_played",
-              "message": "This map was listed as a placeholder or was not played, so player stat rows are not expected."
+              "message": "This map was listed as a placeholder or was not played, so player stat rows are not expected.",
+              "availabilityStatus": "not_played"
             }
           }
         }
@@ -3628,7 +3696,9 @@
       "dataAvailability": {
         "playerStats": {
           "dataAvailable": false,
-          "unavailableReason": "not_played"
+          "unavailableReason": "not_played",
+          "availabilityStatus": "not_played",
+          "retryable": true
         }
       },
       "vetoStatus": "pending",
@@ -3664,12 +3734,6 @@
       "vetoOrder": [],
       "streamLinks": [
         {
-          "url": "https://kick.com/kabrafps",
-          "label": null,
-          "language": null,
-          "platform": "kick"
-        },
-        {
           "url": "https://www.twitch.tv/mariomax11",
           "label": null,
           "language": null,
@@ -3684,8 +3748,8 @@
       ],
       "vodLinks": [],
       "source": "cito",
-      "lastSyncedAt": "2027-01-01T20:23:05.920Z",
-      "lastVerified": "2027-01-01T20:23:05.920Z",
+      "lastSyncedAt": "2027-01-02T01:17:24.923Z",
+      "lastVerified": "2027-01-02T01:17:24.923Z",
       "confidence": "high",
       "event": {
         "id": "cs2-event-9602",
@@ -3829,7 +3893,7 @@
         ],
         "startsAt": "2027-01-02T00:00:00.000Z",
         "endsAt": "2027-01-04T23:59:59.000Z",
-        "status": "upcoming",
+        "status": "live",
         "tier": "B",
         "prestigeScore": 55,
         "region": "South America",
@@ -3838,8 +3902,8 @@
         "streamLinks": null,
         "vodLinks": null,
         "source": "cito",
-        "lastSyncedAt": "2027-01-01T20:35:06.791Z",
-        "lastVerified": "2027-01-01T20:35:06.791Z",
+        "lastSyncedAt": "2027-01-02T01:40:03.870Z",
+        "lastVerified": "2027-01-02T01:40:03.870Z",
         "confidence": "high",
         "eventId": "cs2-event-9602",
         "logoUrl": "https://api.citoapi.com/api/v1/public/images/cs2/logos/b5210ee661808d6f25a5ff8acec72743.webp",
@@ -3856,8 +3920,8 @@
         "region": "South America",
         "worldRanking": 53,
         "source": "cito",
-        "lastSyncedAt": "2027-01-01T20:23:05.672Z",
-        "lastVerified": "2027-01-01T20:23:05.672Z",
+        "lastSyncedAt": "2027-01-02T01:36:44.372Z",
+        "lastVerified": "2027-01-02T01:36:44.372Z",
         "confidence": "high",
         "worldRankingStatus": "ranked",
         "vrsRanking": 64,
@@ -3878,8 +3942,8 @@
         "region": "South America",
         "worldRanking": null,
         "source": "cito",
-        "lastSyncedAt": "2027-01-01T20:23:05.783Z",
-        "lastVerified": "2027-01-01T20:23:05.783Z",
+        "lastSyncedAt": "2027-01-02T01:17:24.780Z",
+        "lastVerified": "2027-01-02T01:17:24.780Z",
         "confidence": "high",
         "worldRankingStatus": "not_ranked",
         "vrsRanking": 265,
@@ -3900,7 +3964,7 @@
           "team2Halves": null,
           "winnerTeamId": null,
           "durationRounds": null,
-          "lastSyncedAt": "2027-01-01T20:23:06.038Z",
+          "lastSyncedAt": "2027-01-02T01:17:25.059Z",
           "playerStats": [],
           "bombEvents": [],
           "bombStats": [],
@@ -3935,7 +3999,8 @@
             "playerStats": {
               "dataAvailable": false,
               "unavailableReason": "map_not_played",
-              "message": "This map was listed as a placeholder or was not played, so player stat rows are not expected."
+              "message": "This map was listed as a placeholder or was not played, so player stat rows are not expected.",
+              "availabilityStatus": "not_played"
             }
           }
         },
@@ -3951,7 +4016,7 @@
           "team2Halves": null,
           "winnerTeamId": null,
           "durationRounds": null,
-          "lastSyncedAt": "2027-01-01T20:23:06.071Z",
+          "lastSyncedAt": "2027-01-02T01:17:25.099Z",
           "playerStats": [],
           "bombEvents": [],
           "bombStats": [],
@@ -3986,7 +4051,8 @@
             "playerStats": {
               "dataAvailable": false,
               "unavailableReason": "map_not_played",
-              "message": "This map was listed as a placeholder or was not played, so player stat rows are not expected."
+              "message": "This map was listed as a placeholder or was not played, so player stat rows are not expected.",
+              "availabilityStatus": "not_played"
             }
           }
         },
@@ -4002,7 +4068,7 @@
           "team2Halves": null,
           "winnerTeamId": null,
           "durationRounds": null,
-          "lastSyncedAt": "2027-01-01T20:23:06.102Z",
+          "lastSyncedAt": "2027-01-02T01:17:25.132Z",
           "playerStats": [],
           "bombEvents": [],
           "bombStats": [],
@@ -4037,7 +4103,8 @@
             "playerStats": {
               "dataAvailable": false,
               "unavailableReason": "map_not_played",
-              "message": "This map was listed as a placeholder or was not played, so player stat rows are not expected."
+              "message": "This map was listed as a placeholder or was not played, so player stat rows are not expected.",
+              "availabilityStatus": "not_played"
             }
           }
         }
@@ -4065,7 +4132,9 @@
       "dataAvailability": {
         "playerStats": {
           "dataAvailable": false,
-          "unavailableReason": "not_played"
+          "unavailableReason": "not_played",
+          "availabilityStatus": "not_played",
+          "retryable": true
         }
       },
       "vetoStatus": "pending",
@@ -4139,8 +4208,8 @@
       ],
       "vodLinks": [],
       "source": "cito",
-      "lastSyncedAt": "2027-01-01T20:23:08.348Z",
-      "lastVerified": "2027-01-01T20:23:08.348Z",
+      "lastSyncedAt": "2027-01-02T01:17:27.027Z",
+      "lastVerified": "2027-01-02T01:17:27.027Z",
       "confidence": "high",
       "event": {
         "id": "cs2-event-9601",
@@ -4284,7 +4353,7 @@
         ],
         "startsAt": "2027-01-02T00:00:00.000Z",
         "endsAt": "2027-01-04T23:59:59.000Z",
-        "status": "upcoming",
+        "status": "live",
         "tier": "B",
         "prestigeScore": 55,
         "region": "Europe",
@@ -4293,8 +4362,8 @@
         "streamLinks": null,
         "vodLinks": null,
         "source": "cito",
-        "lastSyncedAt": "2027-01-01T20:35:07.325Z",
-        "lastVerified": "2027-01-01T20:35:07.325Z",
+        "lastSyncedAt": "2027-01-02T01:40:02.922Z",
+        "lastVerified": "2027-01-02T01:40:02.922Z",
         "confidence": "high",
         "eventId": "cs2-event-9601",
         "logoUrl": "https://api.citoapi.com/api/v1/public/images/cs2/logos/b5210ee661808d6f25a5ff8acec72743.webp",
@@ -4311,8 +4380,8 @@
         "region": "Europe",
         "worldRanking": 62,
         "source": "cito",
-        "lastSyncedAt": "2027-01-01T20:23:08.033Z",
-        "lastVerified": "2027-01-01T20:23:08.033Z",
+        "lastSyncedAt": "2027-01-02T01:40:46.029Z",
+        "lastVerified": "2027-01-02T01:40:46.029Z",
         "confidence": "high",
         "worldRankingStatus": "ranked",
         "vrsRanking": 40,
@@ -4331,8 +4400,8 @@
         "region": "Europe",
         "worldRanking": 63,
         "source": "cito",
-        "lastSyncedAt": "2027-01-01T20:31:10.666Z",
-        "lastVerified": "2027-01-01T20:31:10.666Z",
+        "lastSyncedAt": "2027-01-02T01:33:22.742Z",
+        "lastVerified": "2027-01-02T01:33:22.742Z",
         "confidence": "high",
         "worldRankingStatus": "ranked",
         "vrsRanking": 60,
@@ -4353,7 +4422,7 @@
           "team2Halves": null,
           "winnerTeamId": null,
           "durationRounds": null,
-          "lastSyncedAt": "2027-01-01T20:23:08.464Z",
+          "lastSyncedAt": "2027-01-02T01:17:27.143Z",
           "playerStats": [],
           "bombEvents": [],
           "bombStats": [],
@@ -4388,7 +4457,8 @@
             "playerStats": {
               "dataAvailable": false,
               "unavailableReason": "map_not_played",
-              "message": "This map was listed as a placeholder or was not played, so player stat rows are not expected."
+              "message": "This map was listed as a placeholder or was not played, so player stat rows are not expected.",
+              "availabilityStatus": "not_played"
             }
           }
         },
@@ -4404,7 +4474,7 @@
           "team2Halves": null,
           "winnerTeamId": null,
           "durationRounds": null,
-          "lastSyncedAt": "2027-01-01T20:23:08.496Z",
+          "lastSyncedAt": "2027-01-02T01:17:27.176Z",
           "playerStats": [],
           "bombEvents": [],
           "bombStats": [],
@@ -4439,7 +4509,8 @@
             "playerStats": {
               "dataAvailable": false,
               "unavailableReason": "map_not_played",
-              "message": "This map was listed as a placeholder or was not played, so player stat rows are not expected."
+              "message": "This map was listed as a placeholder or was not played, so player stat rows are not expected.",
+              "availabilityStatus": "not_played"
             }
           }
         },
@@ -4455,7 +4526,7 @@
           "team2Halves": null,
           "winnerTeamId": null,
           "durationRounds": null,
-          "lastSyncedAt": "2027-01-01T20:23:08.528Z",
+          "lastSyncedAt": "2027-01-02T01:17:27.206Z",
           "playerStats": [],
           "bombEvents": [],
           "bombStats": [],
@@ -4490,7 +4561,8 @@
             "playerStats": {
               "dataAvailable": false,
               "unavailableReason": "map_not_played",
-              "message": "This map was listed as a placeholder or was not played, so player stat rows are not expected."
+              "message": "This map was listed as a placeholder or was not played, so player stat rows are not expected.",
+              "availabilityStatus": "not_played"
             }
           }
         }
@@ -4518,7 +4590,9 @@
       "dataAvailability": {
         "playerStats": {
           "dataAvailable": false,
-          "unavailableReason": "not_played"
+          "unavailableReason": "not_played",
+          "availabilityStatus": "not_played",
+          "retryable": true
         }
       },
       "vetoStatus": "pending",
@@ -4554,12 +4628,6 @@
       "vetoOrder": [],
       "streamLinks": [
         {
-          "url": "https://kick.com/kabrafps",
-          "label": null,
-          "language": null,
-          "platform": "kick"
-        },
-        {
           "url": "https://www.twitch.tv/mariomax11",
           "label": null,
           "language": null,
@@ -4574,8 +4642,8 @@
       ],
       "vodLinks": [],
       "source": "cito",
-      "lastSyncedAt": "2027-01-01T20:23:10.098Z",
-      "lastVerified": "2027-01-01T20:23:10.098Z",
+      "lastSyncedAt": "2027-01-02T01:17:28.913Z",
+      "lastVerified": "2027-01-02T01:17:28.913Z",
       "confidence": "high",
       "event": {
         "id": "cs2-event-9602",
@@ -4719,7 +4787,7 @@
         ],
         "startsAt": "2027-01-02T00:00:00.000Z",
         "endsAt": "2027-01-04T23:59:59.000Z",
-        "status": "upcoming",
+        "status": "live",
         "tier": "B",
         "prestigeScore": 55,
         "region": "South America",
@@ -4728,8 +4796,8 @@
         "streamLinks": null,
         "vodLinks": null,
         "source": "cito",
-        "lastSyncedAt": "2027-01-01T20:35:06.791Z",
-        "lastVerified": "2027-01-01T20:35:06.791Z",
+        "lastSyncedAt": "2027-01-02T01:40:03.870Z",
+        "lastVerified": "2027-01-02T01:40:03.870Z",
         "confidence": "high",
         "eventId": "cs2-event-9602",
         "logoUrl": "https://api.citoapi.com/api/v1/public/images/cs2/logos/b5210ee661808d6f25a5ff8acec72743.webp",
@@ -4746,8 +4814,8 @@
         "region": "South America",
         "worldRanking": 38,
         "source": "cito",
-        "lastSyncedAt": "2027-01-01T20:23:09.762Z",
-        "lastVerified": "2027-01-01T20:23:09.762Z",
+        "lastSyncedAt": "2027-01-02T01:17:28.611Z",
+        "lastVerified": "2027-01-02T01:17:28.611Z",
         "confidence": "high",
         "worldRankingStatus": "ranked",
         "vrsRanking": 41,
@@ -4766,8 +4834,8 @@
         "region": null,
         "worldRanking": null,
         "source": "cito",
-        "lastSyncedAt": "2027-01-01T20:23:09.948Z",
-        "lastVerified": "2027-01-01T20:23:09.948Z",
+        "lastSyncedAt": "2027-01-02T01:17:28.780Z",
+        "lastVerified": "2027-01-02T01:17:28.780Z",
         "confidence": "high",
         "worldRankingStatus": "not_ranked",
         "vrsRanking": null,
@@ -4788,7 +4856,7 @@
           "team2Halves": null,
           "winnerTeamId": null,
           "durationRounds": null,
-          "lastSyncedAt": "2027-01-01T20:23:10.210Z",
+          "lastSyncedAt": "2027-01-02T01:17:29.033Z",
           "playerStats": [],
           "bombEvents": [],
           "bombStats": [],
@@ -4823,7 +4891,8 @@
             "playerStats": {
               "dataAvailable": false,
               "unavailableReason": "map_not_played",
-              "message": "This map was listed as a placeholder or was not played, so player stat rows are not expected."
+              "message": "This map was listed as a placeholder or was not played, so player stat rows are not expected.",
+              "availabilityStatus": "not_played"
             }
           }
         },
@@ -4839,7 +4908,7 @@
           "team2Halves": null,
           "winnerTeamId": null,
           "durationRounds": null,
-          "lastSyncedAt": "2027-01-01T20:23:10.241Z",
+          "lastSyncedAt": "2027-01-02T01:17:29.067Z",
           "playerStats": [],
           "bombEvents": [],
           "bombStats": [],
@@ -4874,7 +4943,8 @@
             "playerStats": {
               "dataAvailable": false,
               "unavailableReason": "map_not_played",
-              "message": "This map was listed as a placeholder or was not played, so player stat rows are not expected."
+              "message": "This map was listed as a placeholder or was not played, so player stat rows are not expected.",
+              "availabilityStatus": "not_played"
             }
           }
         },
@@ -4890,7 +4960,7 @@
           "team2Halves": null,
           "winnerTeamId": null,
           "durationRounds": null,
-          "lastSyncedAt": "2027-01-01T20:23:10.271Z",
+          "lastSyncedAt": "2027-01-02T01:17:29.099Z",
           "playerStats": [],
           "bombEvents": [],
           "bombStats": [],
@@ -4925,7 +4995,8 @@
             "playerStats": {
               "dataAvailable": false,
               "unavailableReason": "map_not_played",
-              "message": "This map was listed as a placeholder or was not played, so player stat rows are not expected."
+              "message": "This map was listed as a placeholder or was not played, so player stat rows are not expected.",
+              "availabilityStatus": "not_played"
             }
           }
         }
@@ -4953,7 +5024,9 @@
       "dataAvailability": {
         "playerStats": {
           "dataAvailable": false,
-          "unavailableReason": "not_played"
+          "unavailableReason": "not_played",
+          "availabilityStatus": "not_played",
+          "retryable": true
         }
       },
       "vetoStatus": "pending",
@@ -4989,12 +5062,6 @@
       "vetoOrder": [],
       "streamLinks": [
         {
-          "url": "https://kick.com/kabrafps",
-          "label": null,
-          "language": null,
-          "platform": "kick"
-        },
-        {
           "url": "https://www.twitch.tv/mariomax11",
           "label": null,
           "language": null,
@@ -5009,8 +5076,8 @@
       ],
       "vodLinks": [],
       "source": "cito",
-      "lastSyncedAt": "2027-01-01T20:23:11.875Z",
-      "lastVerified": "2027-01-01T20:23:11.875Z",
+      "lastSyncedAt": "2027-01-02T01:17:30.873Z",
+      "lastVerified": "2027-01-02T01:17:30.873Z",
       "confidence": "high",
       "event": {
         "id": "cs2-event-9602",
@@ -5154,7 +5221,7 @@
         ],
         "startsAt": "2027-01-02T00:00:00.000Z",
         "endsAt": "2027-01-04T23:59:59.000Z",
-        "status": "upcoming",
+        "status": "live",
         "tier": "B",
         "prestigeScore": 55,
         "region": "South America",
@@ -5163,8 +5230,8 @@
         "streamLinks": null,
         "vodLinks": null,
         "source": "cito",
-        "lastSyncedAt": "2027-01-01T20:35:06.791Z",
-        "lastVerified": "2027-01-01T20:35:06.791Z",
+        "lastSyncedAt": "2027-01-02T01:40:03.870Z",
+        "lastVerified": "2027-01-02T01:40:03.870Z",
         "confidence": "high",
         "eventId": "cs2-event-9602",
         "logoUrl": "https://api.citoapi.com/api/v1/public/images/cs2/logos/b5210ee661808d6f25a5ff8acec72743.webp",
@@ -5181,8 +5248,8 @@
         "region": "South America",
         "worldRanking": 56,
         "source": "cito",
-        "lastSyncedAt": "2027-01-01T20:34:24.651Z",
-        "lastVerified": "2027-01-01T20:34:24.651Z",
+        "lastSyncedAt": "2027-01-02T01:17:30.555Z",
+        "lastVerified": "2027-01-02T01:17:30.555Z",
         "confidence": "high",
         "worldRankingStatus": "ranked",
         "vrsRanking": 68,
@@ -5203,8 +5270,8 @@
         "region": null,
         "worldRanking": null,
         "source": "cito",
-        "lastSyncedAt": "2027-01-01T20:23:11.741Z",
-        "lastVerified": "2027-01-01T20:23:11.741Z",
+        "lastSyncedAt": "2027-01-02T01:17:30.737Z",
+        "lastVerified": "2027-01-02T01:17:30.737Z",
         "confidence": "high",
         "worldRankingStatus": "not_ranked",
         "vrsRanking": null,
@@ -5225,7 +5292,7 @@
           "team2Halves": null,
           "winnerTeamId": null,
           "durationRounds": null,
-          "lastSyncedAt": "2027-01-01T20:23:11.986Z",
+          "lastSyncedAt": "2027-01-02T01:17:30.995Z",
           "playerStats": [],
           "bombEvents": [],
           "bombStats": [],
@@ -5260,7 +5327,8 @@
             "playerStats": {
               "dataAvailable": false,
               "unavailableReason": "map_not_played",
-              "message": "This map was listed as a placeholder or was not played, so player stat rows are not expected."
+              "message": "This map was listed as a placeholder or was not played, so player stat rows are not expected.",
+              "availabilityStatus": "not_played"
             }
           }
         },
@@ -5276,7 +5344,7 @@
           "team2Halves": null,
           "winnerTeamId": null,
           "durationRounds": null,
-          "lastSyncedAt": "2027-01-01T20:23:12.017Z",
+          "lastSyncedAt": "2027-01-02T01:17:31.038Z",
           "playerStats": [],
           "bombEvents": [],
           "bombStats": [],
@@ -5311,7 +5379,8 @@
             "playerStats": {
               "dataAvailable": false,
               "unavailableReason": "map_not_played",
-              "message": "This map was listed as a placeholder or was not played, so player stat rows are not expected."
+              "message": "This map was listed as a placeholder or was not played, so player stat rows are not expected.",
+              "availabilityStatus": "not_played"
             }
           }
         },
@@ -5327,7 +5396,7 @@
           "team2Halves": null,
           "winnerTeamId": null,
           "durationRounds": null,
-          "lastSyncedAt": "2027-01-01T20:23:12.050Z",
+          "lastSyncedAt": "2027-01-02T01:17:31.078Z",
           "playerStats": [],
           "bombEvents": [],
           "bombStats": [],
@@ -5362,7 +5431,8 @@
             "playerStats": {
               "dataAvailable": false,
               "unavailableReason": "map_not_played",
-              "message": "This map was listed as a placeholder or was not played, so player stat rows are not expected."
+              "message": "This map was listed as a placeholder or was not played, so player stat rows are not expected.",
+              "availabilityStatus": "not_played"
             }
           }
         }
@@ -5390,7 +5460,9 @@
       "dataAvailability": {
         "playerStats": {
           "dataAvailable": false,
-          "unavailableReason": "not_played"
+          "unavailableReason": "not_played",
+          "availabilityStatus": "not_played",
+          "retryable": true
         }
       },
       "vetoStatus": "pending",
@@ -5420,7 +5492,7 @@
       "streamLinks": null,
       "vodLinks": null,
       "source": "cito",
-      "lastSyncedAt": "2027-01-01T20:35:01.367Z",
+      "lastSyncedAt": "2027-01-02T01:40:02.021Z",
       "lastVerified": null,
       "confidence": "medium",
       "event": {
@@ -5460,8 +5532,8 @@
         "region": "Europe",
         "worldRanking": 76,
         "source": "cito",
-        "lastSyncedAt": "2027-01-01T19:33:26.555Z",
-        "lastVerified": "2027-01-01T19:33:26.555Z",
+        "lastSyncedAt": "2027-01-02T01:34:00.058Z",
+        "lastVerified": "2027-01-02T01:34:00.058Z",
         "confidence": "high",
         "worldRankingStatus": "ranked",
         "vrsRanking": 97,
@@ -5498,7 +5570,9 @@
       "dataAvailability": {
         "playerStats": {
           "dataAvailable": false,
-          "unavailableReason": "not_played"
+          "unavailableReason": "not_played",
+          "availabilityStatus": "not_played",
+          "retryable": true
         }
       },
       "vetoStatus": "pending",
@@ -5528,7 +5602,7 @@
       "streamLinks": null,
       "vodLinks": null,
       "source": "cito",
-      "lastSyncedAt": "2027-01-01T20:35:01.367Z",
+      "lastSyncedAt": "2027-01-02T01:40:02.021Z",
       "lastVerified": null,
       "confidence": "medium",
       "event": {
@@ -5568,8 +5642,8 @@
         "region": "Europe",
         "worldRanking": 224,
         "source": "cito",
-        "lastSyncedAt": "2027-01-01T12:46:01.705Z",
-        "lastVerified": "2027-01-01T12:46:01.705Z",
+        "lastSyncedAt": "2027-01-02T00:49:32.354Z",
+        "lastVerified": "2027-01-02T00:49:32.354Z",
         "confidence": "high",
         "worldRankingStatus": "ranked",
         "vrsRanking": 179,
@@ -5588,8 +5662,8 @@
         "region": "Europe",
         "worldRanking": null,
         "source": "cito",
-        "lastSyncedAt": "2027-01-01T19:38:28.601Z",
-        "lastVerified": "2027-01-01T19:38:28.601Z",
+        "lastSyncedAt": "2027-01-02T01:38:21.696Z",
+        "lastVerified": "2027-01-02T01:38:21.696Z",
         "confidence": "high",
         "worldRankingStatus": "not_ranked",
         "vrsRanking": null,
@@ -5607,7 +5681,9 @@
       "dataAvailability": {
         "playerStats": {
           "dataAvailable": false,
-          "unavailableReason": "not_played"
+          "unavailableReason": "not_played",
+          "availabilityStatus": "not_played",
+          "retryable": true
         }
       },
       "vetoStatus": "pending",
@@ -5637,7 +5713,7 @@
       "streamLinks": null,
       "vodLinks": null,
       "source": "cito",
-      "lastSyncedAt": "2027-01-01T20:35:01.367Z",
+      "lastSyncedAt": "2027-01-02T01:40:02.021Z",
       "lastVerified": null,
       "confidence": "medium",
       "event": {
@@ -5677,8 +5753,8 @@
         "region": "Europe",
         "worldRanking": 119,
         "source": "cito",
-        "lastSyncedAt": "2027-01-01T12:45:12.644Z",
-        "lastVerified": "2027-01-01T12:45:12.644Z",
+        "lastSyncedAt": "2027-01-02T00:48:46.073Z",
+        "lastVerified": "2027-01-02T00:48:46.073Z",
         "confidence": "high",
         "worldRankingStatus": "ranked",
         "vrsRanking": 254,
@@ -5715,7 +5791,9 @@
       "dataAvailability": {
         "playerStats": {
           "dataAvailable": false,
-          "unavailableReason": "not_played"
+          "unavailableReason": "not_played",
+          "availabilityStatus": "not_played",
+          "retryable": true
         }
       },
       "vetoStatus": "pending",
@@ -5745,7 +5823,7 @@
       "streamLinks": null,
       "vodLinks": null,
       "source": "cito",
-      "lastSyncedAt": "2027-01-01T20:35:01.367Z",
+      "lastSyncedAt": "2027-01-02T01:40:02.021Z",
       "lastVerified": null,
       "confidence": "medium",
       "event": {
@@ -5823,7 +5901,9 @@
       "dataAvailability": {
         "playerStats": {
           "dataAvailable": false,
-          "unavailableReason": "not_played"
+          "unavailableReason": "not_played",
+          "availabilityStatus": "not_played",
+          "retryable": true
         }
       },
       "vetoStatus": "pending",
@@ -5853,7 +5933,7 @@
       "streamLinks": null,
       "vodLinks": null,
       "source": "cito",
-      "lastSyncedAt": "2027-01-01T20:35:01.367Z",
+      "lastSyncedAt": "2027-01-02T01:40:02.021Z",
       "lastVerified": null,
       "confidence": "medium",
       "event": {
@@ -5893,8 +5973,8 @@
         "region": "Europe",
         "worldRanking": 76,
         "source": "cito",
-        "lastSyncedAt": "2027-01-01T19:33:26.555Z",
-        "lastVerified": "2027-01-01T19:33:26.555Z",
+        "lastSyncedAt": "2027-01-02T01:34:00.058Z",
+        "lastVerified": "2027-01-02T01:34:00.058Z",
         "confidence": "high",
         "worldRankingStatus": "ranked",
         "vrsRanking": 97,
@@ -5913,8 +5993,8 @@
         "region": "Europe",
         "worldRanking": 206,
         "source": "cito",
-        "lastSyncedAt": "2027-01-01T12:46:56.760Z",
-        "lastVerified": "2027-01-01T12:46:56.760Z",
+        "lastSyncedAt": "2027-01-02T00:50:43.406Z",
+        "lastVerified": "2027-01-02T00:50:43.406Z",
         "confidence": "high",
         "worldRankingStatus": "ranked",
         "vrsRanking": 320,
@@ -5932,7 +6012,9 @@
       "dataAvailability": {
         "playerStats": {
           "dataAvailable": false,
-          "unavailableReason": "not_played"
+          "unavailableReason": "not_played",
+          "availabilityStatus": "not_played",
+          "retryable": true
         }
       },
       "vetoStatus": "pending",
@@ -5962,7 +6044,7 @@
       "streamLinks": null,
       "vodLinks": null,
       "source": "cito",
-      "lastSyncedAt": "2027-01-01T20:35:01.367Z",
+      "lastSyncedAt": "2027-01-02T01:40:02.021Z",
       "lastVerified": null,
       "confidence": "medium",
       "event": {
@@ -6002,8 +6084,8 @@
         "region": "Europe",
         "worldRanking": null,
         "source": "cito",
-        "lastSyncedAt": "2027-01-01T19:00:52.015Z",
-        "lastVerified": "2027-01-01T19:00:52.015Z",
+        "lastSyncedAt": "2027-01-02T00:59:17.484Z",
+        "lastVerified": "2027-01-02T00:59:17.484Z",
         "confidence": "high",
         "worldRankingStatus": "not_ranked",
         "vrsRanking": null,
@@ -6022,8 +6104,8 @@
         "region": "Europe",
         "worldRanking": 165,
         "source": "cito",
-        "lastSyncedAt": "2027-01-01T19:32:41.201Z",
-        "lastVerified": "2027-01-01T19:32:41.201Z",
+        "lastSyncedAt": "2027-01-02T01:32:57.976Z",
+        "lastVerified": "2027-01-02T01:32:57.976Z",
         "confidence": "high",
         "worldRankingStatus": "ranked",
         "vrsRanking": 84,
@@ -6041,7 +6123,9 @@
       "dataAvailability": {
         "playerStats": {
           "dataAvailable": false,
-          "unavailableReason": "not_played"
+          "unavailableReason": "not_played",
+          "availabilityStatus": "not_played",
+          "retryable": true
         }
       },
       "vetoStatus": "pending",
@@ -6217,7 +6301,7 @@
         ],
         "startsAt": "2027-01-02T00:00:00.000Z",
         "endsAt": "2027-01-05T01:00:00.000Z",
-        "status": "upcoming",
+        "status": "live",
         "tier": "B",
         "prestigeScore": 55,
         "region": "North America",
@@ -6226,8 +6310,8 @@
         "streamLinks": null,
         "vodLinks": null,
         "source": "cito",
-        "lastSyncedAt": "2027-01-01T20:35:06.220Z",
-        "lastVerified": "2027-01-01T20:35:06.220Z",
+        "lastSyncedAt": "2027-01-02T01:40:05.993Z",
+        "lastVerified": "2027-01-02T01:40:05.993Z",
         "confidence": "high",
         "eventId": "cs2-event-9603",
         "logoUrl": "https://api.citoapi.com/api/v1/public/images/cs2/logos/48105c6e06e9a402ed9d15b162cf5b6b.avif",
@@ -6258,7 +6342,9 @@
       "dataAvailability": {
         "playerStats": {
           "dataAvailable": false,
-          "unavailableReason": "not_played"
+          "unavailableReason": "not_played",
+          "availabilityStatus": "not_played",
+          "retryable": true
         }
       },
       "vetoStatus": "pending",
@@ -6288,7 +6374,7 @@
       "streamLinks": null,
       "vodLinks": null,
       "source": "cito",
-      "lastSyncedAt": "2027-01-01T20:35:01.367Z",
+      "lastSyncedAt": "2027-01-02T01:40:02.021Z",
       "lastVerified": null,
       "confidence": "medium",
       "event": {
@@ -6365,7 +6451,9 @@
       "dataAvailability": {
         "playerStats": {
           "dataAvailable": false,
-          "unavailableReason": "not_played"
+          "unavailableReason": "not_played",
+          "availabilityStatus": "not_played",
+          "retryable": true
         }
       },
       "vetoStatus": "pending",
@@ -6395,7 +6483,7 @@
       "streamLinks": null,
       "vodLinks": null,
       "source": "cito",
-      "lastSyncedAt": "2027-01-01T20:35:01.367Z",
+      "lastSyncedAt": "2027-01-02T01:40:02.021Z",
       "lastVerified": null,
       "confidence": "medium",
       "event": {
@@ -6472,7 +6560,9 @@
       "dataAvailability": {
         "playerStats": {
           "dataAvailable": false,
-          "unavailableReason": "not_played"
+          "unavailableReason": "not_played",
+          "availabilityStatus": "not_played",
+          "retryable": true
         }
       },
       "vetoStatus": "pending",
@@ -6502,7 +6592,7 @@
       "streamLinks": null,
       "vodLinks": null,
       "source": "cito",
-      "lastSyncedAt": "2027-01-01T20:35:01.367Z",
+      "lastSyncedAt": "2027-01-02T01:40:02.021Z",
       "lastVerified": null,
       "confidence": "medium",
       "event": {
@@ -6579,7 +6669,9 @@
       "dataAvailability": {
         "playerStats": {
           "dataAvailable": false,
-          "unavailableReason": "not_played"
+          "unavailableReason": "not_played",
+          "availabilityStatus": "not_played",
+          "retryable": true
         }
       },
       "vetoStatus": "pending",
@@ -6609,7 +6701,7 @@
       "streamLinks": null,
       "vodLinks": null,
       "source": "cito",
-      "lastSyncedAt": "2027-01-01T20:35:01.367Z",
+      "lastSyncedAt": "2027-01-02T01:40:02.021Z",
       "lastVerified": null,
       "confidence": "medium",
       "event": {
@@ -6668,8 +6760,8 @@
         "region": "Europe",
         "worldRanking": 224,
         "source": "cito",
-        "lastSyncedAt": "2027-01-01T12:46:01.705Z",
-        "lastVerified": "2027-01-01T12:46:01.705Z",
+        "lastSyncedAt": "2027-01-02T00:49:32.354Z",
+        "lastVerified": "2027-01-02T00:49:32.354Z",
         "confidence": "high",
         "worldRankingStatus": "ranked",
         "vrsRanking": 179,
@@ -6687,7 +6779,9 @@
       "dataAvailability": {
         "playerStats": {
           "dataAvailable": false,
-          "unavailableReason": "not_played"
+          "unavailableReason": "not_played",
+          "availabilityStatus": "not_played",
+          "retryable": true
         }
       },
       "vetoStatus": "pending",
